@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:00:18.112820+00:00",
+  "updated_at": "2026-11-29T11:15:18.081315+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -199,13 +199,13 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-11-29T11:00:00Z",
+      "next_run": "2026-11-29T13:00:00Z",
       "last_run": {
-        "status": "failed",
-        "started_at": "2026-11-29T09:00:20Z",
-        "completed_at": "2026-11-29T09:00:21Z",
-        "duration_seconds": 1,
-        "output": "local_directory: read \"/Users/hiro/Documents/cloude/AccountReport\": open /Users/hiro/Documents/cloude/AccountReport: operation not permitted",
+        "status": "completed",
+        "started_at": "2026-11-29T11:00:22Z",
+        "completed_at": "2026-11-29T11:02:07Z",
+        "duration_seconds": 105,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -295,11 +295,11 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-11-29T11:00:00Z",
+      "next_run": "2026-11-29T15:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-11-29T07:00:28Z",
-        "completed_at": "2026-11-29T07:01:40Z",
+        "started_at": "2026-11-29T11:00:19Z",
+        "completed_at": "2026-11-29T11:01:31Z",
         "duration_seconds": 72,
         "output": "",
         "inferred_failure": false
