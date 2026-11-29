@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:45:17.801884+00:00",
+  "updated_at": "2026-11-29T23:00:18.576614+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -281,10 +281,10 @@
       "schedule": "40 7 * * *",
       "next_run": "2026-11-30T22:40:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-11-29T22:40:23Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-11-29T22:49:35Z",
+        "duration_seconds": 552,
         "output": "",
         "inferred_failure": false
       }
