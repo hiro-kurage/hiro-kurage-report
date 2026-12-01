@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:00:17.740376+00:00",
+  "updated_at": "2026-12-01T21:15:18.158222+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -183,12 +183,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-01T21:00:00Z",
+      "next_run": "2026-12-02T00:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-01T18:00:25Z",
-        "completed_at": "2026-12-01T18:01:39Z",
-        "duration_seconds": 74,
+        "started_at": "2026-12-01T21:00:25Z",
+        "completed_at": "2026-12-01T21:01:20Z",
+        "duration_seconds": 55,
         "output": "",
         "inferred_failure": false
       }
@@ -199,13 +199,13 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-01T21:00:00Z",
+      "next_run": "2026-12-01T23:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-01T19:00:26Z",
-        "completed_at": "2026-12-01T19:02:13Z",
-        "duration_seconds": 107,
-        "output": "",
+        "status": "failed",
+        "started_at": "2026-12-01T21:00:24Z",
+        "completed_at": "2026-12-01T21:00:25Z",
+        "duration_seconds": 1,
+        "output": "local_directory: read \"/Users/hiro/Documents/cloude/AccountReport\": open /Users/hiro/Documents/cloude/AccountReport: operation not permitted",
         "inferred_failure": false
       }
     },
