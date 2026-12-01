@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:00:19.061965+00:00",
+  "updated_at": "2026-12-01T15:15:19.316067+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -183,12 +183,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-01T15:00:00Z",
+      "next_run": "2026-12-01T18:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-01T12:00:31Z",
-        "completed_at": "2026-12-01T12:01:55Z",
-        "duration_seconds": 84,
+        "started_at": "2026-12-01T15:00:29Z",
+        "completed_at": "2026-12-01T15:02:00Z",
+        "duration_seconds": 91,
         "output": "",
         "inferred_failure": false
       }
@@ -199,13 +199,13 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-01T15:00:00Z",
+      "next_run": "2026-12-01T17:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-01T13:00:27Z",
-        "completed_at": "2026-12-01T13:01:53Z",
-        "duration_seconds": 86,
-        "output": "",
+        "status": "failed",
+        "started_at": "2026-12-01T15:00:29Z",
+        "completed_at": "2026-12-01T15:00:29Z",
+        "duration_seconds": 0,
+        "output": "local_directory: read \"/Users/hiro/Documents/cloude/AccountReport\": open /Users/hiro/Documents/cloude/AccountReport: operation not permitted",
         "inferred_failure": false
       }
     },
@@ -295,12 +295,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-01T15:00:00Z",
+      "next_run": "2026-12-01T19:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-01T11:00:19Z",
-        "completed_at": "2026-12-01T11:02:03Z",
-        "duration_seconds": 104,
+        "started_at": "2026-12-01T15:00:25Z",
+        "completed_at": "2026-12-01T15:02:37Z",
+        "duration_seconds": 132,
         "output": "",
         "inferred_failure": false
       }
