@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:00:18.206037+00:00",
+  "updated_at": "2026-12-02T23:15:17.091803+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -199,13 +199,13 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-02T23:00:00Z",
+      "next_run": "2026-12-03T01:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-02T21:00:19Z",
-        "completed_at": "2026-12-02T21:01:32Z",
-        "duration_seconds": 73,
-        "output": "",
+        "status": "failed",
+        "started_at": "2026-12-02T23:00:16Z",
+        "completed_at": "2026-12-02T23:00:20Z",
+        "duration_seconds": 4,
+        "output": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 10:30 AM.",
         "inferred_failure": false
       }
     },
@@ -295,7 +295,7 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-02T23:00:00Z",
+      "next_run": "2026-12-03T03:00:00Z",
       "last_run": {
         "status": "failed",
         "started_at": "2026-12-02T23:00:10Z",
