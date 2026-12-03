@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:45:16.759262+00:00",
+  "updated_at": "2026-12-03T03:00:17.977521+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -297,11 +297,11 @@
       "schedule": "0 */4 * * *",
       "next_run": "2026-12-03T03:00:00Z",
       "last_run": {
-        "status": "failed",
-        "started_at": "2026-12-02T23:00:10Z",
-        "completed_at": "2026-12-02T23:00:15Z",
-        "duration_seconds": 5,
-        "output": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 10:30 AM.",
+        "status": "running",
+        "started_at": "2026-12-03T03:00:17Z",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
