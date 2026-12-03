@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-03T14:30:17.520942+00:00",
+  "updated_at": "2026-12-03T14:45:19.009289+00:00",
   "automations": [
-    {
-      "id": "bb76daca-919c-46ef-af05-f7610e688192",
-      "name": "ブログ記事の作成(claude)",
-      "provider": "",
-      "enabled": false,
-      "schedule": "",
-      "next_run": 1795224600000,
-      "last_run": {
-        "status": "completed",
-        "started_at": "2026-11-14T01:30:12.275000+00:00",
-        "completed_at": "2026-11-14T01:31:31.465000+00:00",
-        "duration_seconds": 79,
-        "output": "定さ、11/11 のスイングEA の TP 決済、ドル円が 160 円に接近した話を入れています。\n\n**価格の一部はチャートからの読み取りです。** 終値は USDJPY が 159.80 円前後、EURUSD が 1.1022 前後です。\n\n- USDJPY の週安値 157.70 円前後と EURUSD の週レンジ（1.1020前後〜1.1250）は、チャートの目視です。\n- USDJPY の高値 160.18 円は、マーケットアローの 11/13 東京為替概況から取りました。\n- 気になる数値があれば直します。\n\nWordPress に下書きとして上げる場合は、続けて依頼してください。",
-        "inferred_failure": false
-      }
-    },
     {
       "id": "e674caa9-15af-4d73-a119-6c308dc54feb",
       "name": "マーケットウォッチ",
@@ -94,38 +78,6 @@
         "completed_at": null,
         "duration_seconds": null,
         "output": "",
-        "inferred_failure": false
-      }
-    },
-    {
-      "id": "2d4a2789-ba67-4eb8-a363-882f889aebbc",
-      "name": "今週のチャート作成(claude)",
-      "provider": "",
-      "enabled": false,
-      "schedule": "",
-      "next_run": 1795221000000,
-      "last_run": {
-        "status": "completed",
-        "started_at": "2026-11-14T00:30:12.249000+00:00",
-        "completed_at": "2026-11-14T00:30:35.324000+00:00",
-        "duration_seconds": 23,
-        "output": "完了」を送信済みです。\n\n- **チャートの内容:** 各ペアとも、左がH1(SMA10/30)、右が日足(SMA20/200)です。\n- **データ:** H1データの最終足は11/13(金)22:00です。今日は土曜でマーケットが閉まっているため、これが「今時点」の最新です。\n- **保存先:** Obsidianフォルダに、既存ファイルと同じ「日付-ペア名」の形式で保存しました。\n  - `2026-11-14-USDJPY.png`\n  - `2026-11-14-EURUSD.png`\n\nどちらも1枚の画像にH1と日足を並べています。ペアごとに別々の画像にしたい場合は、作り直します。",
-        "inferred_failure": false
-      }
-    },
-    {
-      "id": "34c3aedc-1660-4f78-a9fd-a7944f4854c8",
-      "name": "残高推移グラフの作成(claude)",
-      "provider": "",
-      "enabled": false,
-      "schedule": "",
-      "next_run": 1789829700000,
-      "last_run": {
-        "status": "completed",
-        "started_at": "2026-09-18T15:12:47.755000+00:00",
-        "completed_at": "2026-09-18T15:12:57.844000+00:00",
-        "duration_seconds": 10,
-        "output": "2026年9月の残高推移グラフを生成し、Obsidianフォルダに保存しました。\n\n- 保存先: `iclouddriver/2026-09 残高推移.jpg`\n- 月初比: +5.09%（月初 1,953,450円 → 直近 2,052,790円）\n- 前日比: +0.58%",
         "inferred_failure": false
       }
     },
