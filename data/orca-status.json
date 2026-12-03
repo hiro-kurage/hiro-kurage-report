@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:00:17.977521+00:00",
+  "updated_at": "2026-12-03T03:15:18.061771+00:00",
   "automations": [
     {
       "id": "bb76daca-919c-46ef-af05-f7610e688192",
@@ -183,13 +183,13 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-03T03:00:00Z",
+      "next_run": "2026-12-03T06:00:00Z",
       "last_run": {
-        "status": "failed",
-        "started_at": "2026-12-03T00:00:20Z",
-        "completed_at": "2026-12-03T00:00:24Z",
-        "duration_seconds": 4,
-        "output": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 10:30 AM.",
+        "status": "completed",
+        "started_at": "2026-12-03T03:00:30Z",
+        "completed_at": "2026-12-03T03:02:02Z",
+        "duration_seconds": 92,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -199,13 +199,13 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-03T03:00:00Z",
+      "next_run": "2026-12-03T05:00:00Z",
       "last_run": {
-        "status": "failed",
-        "started_at": "2026-12-03T01:00:36Z",
-        "completed_at": "2026-12-03T01:00:40Z",
-        "duration_seconds": 4,
-        "output": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 10:30 AM.",
+        "status": "completed",
+        "started_at": "2026-12-03T03:00:29Z",
+        "completed_at": "2026-12-03T03:02:51Z",
+        "duration_seconds": 142,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -295,12 +295,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-03T03:00:00Z",
+      "next_run": "2026-12-03T07:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-03T03:00:17Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-03T03:01:56Z",
+        "duration_seconds": 99,
         "output": "",
         "inferred_failure": false
       }
