@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T16:00:18.071976+00:00",
+  "updated_at": "2026-12-03T16:15:18.597166+00:00",
   "automations": [
+    {
+      "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
+      "name": "bridge69サイン判断・並行記録(haiku/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1796526000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-03T16:06:35.157000+00:00",
+        "completed_at": "2026-12-03T16:06:44.552000+00:00",
+        "duration_seconds": 9,
+        "output": "に従い、日記の更新（`diary.py`）だけ行いました。並行の記録では日記は作られず、結果は「並行の記録(haiku)のため、日記は作らない」でした。\n- **Discord**: 送っていません。手順4で「候補がないときはDiscordに送らない」とされているためです。\n- **参考**: 擬似建玉は EURJPY SELL 0.01 が1本（+5pips、建値174.157）です。直近24時間のサインは OFF のものも含めて多数出ていますが、ONのロジックの未判断候補はありません。\n\n発注、`instructions.csv` の作成、MT4の操作、記録ファイルの手編集はしていません。",
+        "inferred_failure": false
+      }
+    },
     {
       "id": "e674caa9-15af-4d73-a119-6c308dc54feb",
       "name": "マーケットウォッチ",
