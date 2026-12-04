@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:00:18.398608+00:00",
+  "updated_at": "2026-12-04T08:15:18.306460+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1796526000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-03T16:06:35.157000+00:00",
-        "completed_at": "2026-12-03T16:06:44.552000+00:00",
-        "duration_seconds": 9,
-        "output": "に従い、日記の更新（`diary.py`）だけ行いました。並行の記録では日記は作られず、結果は「並行の記録(haiku)のため、日記は作らない」でした。\n- **Discord**: 送っていません。手順4で「候補がないときはDiscordに送らない」とされているためです。\n- **参考**: 擬似建玉は EURJPY SELL 0.01 が1本（+5pips、建値174.157）です。直近24時間のサインは OFF のものも含めて多数出ていますが、ONのロジックの未判断候補はありません。\n\n発注、`instructions.csv` の作成、MT4の操作、記録ファイルの手編集はしていません。",
+        "started_at": "2026-12-04T08:03:07.214000+00:00",
+        "completed_at": "2026-12-04T08:03:42.620000+00:00",
+        "duration_seconds": 35,
+        "output": "。\n- **指標:** 米雇用統計は12/04 22:30 JSTで、2時間以上先のためWAITの対象外にしました。結果次第で急変するリスクは残るため、理由に明記しています。\n- **参照したObsidian:** 12/04のマーケットウォッチとブリーフィング。本番の `decisions.csv` や `notes.csv`、サイン日記は読んでいません。\n- **日記:** 並行の記録なので日記は作られず、要点だけ記録されました（`diary.py` の出力どおり）。\n- **Discord:** 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。",
         "inferred_failure": false
       }
     },
@@ -138,9 +138,9 @@
       "next_run": "2026-12-04T12:40:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-03T12:40:11Z",
-        "completed_at": "2026-12-03T12:40:22Z",
-        "duration_seconds": 11,
+        "started_at": "2026-12-04T08:03:08Z",
+        "completed_at": "2026-12-04T08:04:03Z",
+        "duration_seconds": 55,
         "output": "",
         "inferred_failure": false
       }
