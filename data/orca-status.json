@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:00:19.461903+00:00",
+  "updated_at": "2026-12-04T19:15:17.761712+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -167,12 +167,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-04T19:00:00Z",
+      "next_run": "2026-12-04T21:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-04T17:00:11Z",
-        "completed_at": "2026-12-04T17:04:42Z",
-        "duration_seconds": 271,
+        "started_at": "2026-12-04T19:00:10Z",
+        "completed_at": "2026-12-04T19:01:23Z",
+        "duration_seconds": 73,
         "output": "",
         "inferred_failure": false
       }
@@ -263,12 +263,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-04T19:00:00Z",
+      "next_run": "2026-12-04T23:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-04T19:00:07Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-04T19:01:44Z",
+        "duration_seconds": 97,
         "output": "",
         "inferred_failure": false
       }
