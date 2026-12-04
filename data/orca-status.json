@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:00:18.305048+00:00",
+  "updated_at": "2026-12-04T11:15:18.165243+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1796526000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-04T08:03:07.214000+00:00",
-        "completed_at": "2026-12-04T08:03:42.620000+00:00",
-        "duration_seconds": 35,
-        "output": "。\n- **指標:** 米雇用統計は12/04 22:30 JSTで、2時間以上先のためWAITの対象外にしました。結果次第で急変するリスクは残るため、理由に明記しています。\n- **参照したObsidian:** 12/04のマーケットウォッチとブリーフィング。本番の `decisions.csv` や `notes.csv`、サイン日記は読んでいません。\n- **日記:** 並行の記録なので日記は作られず、要点だけ記録されました（`diary.py` の出力どおり）。\n- **Discord:** 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。",
+        "started_at": "2026-12-04T11:03:08.148000+00:00",
+        "completed_at": "2026-12-04T11:03:56.274000+00:00",
+        "duration_seconds": 48,
+        "output": "日明日の分が見つからなかったので「不明」と記録しました。\n- 米雇用統計（NFP）は22:30 JSTで2時間超先のため、新規禁止・WAITの対象外と判断しました。\n\n**記録・通知の状況**\n- `decide.py` で記録済み。並行の記録なので「実取引」の行は出ていません。\n- `diary.py` は並行の記録では日記を作らず、要点だけ記録されました。\n- Discordは差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。\n\n**手順上の注意**\n- 作業中に、使う必要のないブラウザ用のツールを1回呼んでしまいました。結果には影響していません。",
         "inferred_failure": false
       }
     },
@@ -138,9 +138,9 @@
       "next_run": "2026-12-04T12:40:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-04T08:03:08Z",
-        "completed_at": "2026-12-04T08:04:03Z",
-        "duration_seconds": 55,
+        "started_at": "2026-12-04T11:03:09Z",
+        "completed_at": "2026-12-04T11:04:06Z",
+        "duration_seconds": 57,
         "output": "",
         "inferred_failure": false
       }
@@ -167,12 +167,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-04T11:00:00Z",
+      "next_run": "2026-12-04T13:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-04T09:00:33Z",
-        "completed_at": "2026-12-04T09:02:55Z",
-        "duration_seconds": 142,
+        "started_at": "2026-12-04T11:00:16Z",
+        "completed_at": "2026-12-04T11:03:31Z",
+        "duration_seconds": 195,
         "output": "",
         "inferred_failure": false
       }
@@ -263,12 +263,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-04T11:00:00Z",
+      "next_run": "2026-12-04T15:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-04T11:00:11Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-04T11:02:03Z",
+        "duration_seconds": 112,
         "output": "",
         "inferred_failure": false
       }
