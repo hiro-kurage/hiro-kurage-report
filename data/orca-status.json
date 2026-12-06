@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:45:18.290222+00:00",
+  "updated_at": "2026-12-06T02:00:21.050960+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -16,6 +16,15 @@
         "output": "NZDの今日明日の重要指標と中銀発言は検索でも確認できず、「不明」と書きました。米雇用統計（22:30 JST）は本件の通貨ではないため、2時間ルールによるWAITやSKIPの対象にはしていません。上限の検査はOKでした。\n- **日記**: 並行の記録のため `diary.py` は日記を作らず、要点だけが記録されました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信しました。\n\n本番側の `records/decisions.csv`・`notes.csv` とObsidianのサイン日記は、独立に判断するため読んでいません。",
         "inferred_failure": false
       }
+    },
+    {
+      "id": "2c2fc4db-0b6a-4ae8-a3c1-18a135d94034",
+      "name": "LLM Wiki 日次取り込み(Hermes/Opus)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1796583600000,
+      "last_run": null
     },
     {
       "id": "e674caa9-15af-4d73-a119-6c308dc54feb",
