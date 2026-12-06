@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:30:18.813860+00:00",
+  "updated_at": "2026-12-06T02:45:20.322067+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -25,6 +25,22 @@
       "schedule": "",
       "next_run": 1796583600000,
       "last_run": null
+    },
+    {
+      "id": "197f736a-54ba-4fc3-84eb-eda79c60fa52",
+      "name": "wiki起動テスト(削除予定)",
+      "provider": "",
+      "enabled": false,
+      "schedule": "",
+      "next_run": 1796580000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-06T02:44:11.808000+00:00",
+        "completed_at": "2026-12-06T02:44:16.374000+00:00",
+        "duration_seconds": 5,
+        "output": "claude-opus-5-5（プロバイダ: anthropic）",
+        "inferred_failure": false
+      }
     },
     {
       "id": "e674caa9-15af-4d73-a119-6c308dc54feb",
