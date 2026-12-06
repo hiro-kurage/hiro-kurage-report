@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:00:19.467984+00:00",
+  "updated_at": "2026-12-06T03:15:18.574769+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -7,13 +7,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796526000000,
+      "next_run": 1797130800000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-04T13:03:09.425000+00:00",
-        "completed_at": "2026-12-04T13:03:59.582000+00:00",
-        "duration_seconds": 50,
-        "output": "NZDの今日明日の重要指標と中銀発言は検索でも確認できず、「不明」と書きました。米雇用統計（22:30 JST）は本件の通貨ではないため、2時間ルールによるWAITやSKIPの対象にはしていません。上限の検査はOKでした。\n- **日記**: 並行の記録のため `diary.py` は日記を作らず、要点だけが記録されました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信しました。\n\n本番側の `records/decisions.csv`・`notes.csv` とObsidianのサイン日記は、独立に判断するため読んでいません。",
+        "status": "skipped_precheck",
+        "started_at": "2026-12-06T03:00:32.372000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -167,12 +167,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-06T03:00:00Z",
+      "next_run": "2026-12-06T06:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-06T00:00:30Z",
-        "completed_at": "2026-12-06T00:02:14Z",
-        "duration_seconds": 104,
+        "started_at": "2026-12-06T03:00:16Z",
+        "completed_at": "2026-12-06T03:01:47Z",
+        "duration_seconds": 91,
         "output": "",
         "inferred_failure": false
       }
@@ -183,12 +183,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-06T03:00:00Z",
+      "next_run": "2026-12-06T05:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-06T01:00:43Z",
-        "completed_at": "2026-12-06T01:03:26Z",
-        "duration_seconds": 163,
+        "started_at": "2026-12-06T03:00:16Z",
+        "completed_at": "2026-12-06T03:03:00Z",
+        "duration_seconds": 164,
         "output": "",
         "inferred_failure": false
       }
@@ -279,12 +279,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-06T03:00:00Z",
+      "next_run": "2026-12-06T07:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-06T03:00:12Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-06T03:01:29Z",
+        "duration_seconds": 77,
         "output": "",
         "inferred_failure": false
       }
