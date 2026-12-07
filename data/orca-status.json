@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:00:18.798619+00:00",
+  "updated_at": "2026-12-07T07:15:19.452135+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T06:03:09.796000+00:00",
-        "completed_at": "2026-12-07T06:03:58.489000+00:00",
-        "duration_seconds": 49,
-        "output": "た。\n- 介入警戒は161.48円超で強く（2026年4月末・7月末に介入実績あり）、TP 161.834 はその上にあるため到達は不確実です。\n- 2時間以内の重要指標はなく（次は12/10 04:00のFOMC）、WAITは不要と判断しました。\n- 12/7午後の追加ニュースは検索で見つからず、「不明」と記録しています。\n\n**ほかの処理**\n- 健全性は正常。擬似建玉は3本です。\n- 日記（diary.py）は並行の記録のため作らず、要点だけ記録しました。Obsidianの「サイン日記」には書いていません。\n- Discordは差出人 `bridge69(haiku)` で送信しました。",
+        "started_at": "2026-12-07T07:03:10.469000+00:00",
+        "completed_at": "2026-12-07T07:03:52.530000+00:00",
+        "duration_seconds": 42,
+        "output": "した。\n  - H4・日足は下向きですが、時間決済ロジックなので見送りの理由にしていません。\n  - 同じ GBPJPY の買い（77001、別ロジック）と重なりますが、損失見込みは31円で上限内です。\n- **調べた元**: Obsidian の当日ブリーフィングとマーケットウォッチを読みました。WebSearch では補っていません。\n- **日記**: 並行の記録なので日記ファイルは作られず、要点だけ記録しました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信しました。\n\nほかに、`check.py` の健全性は正常でした。",
         "inferred_failure": false
       }
     },
@@ -154,9 +154,9 @@
       "next_run": "2026-12-07T12:40:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T06:03:08Z",
-        "completed_at": "2026-12-07T06:04:10Z",
-        "duration_seconds": 62,
+        "started_at": "2026-12-07T07:03:08Z",
+        "completed_at": "2026-12-07T07:04:13Z",
+        "duration_seconds": 65,
         "output": "",
         "inferred_failure": false
       }
@@ -183,12 +183,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-07T07:00:00Z",
+      "next_run": "2026-12-07T09:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T05:00:19Z",
-        "completed_at": "2026-12-07T05:03:30Z",
-        "duration_seconds": 191,
+        "started_at": "2026-12-07T07:00:19Z",
+        "completed_at": "2026-12-07T07:04:00Z",
+        "duration_seconds": 221,
         "output": "",
         "inferred_failure": false
       }
@@ -279,12 +279,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-07T07:00:00Z",
+      "next_run": "2026-12-07T11:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-07T07:00:13Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-07T07:03:12Z",
+        "duration_seconds": 179,
         "output": "",
         "inferred_failure": false
       }
