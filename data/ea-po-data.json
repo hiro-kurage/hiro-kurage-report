@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:50:21.474709+09:00",
+  "updated_at": "2026-12-07T23:50:32.566991+09:00",
   "base_date": "2026-10-25",
   "dates": [
     "2026-10-25",
@@ -44,7 +44,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "eas": [
     {
@@ -53,7 +54,7 @@
       "account_id": "103578",
       "currency": "JPY",
       "magic": "20201008",
-      "ea_name": null,
+      "ea_name": "SagitariusMusdjpy1H",
       "win_rate": 50.0,
       "pf": 1.01,
       "total_trades": 2,
@@ -272,6 +273,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 5.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 5.0
         }
       ]
     },
@@ -281,7 +287,7 @@
       "account_id": "103578",
       "currency": "JPY",
       "magic": "20231120",
-      "ea_name": null,
+      "ea_name": "SagitariusSusdjpy1H",
       "win_rate": 33.3,
       "pf": 0.44,
       "total_trades": 3,
@@ -500,6 +506,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -646.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -646.0
         }
       ]
     },
@@ -509,7 +520,7 @@
       "account_id": "103578",
       "currency": "JPY",
       "magic": "20260622",
-      "ea_name": null,
+      "ea_name": "DWV-EAusdjpy1H",
       "win_rate": 25.0,
       "pf": 0.78,
       "total_trades": 4,
@@ -728,6 +739,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -145.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -145.0
         }
       ]
     },
@@ -737,7 +753,7 @@
       "account_id": "103578",
       "currency": "JPY",
       "magic": "20260705",
-      "ea_name": null,
+      "ea_name": "DWV-EAusdjpy1H",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 2,
@@ -956,6 +972,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 1896.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 1896.0
         }
       ]
     },
@@ -965,7 +986,7 @@
       "account_id": "103578",
       "currency": "JPY",
       "magic": "202610109",
-      "ea_name": null,
+      "ea_name": "swing098EAusdjpy1H",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 1,
@@ -1184,6 +1205,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 816.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 816.0
         }
       ]
     },
@@ -1193,7 +1219,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "20231119",
-      "ea_name": null,
+      "ea_name": "SagitariusMusdjpy1H",
       "win_rate": 50.0,
       "pf": 1.0,
       "total_trades": 2,
@@ -1412,6 +1438,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
         }
       ]
     },
@@ -1421,10 +1452,10 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "20231120",
-      "ea_name": null,
-      "win_rate": 33.3,
-      "pf": 0.41,
-      "total_trades": 3,
+      "ea_name": "SagitariusSusdjpy1H",
+      "win_rate": 25.0,
+      "pf": 0.27,
+      "total_trades": 4,
       "series": [
         {
           "date": "2026-10-25",
@@ -1640,6 +1671,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -22.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": -18.0,
+          "cumulative_jpy": -40.0
         }
       ]
     },
@@ -1649,7 +1685,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "20260522",
-      "ea_name": null,
+      "ea_name": "PO10Pgold1M",
       "win_rate": 55.2,
       "pf": 0.51,
       "total_trades": 1119,
@@ -1868,6 +1904,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -120257.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -120257.0
         }
       ]
     },
@@ -1877,7 +1918,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "20260705",
-      "ea_name": null,
+      "ea_name": "DWV-EAusdjpy1H",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 2,
@@ -2096,6 +2137,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 60.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 60.0
         }
       ]
     },
@@ -2105,10 +2151,10 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "2026070778",
-      "ea_name": null,
-      "win_rate": 62.5,
-      "pf": 2.61,
-      "total_trades": 8,
+      "ea_name": "BridgeEAeurusd1H",
+      "win_rate": 55.6,
+      "pf": 1.87,
+      "total_trades": 9,
       "series": [
         {
           "date": "2026-10-25",
@@ -2324,6 +2370,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 61.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": -15.0,
+          "cumulative_jpy": 46.0
         }
       ]
     },
@@ -2333,7 +2384,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "20260777",
-      "ea_name": null,
+      "ea_name": "BridgeEAusdjpy1H",
       "win_rate": 50.0,
       "pf": 2.0,
       "total_trades": 2,
@@ -2550,6 +2601,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 6.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": 6.0
         }
@@ -2780,6 +2836,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 147.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 147.0
         }
       ]
     },
@@ -2789,7 +2850,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "20260922",
-      "ea_name": null,
+      "ea_name": "BridgeEAaudjpy1H",
       "win_rate": 75.0,
       "pf": 2.6,
       "total_trades": 4,
@@ -3008,6 +3069,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 16.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 16.0
         }
       ]
     },
@@ -3017,10 +3083,10 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "202610069",
-      "ea_name": null,
-      "win_rate": 29.4,
-      "pf": 0.59,
-      "total_trades": 17,
+      "ea_name": "kagiashiEAusdjpy1H",
+      "win_rate": 27.8,
+      "pf": 0.55,
+      "total_trades": 18,
       "series": [
         {
           "date": "2026-10-25",
@@ -3236,6 +3302,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -21.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": -4.0,
+          "cumulative_jpy": -25.0
         }
       ]
     },
@@ -3245,7 +3316,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "202610098",
-      "ea_name": null,
+      "ea_name": "swing098EAusdjpy1H",
       "win_rate": 0.0,
       "pf": 0.0,
       "total_trades": 1,
@@ -3464,6 +3535,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -7.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -7.0
         }
       ]
     },
@@ -3473,7 +3549,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "202610109",
-      "ea_name": null,
+      "ea_name": "swing098aveEAusdjpy1H",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 1,
@@ -3692,6 +3768,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 6.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 6.0
         }
       ]
     },
@@ -3701,7 +3782,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "202611001",
-      "ea_name": null,
+      "ea_name": "swingD01EAeurusd1H",
       "win_rate": 50.0,
       "pf": 3.75,
       "total_trades": 2,
@@ -3920,6 +4001,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 11.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 11.0
         }
       ]
     },
@@ -3929,7 +4015,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "202611101",
-      "ea_name": null,
+      "ea_name": "WilliamsGOLD",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 1,
@@ -4148,6 +4234,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 110.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 110.0
         }
       ]
     },
@@ -4157,7 +4248,7 @@
       "account_id": "1619363",
       "currency": "JPY",
       "magic": "202611102",
-      "ea_name": null,
+      "ea_name": "MarketProfileGOLD",
       "win_rate": 25.0,
       "pf": 0.33,
       "total_trades": 4,
@@ -4374,6 +4465,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": -46.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": -46.0
         }
@@ -4604,6 +4700,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -5.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -5.0
         }
       ]
     },
@@ -4830,6 +4931,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 7.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": 7.0
         }
@@ -5060,6 +5166,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 7.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 7.0
         }
       ]
     },
@@ -5286,6 +5397,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": -4.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": -4.0
         }
@@ -5516,6 +5632,244 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -28.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -28.0
+        }
+      ]
+    },
+    {
+      "key": "1619363_275005",
+      "account_name": "SagitariusMicro",
+      "account_id": "1619363",
+      "currency": "JPY",
+      "magic": "275005",
+      "ea_name": null,
+      "win_rate": 0.0,
+      "pf": 0.0,
+      "total_trades": 1,
+      "series": [
+        {
+          "date": "2026-10-25",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-10-26",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-10-27",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-10-28",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-10-29",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-10-30",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-10-31",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-01",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-02",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-03",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-04",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-05",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-08",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-09",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-10",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-11",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-12",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-13",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-14",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-15",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-16",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-17",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-18",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-19",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-20",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-21",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-22",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-23",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-24",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-25",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-26",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-28",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-29",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": -1.0,
+          "cumulative_jpy": -1.0
         }
       ]
     },
@@ -5742,6 +6096,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 10.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": 10.0
         }
@@ -5972,6 +6331,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 0.0
         }
       ]
     },
@@ -6198,6 +6562,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": -9.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": -9.0
         }
@@ -6428,6 +6797,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -96.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -96.0
         }
       ]
     },
@@ -6437,7 +6811,7 @@
       "account_id": "81053672",
       "currency": "JPY",
       "magic": "0",
-      "ea_name": null,
+      "ea_name": "裁量トレード",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 1,
@@ -6656,6 +7030,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 1998.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 1998.0
         }
       ]
     },
@@ -6665,7 +7044,7 @@
       "account_id": "81053672",
       "currency": "JPY",
       "magic": "20201008",
-      "ea_name": null,
+      "ea_name": "SagitariusS usdjpy1H",
       "win_rate": 0.0,
       "pf": 0.0,
       "total_trades": 1,
@@ -6884,6 +7263,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -602.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -602.0
         }
       ]
     },
@@ -6893,7 +7277,7 @@
       "account_id": "81053672",
       "currency": "JPY",
       "magic": "20260622",
-      "ea_name": null,
+      "ea_name": "DWV-EAusdjpy1H",
       "win_rate": 100.0,
       "pf": null,
       "total_trades": 1,
@@ -7110,6 +7494,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 1288.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": 1288.0
         }
@@ -7340,6 +7729,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": -363.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": -363.0
         }
       ]
     },
@@ -7566,6 +7960,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 787.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": 787.0
         }
@@ -7796,6 +8195,11 @@
           "date": "2026-12-06",
           "daily_jpy": null,
           "cumulative_jpy": 855.0
+        },
+        {
+          "date": "2026-12-07",
+          "daily_jpy": null,
+          "cumulative_jpy": 855.0
         }
       ]
     },
@@ -8022,6 +8426,11 @@
         },
         {
           "date": "2026-12-06",
+          "daily_jpy": null,
+          "cumulative_jpy": 921.0
+        },
+        {
+          "date": "2026-12-07",
           "daily_jpy": null,
           "cumulative_jpy": 921.0
         }
