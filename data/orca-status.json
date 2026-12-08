@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:00:25.094473+00:00",
+  "updated_at": "2026-12-08T21:15:24.733868+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -178,13 +178,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796763600000,
+      "next_run": 1796770800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T19:02:40.277000+00:00",
-        "completed_at": "2026-12-08T19:04:12.893000+00:00",
-        "duration_seconds": 93,
-        "output": "idian/Documents/iclouddriver/2026-12-09%20口座別実績.md)\n- SQLite: [history.sqlite3](/Users/hiro/Documents/cloude/AccountReport/history.sqlite3)\n- 本日推定残高: **1,214,932円**\n- Drive CSV 11口座の残高と、未決済15件・決済34件をSQLiteと照合し、差異はありませんでした。レポート実体・更新時刻・署名も確認済みです。\n- Discordへ `longcat` 名義で完了報告を送信しました。なお、9口座のCSVは本日未更新です。",
+        "started_at": "2026-12-08T21:02:40.451000+00:00",
+        "completed_at": "2026-12-08T21:06:51.058000+00:00",
+        "duration_seconds": 251,
+        "output": "-09%20口座別実績.md)\n- 本日推定残高：**1,214,932円**（JPY 1,176,326円 + USD 241.29ドル × 160円）\n- Google DriveのCSV 11口座分とPC内同期ファイルは内容一致。SQLiteとの照合も、スナップショット11件・未決済15件・決済34件で差異はありません。\n- **11口座中9口座のCSVが本日未更新**のため、推定残高には各口座の最終取得値が含まれます。また、48時間窓を超えて決済結果を確認できないポジション7件をレポートに記載しました。\n- 保存後にファイルの実体と更新時刻を確認済み。Discord送信は成功しました。",
         "inferred_failure": false
       }
     },
@@ -258,12 +258,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-08T21:00:00Z",
+      "next_run": "2026-12-09T00:00:00Z",
       "last_run": {
-        "status": "issue_created",
+        "status": "completed",
         "started_at": "2026-12-08T21:00:13Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-08T21:01:41Z",
+        "duration_seconds": 88,
         "output": "",
         "inferred_failure": false
       }
