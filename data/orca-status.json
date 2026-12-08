@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:00:24.715528+00:00",
+  "updated_at": "2026-12-08T23:15:24.256022+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -178,13 +178,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796770800000,
+      "next_run": 1796778000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T21:02:40.451000+00:00",
-        "completed_at": "2026-12-08T21:06:51.058000+00:00",
-        "duration_seconds": 251,
-        "output": "-09%20口座別実績.md)\n- 本日推定残高：**1,214,932円**（JPY 1,176,326円 + USD 241.29ドル × 160円）\n- Google DriveのCSV 11口座分とPC内同期ファイルは内容一致。SQLiteとの照合も、スナップショット11件・未決済15件・決済34件で差異はありません。\n- **11口座中9口座のCSVが本日未更新**のため、推定残高には各口座の最終取得値が含まれます。また、48時間窓を超えて決済結果を確認できないポジション7件をレポートに記載しました。\n- 保存後にファイルの実体と更新時刻を確認済み。Discord送信は成功しました。",
+        "started_at": "2026-12-08T23:02:40.629000+00:00",
+        "completed_at": "2026-12-08T23:04:53.433000+00:00",
+        "duration_seconds": 133,
+        "output": "y/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-09%20口座別実績.md) に保存しました。\n\n- 本日推定残高：**1,214,932円**（USDは160円換算）\n- Drive内11 CSVとSQLiteを照合し、スナップショット11件・未決済17件・決済34件の差異はありません。\n- 9口座は本日CSV未更新のため、最終取得残高を含む推定値です。\n- 保存ファイルの実体・署名・更新時刻（8:03 JST）を確認しました。\n- Discordへ `longcat` 名で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
@@ -370,12 +370,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-08T23:00:00Z",
+      "next_run": "2026-12-09T03:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-08T23:00:21Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-08T23:02:12Z",
+        "duration_seconds": 111,
         "output": "",
         "inferred_failure": false
       }
