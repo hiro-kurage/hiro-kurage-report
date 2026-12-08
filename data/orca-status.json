@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:00:18.430372+00:00",
+  "updated_at": "2026-12-08T01:15:19.768469+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -14,6 +14,22 @@
         "completed_at": "2026-12-07T11:03:41.784000+00:00",
         "duration_seconds": 30,
         "output": "は、Obsidianの2026-12-07のマーケットウォッチとブリーフィングから読みました。\n\n**記録・通知**\n- `decide.py` で TAKE を記録しました（`B69_WHO=haiku` を付けて実行）。並行の記録なので「実取引:」の行は出ていません。\n- `diary.py` は、並行の記録では日記を作らない仕様のため、要点だけ記録されました。\n- Discordに「【試運転・haiku】」の見出しと差出人「bridge69(haiku)」で送信しました。\n\n本番側の `records/decisions.csv` と `notes.csv`、サイン日記は読んでいません。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "1f2459be-2b98-4b15-a7bc-5ab41e858bee",
+      "name": "bridge69サイン判断・本番(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797130800000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T01:11:50.900000+00:00",
+        "completed_at": "2026-12-08T01:11:58.009000+00:00",
+        "duration_seconds": 7,
+        "output": "判断する候補はなかったので、日記の更新だけ行いました（12/08 10:11 JST）。\n\n- **確認:** `check.py` の先頭は「本番の記録」と「【実取引】」で、健全性は正常、v2 EAも正常でした。\n- **建玉:** 擬似建玉は5本、実建玉は5本です。今日の確定損失は0円です（上限5,209円）。\n- **日記:** 2026-12-07と2026-12-08のサイン日記が更新されました。\n- **Discord:** 判断もCLOSEの記録もないため、送っていません。",
         "inferred_failure": false
       }
     },
@@ -183,12 +199,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-08T01:00:00Z",
+      "next_run": "2026-12-08T03:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T23:00:18Z",
-        "completed_at": "2026-12-07T23:03:06Z",
-        "duration_seconds": 168,
+        "started_at": "2026-12-08T01:00:41Z",
+        "completed_at": "2026-12-08T01:03:30Z",
+        "duration_seconds": 169,
         "output": "",
         "inferred_failure": false
       }
