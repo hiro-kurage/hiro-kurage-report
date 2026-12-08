@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:00:19.389142+00:00",
+  "updated_at": "2026-12-08T13:15:19.916200+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T11:03:11.544000+00:00",
-        "completed_at": "2026-12-07T11:03:41.784000+00:00",
-        "duration_seconds": 30,
-        "output": "は、Obsidianの2026-12-07のマーケットウォッチとブリーフィングから読みました。\n\n**記録・通知**\n- `decide.py` で TAKE を記録しました（`B69_WHO=haiku` を付けて実行）。並行の記録なので「実取引:」の行は出ていません。\n- `diary.py` は、並行の記録では日記を作らない仕様のため、要点だけ記録されました。\n- Discordに「【試運転・haiku】」の見出しと差出人「bridge69(haiku)」で送信しました。\n\n本番側の `records/decisions.csv` と `notes.csv`、サイン日記は読んでいません。",
+        "started_at": "2026-12-08T13:03:09.068000+00:00",
+        "completed_at": "2026-12-08T13:04:06.245000+00:00",
+        "duration_seconds": 57,
+        "output": "近2時間以内のAUD関連の指標・要人発言は見つからなかった。\n\n実施したこと:\n- `check.py` の先頭に「並行の記録: haiku」と出ることを確認してから進めた。\n- `decide.py` で記録（`--model claude-haiku-5-5`）。実取引の行は出ていない。\n- `diary.py` を実行。並行の記録なので日記は作られず、要点だけ記録された。\n- Discordに送信（差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」）。\n\nDiscord本文の「一目ではなく」という説明は不要な書き方でした。ロジック名は TimeFixed です。",
         "inferred_failure": false
       }
     },
@@ -170,9 +170,9 @@
       "next_run": "2026-12-09T12:40:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T12:40:06Z",
-        "completed_at": "2026-12-08T12:40:14Z",
-        "duration_seconds": 8,
+        "started_at": "2026-12-08T13:03:08Z",
+        "completed_at": "2026-12-08T13:04:12Z",
+        "duration_seconds": 64,
         "output": "",
         "inferred_failure": false
       }
@@ -199,12 +199,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-08T13:00:00Z",
+      "next_run": "2026-12-08T15:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T11:00:26Z",
-        "completed_at": "2026-12-08T11:03:46Z",
-        "duration_seconds": 200,
+        "started_at": "2026-12-08T13:00:26Z",
+        "completed_at": "2026-12-08T13:03:06Z",
+        "duration_seconds": 160,
         "output": "",
         "inferred_failure": false
       }
