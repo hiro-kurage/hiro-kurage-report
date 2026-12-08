@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:00:21.165929+00:00",
+  "updated_at": "2026-12-08T14:15:21.566657+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -23,13 +23,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797130800000,
+      "next_run": 1796820000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T01:11:50.900000+00:00",
-        "completed_at": "2026-12-08T01:11:58.009000+00:00",
+        "started_at": "2026-12-08T14:12:47.799000+00:00",
+        "completed_at": "2026-12-08T14:12:54.786000+00:00",
         "duration_seconds": 7,
-        "output": "判断する候補はなかったので、日記の更新だけ行いました（12/08 10:11 JST）。\n\n- **確認:** `check.py` の先頭は「本番の記録」と「【実取引】」で、健全性は正常、v2 EAも正常でした。\n- **建玉:** 擬似建玉は5本、実建玉は5本です。今日の確定損失は0円です（上限5,209円）。\n- **日記:** 2026-12-07と2026-12-08のサイン日記が更新されました。\n- **Discord:** 判断もCLOSEの記録もないため、送っていません。",
+        "output": "未判断の候補がなかったので、TAKE・SKIP・WAITの記録はありません。CHECK.mdの手順どおり、Discordにも送っていません。\n\n- **確認:** `check.py` の先頭は「本番の記録」で、実取引はON（【実取引】）です。健全性は正常、v2 EAも正常でした。\n- **建玉:** 擬似建玉4本、実建玉4本です。損失見込みは128円（上限5,209円）、今日の確定損失は15円です。\n- **日記:** `2026-12-08 サイン日記.md` を `--note` なしで更新しました。",
         "inferred_failure": false
       }
     },
@@ -165,9 +165,9 @@
       "id": "d307296b-8922-4698-8ff4-483f0ed4398f",
       "name": "bridge69サイン判断・本番(sonnet・実取引)",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "40 21 * * *",
-      "next_run": "2026-12-09T12:40:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
         "started_at": "2026-12-08T13:03:08Z",
@@ -231,12 +231,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "30 8 * * *",
-      "next_run": "2026-12-08T14:00:00Z",
+      "next_run": "2026-12-08T23:30:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T09:00:41Z",
-        "completed_at": "2026-12-08T09:01:29Z",
-        "duration_seconds": 48,
+        "started_at": "2026-12-08T14:00:31Z",
+        "completed_at": "2026-12-08T14:02:44Z",
+        "duration_seconds": 133,
         "output": "",
         "inferred_failure": false
       }
@@ -247,12 +247,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 23 * * *",
-      "next_run": "2026-12-08T14:00:00Z",
+      "next_run": "2026-12-09T14:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T14:00:29Z",
-        "completed_at": "2026-12-07T14:01:10Z",
-        "duration_seconds": 41,
+        "started_at": "2026-12-08T14:00:34Z",
+        "completed_at": "2026-12-08T14:01:13Z",
+        "duration_seconds": 39,
         "output": "",
         "inferred_failure": false
       }
