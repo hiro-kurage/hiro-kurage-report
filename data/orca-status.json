@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:45:21.854900+00:00",
+  "updated_at": "2026-12-08T15:00:26.772322+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -32,6 +32,15 @@
         "output": "未判断の候補がなかったので、TAKE・SKIP・WAITの記録はありません。CHECK.mdの手順どおり、Discordにも送っていません。\n\n- **確認:** `check.py` の先頭は「本番の記録」で、実取引はON（【実取引】）です。健全性は正常、v2 EAも正常でした。\n- **建玉:** 擬似建玉4本、実建玉4本です。損失見込みは128円（上限5,209円）、今日の確定損失は15円です。\n- **日記:** `2026-12-08 サイン日記.md` を `--note` なしで更新しました。",
         "inferred_failure": false
       }
+    },
+    {
+      "id": "45eefc8a-b5e5-4dd7-9b4e-74fba602776f",
+      "name": "EA-PO推移グラフ更新(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1796827800000,
+      "last_run": null
     },
     {
       "id": "2c2fc4db-0b6a-4ae8-a3c1-18a135d94034",
@@ -148,6 +157,54 @@
       }
     },
     {
+      "id": "96baf6d0-ac54-412f-9781-691aa74b1096",
+      "name": "口座別週次成績集計(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797035400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T14:50:05.137000+00:00",
+        "completed_at": "2026-12-08T14:50:43.974000+00:00",
+        "duration_seconds": 39,
+        "output": "iusMicroの12/3の急減は、取引履歴に決済74件・合計−71,598円がありました。出金ではなく取引損失とみてよいです。この内容はW50のファイルに補足し、W49のファイルは直していません。\n- **データ停止**：GWJPNstandardとRKTNstandardは12/2から、ほかの7口座は10/21から更新がありません。±0は「未更新」の可能性があるので、EAとDriveの同期を確認してください。\n- **形式**：「週成績W○○」のスキルは一覧になかったため、前週ファイルと同じ形式で作りました。\n\nW50の確定版は、12/11（金）分のデータがそろってから作り直してください。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "06201755-31e0-4899-9202-dd585cf0993a",
+      "name": "口座別集計(longcat/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1796742000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T14:51:38.257000+00:00",
+        "completed_at": "2026-12-08T14:55:09.274000+00:00",
+        "duration_seconds": 211,
+        "output": "20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-08%20口座別実績.md)\n- 署名・frontmatter・実ファイルの内容と更新時刻を確認済み\n- Discordへ指定の `longcat` 名で完了報告を送信済み\n\n9口座は本日分のCSVがなく、レポートでは最終取得残高を表示しています。そのため推定残高には古い口座データが含まれます。\n\n参照Wiki：『Multica: 口座別集計が `operation not permitted` で失敗する』『MT4 の出力を Google ドライブへ（ジャンクション）』",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "57ec7171-81b0-4388-adb3-4f5f4d6a6335",
+      "name": "残高推移グラフ更新(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1796824800000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T14:50:04.887000+00:00",
+        "completed_at": "2026-12-08T14:51:04.384000+00:00",
+        "duration_seconds": 59,
+        "output": "していません。\n- **見た目:** 12/2の山が上端で少し切れ、左上の「%)」が線の始点と重なっています。アイキャッチに使うなら直したほうがよいです。\n\n**既存の画像**\n`2026-12 残高推移.jpg`（今朝07:36作成）は、そのまま残しています。作成元が特定できず、見た目もこのスキルの出力と違うためです。この画像には、30日の位置へ余分な線が伸びる崩れもあります。\n\n**決めてほしいこと**\n今後は `口座別実績.md` をデータ元にして、`2026-12 残高推移.jpg` を上書きする形でよいですか？ よければスキルのスクリプトを直し、上の見た目の崩れもあわせて修正します。",
+        "inferred_failure": false
+      }
+    },
+    {
       "id": "6caaeeb1-5578-43db-88f0-3e0df02da1fc",
       "name": "週次成績の取りまとめ(claude)",
       "provider": "",
@@ -203,10 +260,10 @@
       "schedule": "0 */3 * * *",
       "next_run": "2026-12-08T15:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-08T12:00:27Z",
-        "completed_at": "2026-12-08T12:02:35Z",
-        "duration_seconds": 128,
+        "status": "issue_created",
+        "started_at": "2026-12-08T15:00:16Z",
+        "completed_at": null,
+        "duration_seconds": null,
         "output": "",
         "inferred_failure": false
       }
@@ -215,9 +272,9 @@
       "id": "c71a662f-8bf2-4d2b-b0ed-1a1bdfcc290d",
       "name": "口座別集計",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "0 */2 * * *",
-      "next_run": "2026-12-08T15:00:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
         "started_at": "2026-12-08T13:00:26Z",
@@ -231,9 +288,9 @@
       "id": "18ba6397-fe80-46c0-bb48-7e52803e32e1",
       "name": "口座別週次成績集計",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "30 9 * * 6",
-      "next_run": "2026-12-12T00:30:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
         "started_at": "2026-12-05T00:30:08Z",
@@ -263,9 +320,9 @@
       "id": "9f5533c0-f5df-46e0-b080-7a7f01acc4b4",
       "name": "残高推移グラフ更新(sonnet)",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "0 23 * * *",
-      "next_run": "2026-12-09T14:00:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
         "started_at": "2026-12-08T14:00:34Z",
@@ -279,14 +336,14 @@
       "id": "52f70532-6a7a-4858-9e0c-2770689f6c31",
       "name": "EA-PO推移グラフ更新(sonnet)",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "50 23 * * *",
-      "next_run": "2026-12-08T14:50:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-07T14:50:16Z",
-        "completed_at": "2026-12-07T14:50:54Z",
-        "duration_seconds": 38,
+        "started_at": "2026-12-08T14:50:13Z",
+        "completed_at": "2026-12-08T14:50:55Z",
+        "duration_seconds": 42,
         "output": "",
         "inferred_failure": false
       }
@@ -313,12 +370,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-08T15:00:00Z",
+      "next_run": "2026-12-08T19:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-08T11:00:23Z",
-        "completed_at": "2026-12-08T11:02:16Z",
-        "duration_seconds": 113,
+        "status": "running",
+        "started_at": "2026-12-08T15:00:10Z",
+        "completed_at": null,
+        "duration_seconds": null,
         "output": "",
         "inferred_failure": false
       }
