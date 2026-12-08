@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:30:24.974327+00:00",
+  "updated_at": "2026-12-08T23:45:24.795506+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -64,8 +64,15 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796772600000,
-      "last_run": null
+      "next_run": 1796859000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T23:33:40.649000+00:00",
+        "completed_at": "2026-12-08T23:35:37.448000+00:00",
+        "duration_seconds": 117,
+        "output": "wait-fed-decision)\n- [CNBC: Aussie dollar slips ahead of RBA decision](https://www.cnbc.com/2026/12/08/dollar-aud-euro-federal-reserve-forex.html)\n- [FXStreet: Gold consolidates below $3,800](https://fxstreet.com/news/gold-consolidates-below-3-800-amid-pre-fed-caution-us-dollar-rebound-202612081111)",
+        "inferred_failure": false
+      }
     },
     {
       "id": "b1935323-a86d-48fd-81ef-e6bf345974d8",
