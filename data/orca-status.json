@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:00:26.772322+00:00",
+  "updated_at": "2026-12-08T15:15:25.636905+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -178,13 +178,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796742000000,
+      "next_run": 1796749200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T14:51:38.257000+00:00",
-        "completed_at": "2026-12-08T14:55:09.274000+00:00",
-        "duration_seconds": 211,
-        "output": "20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-08%20口座別実績.md)\n- 署名・frontmatter・実ファイルの内容と更新時刻を確認済み\n- Discordへ指定の `longcat` 名で完了報告を送信済み\n\n9口座は本日分のCSVがなく、レポートでは最終取得残高を表示しています。そのため推定残高には古い口座データが含まれます。\n\n参照Wiki：『Multica: 口座別集計が `operation not permitted` で失敗する』『MT4 の出力を Google ドライブへ（ジャンクション）』",
+        "started_at": "2026-12-08T15:02:40.195000+00:00",
+        "completed_at": "2026-12-08T15:05:42.295000+00:00",
+        "duration_seconds": 182,
+        "output": "とSQLiteを照合し、取引47件の不一致は0件。SQLiteの整合性確認も`ok`でした。\n- 10口座は12月9日分のCSVが未取得のため、レポートに注意書きを入れ、最終取得残高を使用しています。\n- ファイル実体・更新時刻・`*longcat*`署名を確認済みです。Discordにも`longcat`名義で完了報告を送信しました。\n\n保存先：[2026-12-09 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-09%20口座別実績.md)",
         "inferred_failure": false
       }
     },
@@ -258,12 +258,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-08T15:00:00Z",
+      "next_run": "2026-12-08T18:00:00Z",
       "last_run": {
-        "status": "issue_created",
+        "status": "completed",
         "started_at": "2026-12-08T15:00:16Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-08T15:02:00Z",
+        "duration_seconds": 104,
         "output": "",
         "inferred_failure": false
       }
@@ -372,10 +372,10 @@
       "schedule": "0 */4 * * *",
       "next_run": "2026-12-08T19:00:00Z",
       "last_run": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-08T15:00:10Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-08T15:02:45Z",
+        "duration_seconds": 155,
         "output": "",
         "inferred_failure": false
       }
