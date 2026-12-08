@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:45:19.841440+00:00",
+  "updated_at": "2026-12-08T05:00:20.036064+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -149,7 +149,7 @@
       "id": "20ca0259-9f2c-4ae2-a7d6-af7bd7854733",
       "name": "bridge69サイン判断・並行記録(haiku)",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "",
       "next_run": null,
       "last_run": {
