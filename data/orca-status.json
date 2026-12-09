@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:45:25.403215+00:00",
+  "updated_at": "2026-12-09T23:00:25.454659+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -217,11 +217,11 @@
       "schedule": "",
       "next_run": 1796942400000,
       "last_run": {
-        "status": "dispatched",
+        "status": "completed",
         "started_at": "2026-12-09T22:40:42.038000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-09T22:47:13.494000+00:00",
+        "duration_seconds": 391,
+        "output": "%へ上方修正するも、ウォーシュ議長会見で米10年債利回りは4.958%へ低下しドル買い一服（USD/JPYは一時161.68円後に161円台前半）。\n  2. 今夜22:30 JSTの**米11月CPI**（コア前月比+0.2%・前年比+2.9%予想）が1月連続利上げ（織込み70%超）とUSD/JPY 162円・介入警戒ライン攻防の最大トリガー。\n  3. 今朝08:50 JSTの日本11月国内企業物価指数・今夕17:30 JSTのSNB政策金利（0.00%据え置き予想）・明日の日本株メジャーSQに加え、Broadcom好決算等を受けた日経先物60,340円（+1,090円）への急反発に注目。",
         "inferred_failure": false
       }
     },
@@ -407,12 +407,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-09T23:00:00Z",
+      "next_run": "2026-12-10T03:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-09T19:00:24Z",
-        "completed_at": "2026-12-09T19:02:14Z",
-        "duration_seconds": 110,
+        "status": "running",
+        "started_at": "2026-12-09T23:00:11Z",
+        "completed_at": null,
+        "duration_seconds": null,
         "output": "",
         "inferred_failure": false
       }
