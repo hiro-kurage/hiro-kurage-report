@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:00:26.027690+00:00",
+  "updated_at": "2026-12-09T13:15:25.813996+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T09:03:07.796000+00:00",
-        "completed_at": "2026-12-09T09:03:40.920000+00:00",
-        "duration_seconds": 33,
-        "output": "writing the diary, as the parallel mode specifies, and recorded the market note only.\n- **Discord:** sent with sender `bridge69(haiku)` and heading 【試運転・haiku】.\n\nI did not read the production `decisions.csv`, `notes.csv`, or the production signal diary, as CHECK.md requires for independent judgment.",
+        "started_at": "2026-12-09T13:03:05.713000+00:00",
+        "completed_at": "2026-12-09T13:03:44.498000+00:00",
+        "duration_seconds": 39,
+        "output": "断し直すか: 73003が決済されるか、JPY売の偏りが解消されれば、TAKEを検討できます。\n\n**実行したこと**\n- `check.py` は「並行の記録: haiku」で始まり、健全性は正常でした。\n- 記録: `decide.py` で SKIP を記録（`B69_WHO=haiku` を付与）。\n- 日記: `diary.py` は並行の記録のため日記を作らず、要点のみ記録されました。\n- Discord: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信済みです。\n\nObsidianの「サイン日記」と本番側の `records/` は読んでいません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1796906400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T12:42:41.473000+00:00",
-        "completed_at": "2026-12-09T12:42:48.811000+00:00",
-        "duration_seconds": 7,
-        "output": "では、未判断の候補がなかったので、TAKE・SKIP・WAITのどれも記録していません。\n\n- `check.py` の先頭は「本番の記録」と「【実取引】」で、確認の条件を満たしていました。\n- 健全性は正常で、v2 EAも正常です。実取引はON（2026-11-28 18:32から）です。\n- 擬似建玉は3本（USDJPY、AUDJPY、GBPUSD）で、すべて含み益です。実建玉も3本です。\n- 日記は `--note` なしで更新しました（12/8と12/9のサイン日記）。\n- CHECK.mdの手順4により、Discordには送っていません（CLOSEを記録したときだけ送る決まりです）。",
+        "started_at": "2026-12-09T13:03:05.298000+00:00",
+        "completed_at": "2026-12-09T13:03:41.993000+00:00",
+        "duration_seconds": 37,
+        "output": "があります。\n- 相場は H4 SMA10/30=下、日足は 200 日線の下です。サイン前の 24 時間で +60pips 上げています。\n- 73003 の決済後、または FOMC 通過後に JPY 売りの偏りが解消していれば TAKE していました。\n\n**調べたこと**\n- RBA の決定は 12/8 に終わっています。\n- 今夜の AUD 固有の指標は不明です。\n- 今夜から明日にかけては、RBNZ と BoC（12/9）、SNB と米 11 月 CPI（12/10）があります。\n\n日記は `2026-12-09 サイン日記.md` を更新済みで、Discord にも送信しました。",
         "inferred_failure": false
       }
     },
@@ -192,15 +192,24 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796821200000,
+      "next_run": 1796828400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T11:02:41.357000+00:00",
-        "completed_at": "2026-12-09T11:04:49.107000+00:00",
-        "duration_seconds": 128,
-        "output": "loud~md~obsidian/Documents/iclouddriver/2026-12-09%20口座別実績.md)。実ファイルとmtime（20:04 JST）、`*longcat*`署名を確認済みです。\n\nDriveのCSV11件は同期CSVと内容が一致し、SQLiteとの照合も差異0（残高11口座、未決済9件、決済43件）でした。SQLite整合性チェックは`ok`です。本日推定残高は**1,214,634円**。9口座のCSVは本日未更新のため、レポートに最終取得残高を使った旨を記載しています。\n\nDiscordへ`longcat`名義で完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-09T13:02:41.368000+00:00",
+        "completed_at": "2026-12-09T13:05:17.114000+00:00",
+        "duration_seconds": 156,
+        "output": "べて一致。CSVの残高・取引行とSQLiteの照合も差異0、DB整合性チェックは `ok` でした。\n- レポートを読み戻し、`*longcat*` 署名とmtime（22:04 JST）を確認しました。\n- 9口座は本日のCSV未取得のため、最終取得値を使用しています。\n- Discordへ `longcat` 名義で完了報告を送信しました。\n\n[2026-12-09 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-09%20口座別実績.md)",
         "inferred_failure": false
       }
+    },
+    {
+      "id": "83dbcc43-bdea-4ede-ab49-4244d48f2b8a",
+      "name": "朝のブリーフィング(antigravity/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1796856000000,
+      "last_run": null
     },
     {
       "id": "57ec7171-81b0-4388-adb3-4f5f4d6a6335",
@@ -366,9 +375,9 @@
       "id": "697b872e-d70b-4fcb-8183-7bc5573dd7ba",
       "name": "朝のブリーフィング(hermes/longcat)",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "40 7 * * *",
-      "next_run": "2026-12-09T22:40:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
         "started_at": "2026-12-08T22:40:10Z",
