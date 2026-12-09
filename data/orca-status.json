@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:00:24.193666+00:00",
+  "updated_at": "2026-12-09T00:15:23.522313+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T16:03:05.833000+00:00",
-        "completed_at": "2026-12-08T16:03:48.038000+00:00",
-        "duration_seconds": 42,
-        "output": "ーケットウォッチ（USDJPY・EURUSDはNeutral、FOMCはJST 12/10 04:00）を読みました。GBP・JPYの今後2時間以内の重要指標は検索では見つからず、時刻は「不明」と記録しています。WAITの条件に当たらないためTAKEにしました。\n- **日記**: 並行の記録なので `diary.py` は日記を作らず、要点だけ記録されました。\n- **未読のもの**: 手順どおり本番側の `decisions.csv`・`notes.csv`・サイン日記は読んでいません。\n- **発注**: 行っていません（`decide.py` の出力にも「実取引」の行は出ていません）。",
+        "started_at": "2026-12-09T00:03:07.975000+00:00",
+        "completed_at": "2026-12-09T00:04:00.969000+00:00",
+        "duration_seconds": 53,
+        "output": "4・日足は逆向きですが、判断の決め手にはしていません。同方向の73002と重なるものの同ロットで損失見込みは20円。JPY売りは160.5〜160.9円の介入警戒がテールリスク。\n- **健全性**: 正常。並行の記録（haiku）であることを `check.py` の先頭で確認してから記録しました。\n- **日記**: 並行の記録なので日記ファイルは作られません（想定どおり。要点だけ記録）。\n\nDiscordの送信文には、`73003（一目ではなくMACrossADX）` という余計な語句が入っています。ロジック名の説明として誤りではありませんが、紛らわしい書き方でした。次回からは避けます。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1796820000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T16:03:05.475000+00:00",
-        "completed_at": "2026-12-08T16:04:11.963000+00:00",
-        "duration_seconds": 66,
-        "output": "ts-await-boe-and-boj-rate)\n- [FXStreet: BoE Greene発言](https://www.fxstreet.com/news/boes-greene-warns-bank-is-behind-the-curve-hints-at-further-tightening-202612031451)\n- [Admiral Markets: 12月の中銀会合日程](https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times)",
+        "started_at": "2026-12-09T00:03:07.592000+00:00",
+        "completed_at": "2026-12-09T00:04:07.237000+00:00",
+        "duration_seconds": 60,
+        "output": "- H4は下向きで、日足も20・50・200日線の下です。\n  - AUDの買いは73002と合わせて2本になりました。\n\nサイン日記の更新とDiscordへの送信も済んでいます。擬似建玉は6本です。\n\n出典（指標の確認に使用。ほかに当日のブリーフィングを参照）:\n- [RBA公式声明（12/8 据え置き）](https://www.rba.gov.au/media-releases/2026/mr-26-33.html)\n- [China CPI（FinanceCalendar、ブリーフィング経由）](https://www.financecalendar.com/china-cpi/)",
         "inferred_failure": false
       }
     },
@@ -265,12 +265,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-09T00:00:00Z",
+      "next_run": "2026-12-09T03:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T21:00:13Z",
-        "completed_at": "2026-12-08T21:01:41Z",
-        "duration_seconds": 88,
+        "started_at": "2026-12-09T00:00:26Z",
+        "completed_at": "2026-12-09T00:02:27Z",
+        "duration_seconds": 121,
         "output": "",
         "inferred_failure": false
       }
