@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:00:24.917958+00:00",
+  "updated_at": "2026-12-09T09:15:24.815089+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T00:03:07.975000+00:00",
-        "completed_at": "2026-12-09T00:04:00.969000+00:00",
-        "duration_seconds": 53,
-        "output": "4・日足は逆向きですが、判断の決め手にはしていません。同方向の73002と重なるものの同ロットで損失見込みは20円。JPY売りは160.5〜160.9円の介入警戒がテールリスク。\n- **健全性**: 正常。並行の記録（haiku）であることを `check.py` の先頭で確認してから記録しました。\n- **日記**: 並行の記録なので日記ファイルは作られません（想定どおり。要点だけ記録）。\n\nDiscordの送信文には、`73003（一目ではなくMACrossADX）` という余計な語句が入っています。ロジック名の説明として誤りではありませんが、紛らわしい書き方でした。次回からは避けます。",
+        "started_at": "2026-12-09T09:03:07.796000+00:00",
+        "completed_at": "2026-12-09T09:03:40.920000+00:00",
+        "duration_seconds": 33,
+        "output": "writing the diary, as the parallel mode specifies, and recorded the market note only.\n- **Discord:** sent with sender `bridge69(haiku)` and heading 【試運転・haiku】.\n\nI did not read the production `decisions.csv`, `notes.csv`, or the production signal diary, as CHECK.md requires for independent judgment.",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1796820000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T00:03:07.592000+00:00",
-        "completed_at": "2026-12-09T00:04:07.237000+00:00",
-        "duration_seconds": 60,
-        "output": "- H4は下向きで、日足も20・50・200日線の下です。\n  - AUDの買いは73002と合わせて2本になりました。\n\nサイン日記の更新とDiscordへの送信も済んでいます。擬似建玉は6本です。\n\n出典（指標の確認に使用。ほかに当日のブリーフィングを参照）:\n- [RBA公式声明（12/8 据え置き）](https://www.rba.gov.au/media-releases/2026/mr-26-33.html)\n- [China CPI（FinanceCalendar、ブリーフィング経由）](https://www.financecalendar.com/china-cpi/)",
+        "started_at": "2026-12-09T09:03:07.501000+00:00",
+        "completed_at": "2026-12-09T09:04:18.291000+00:00",
+        "duration_seconds": 71,
+        "output": "サインの向きと一致していました。\n  - 2時間以内の重要指標は確認できませんでした。次は BoC が 23:45 JST、FOMC が 12/10 04:00 JST です。\n  - 英国の本日の指標は調べきれず、「不明」と記録しました。\n  - GBP の擬似建玉はなく、通貨の偏りは増えません。\n- **日記と通知:** `diary.py` で日記を更新し、Discord にも送信しました。擬似建玉は4本です。\n\nTAKE の記録そのものは通りました。`diary.py` の出力には 12/3 と 12/7 の日記も更新したと出ていて、今回の作業範囲より多いので、念のためお知らせします。",
         "inferred_failure": false
       }
     },
@@ -80,13 +80,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796806800000,
+      "next_run": 1796824800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T04:00:40.929000+00:00",
-        "completed_at": "2026-12-09T04:01:52.651000+00:00",
-        "duration_seconds": 72,
-        "output": "- **GOLD:** 3735〜3771のbearish OB内にいます。FOMC前のため待ちとしました。\n- **FOMCが12/10 04:00（JST）にあります。** 次の18:00と23:00のチェックは発表前、翌08:30は発表後になります。22:30には米CPIも控えています。\n- **データ蓄積のみの7ペアは更新が止まっています。** `ohlc.csv`が10/20から動いていません。EAかチャートの確認が必要です。\n- `status.csv`の鮮度は問題なく、Drive同期遅れもありませんでした。\n- 日記は`2026-12-09 Trade日記.md`に追記しました。",
+        "started_at": "2026-12-09T09:00:41.265000+00:00",
+        "completed_at": "2026-12-09T09:01:58.546000+00:00",
+        "duration_seconds": 77,
+        "output": "この通知は、先ほど Drive の同期待ちに使った60秒の待機が終わったという知らせです。待機はすでに済んでいて、18:00 のチェックも完了しています。追加の対応は要りません。",
         "inferred_failure": false
       }
     },
@@ -192,13 +192,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796806800000,
+      "next_run": 1796814000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T07:02:41.106000+00:00",
-        "completed_at": "2026-12-09T07:05:37.745000+00:00",
+        "started_at": "2026-12-09T09:02:41.168000+00:00",
+        "completed_at": "2026-12-09T09:05:38.069000+00:00",
         "duration_seconds": 177,
-        "output": "obsidian/Documents/iclouddriver/2026-12-09%20口座別実績.md)に保存しました。\n\n- 本日推定残高：**1,214,605円**\n- Google DriveとPC内のCSV 11件は内容一致。SQLiteとの照合もA行11件、O行10件、C行42件すべて差異0で、DB整合性チェックは `ok` でした。\n- 保存ファイルの実体・署名・更新時刻（12月9日 16:04 JST）を確認しました。\n- 11口座中9口座のCSVは本日更新されておらず、その口座は最終取得残高を使っています。\n- Discordへ指定の完了報告を送信し、成功を確認しました。",
+        "output": "12-09%20口座別実績.md)\n- 本日推定残高：**1,214,634円**（JPY 1,176,028円＋USD 241.29ドル×160円）\n- Drive上のCSV 11件と同期CSV本文は一致。DBとの照合も **A 11件・O 8件・C 45件すべて差異0**、`integrity_check` は `ok` でした。\n- 保存後の実体・mtime（18:04 JST）・末尾の `*longcat*` を確認し、指定のDiscord完了報告を **longcat** 名義で送信しました。\n- なお、11口座のうち9口座は本日CSVがなく、残高は各口座の最終取得値を含む推定です。",
         "inferred_failure": false
       }
     },
@@ -272,12 +272,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-09T09:00:00Z",
+      "next_run": "2026-12-09T12:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T06:00:28Z",
-        "completed_at": "2026-12-09T06:02:31Z",
-        "duration_seconds": 123,
+        "started_at": "2026-12-09T09:00:40Z",
+        "completed_at": "2026-12-09T09:03:04Z",
+        "duration_seconds": 144,
         "output": "",
         "inferred_failure": false
       }
