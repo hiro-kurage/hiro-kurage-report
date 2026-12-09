@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:45:25.937374+00:00",
+  "updated_at": "2026-12-09T15:00:25.624441+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -39,8 +39,15 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796827800000,
-      "last_run": null
+      "next_run": 1796914200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-09T14:53:41.366000+00:00",
+        "completed_at": "2026-12-09T14:53:53.834000+00:00",
+        "duration_seconds": 12,
+        "output": "026-10-25` で、2026-10-25以降に確定損益のあるEAを41件書き出しました。\n- **プッシュ**: `data/ea-po-data.json` をコミットして `main` にプッシュしました（コミット 8594a46d）。\n\n確認URL: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html\n\nEA名の対応づけ用に `2026-11-06 EA一覧.md` を読みましたが、スクリプトにはその内容を渡していません。ダッシュボード上のEA名がこの一覧どおりに表示されているかは、ページを開いて確認していません。",
+        "inferred_failure": false
+      }
     },
     {
       "id": "2c2fc4db-0b6a-4ae8-a3c1-18a135d94034",
@@ -393,12 +400,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-09T15:00:00Z",
+      "next_run": "2026-12-09T19:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-09T11:00:17Z",
-        "completed_at": "2026-12-09T11:02:28Z",
-        "duration_seconds": 131,
+        "status": "running",
+        "started_at": "2026-12-09T15:00:12Z",
+        "completed_at": null,
+        "duration_seconds": null,
         "output": "",
         "inferred_failure": false
       }
