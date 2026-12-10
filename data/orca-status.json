@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:45:26.051626+00:00",
+  "updated_at": "2026-12-10T23:00:32.880741+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -233,11 +233,11 @@
       "schedule": "",
       "next_run": 1797028800000,
       "last_run": {
-        "status": "dispatched",
+        "status": "completed",
         "started_at": "2026-12-10T22:41:02.572000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-10T22:47:23.148000+00:00",
+        "duration_seconds": 381,
+        "output": "ST・Yahoo Finance）と介入警戒ゾーンに再突入し、日本当局の口先介入が強化。EUR/USDは1.0767ドルへ下落し下値模索。\n  - 大阪日経225先物は58,300円（-1,730円安）へ急落しており、09:00 JSTの12月限メジャーSQ算出と重なる寄り付き前後の乱高下に要警戒。\n  - 本日は日本当局の介入ヘッドラインを筆頭に、16:00 JSTの英10月GDP、翌12日04:00 JST以降のウォラー／クック両FRB理事発言と来週の日銀・ECB会合前の週末調整に注意。\n- **Discord通知**: `longcat` 名義で「ブリーフィング資料作成完了」を送信済み。",
         "inferred_failure": false
       }
     },
