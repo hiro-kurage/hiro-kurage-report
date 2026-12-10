@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:45:24.216473+00:00",
+  "updated_at": "2026-12-10T22:00:25.978986+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -457,10 +457,10 @@
       "schedule": "0 7 * * *",
       "next_run": null,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-09T22:00:33+00:00",
-        "completed_at": "2026-12-09T22:13:05+00:00",
-        "duration_seconds": 752,
+        "status": "waiting_model",
+        "started_at": "2026-12-10T22:00:16+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
         "output": "",
         "inferred_failure": false
       }
