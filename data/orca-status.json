@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T15:00:33.820294+00:00",
+  "updated_at": "2026-12-10T15:15:25.625658+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T02:03:06.763000+00:00",
-        "completed_at": "2026-12-10T02:03:53.260000+00:00",
-        "duration_seconds": 46,
-        "output": "end反転の順張りで、サインから0.1時間、-8pips（SL幅の8%）と小さい動きです。\n- **注意点:** H4 SMA10/30は上向き、RSI14は74で、逆行気味です。ただCHECK.mdの基準では「H4と逆というだけでは見送らない」ので、理由の一つとして書くにとどめました。\n- **指標:** JPY側の08:50企業物価は通過済み、米CPIは22:30 JSTで2時間以上先です。英国の本日の重要指標は、Obsidianにもweb検索にも見つからず「不明」と記録しました。\n\n記録は `records/` に入っています。日記は並行の記録のため作られず、要点だけが記録されています。",
+        "started_at": "2026-12-10T15:03:09.480000+00:00",
+        "completed_at": "2026-12-10T15:03:58.742000+00:00",
+        "duration_seconds": 49,
+        "output": "。\n  - 相場は、H4 SMA10/30が上、日足は20・50・200日線の下、24時間で約95pips下落。\n  - 上限は問題なし。2026年のPFは1.62。既存の GBPUSD 買い（78001）と逆向きで、一部相殺になる。\n- **記録:** `decide.py` で TAKE を記録。`diary.py` は並行の記録なので日記は作らず、要点だけ記録。\n- **Discord:** `bridge69(haiku)` の差出人、見出し「【試運転・haiku】」で送信済み。\n\nObsidianの当日（12/11）のブリーフィングは未作成で、前日（12/10）のものを参照しました。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1796992800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T12:42:42.748000+00:00",
-        "completed_at": "2026-12-10T12:42:52.036000+00:00",
-        "duration_seconds": 9,
-        "output": "今回の `check.py` は「本番の記録」「【実取引】」と出て、健全性は正常でした。未判断の候補はなかったので、TAKE・SKIP・WAITの記録も発注もしていません。やったのは日記の更新（`diary.py`、`--note` なし）だけです。\n\n- **実取引:** ON、v2 EAは正常です。\n- **建玉:** 擬似建玉は3本（上限16）、実建玉も3本です。\n- **損失:** 今日の確定損失は0円（上限5,212円）、損失見込みは104円です。\n- **Discord:** CHECK.mdの手順4に従い、送っていません（CLOSEを記録したときだけ送るため）。",
+        "started_at": "2026-12-10T15:03:09.255000+00:00",
+        "completed_at": "2026-12-10T15:04:13.072000+00:00",
+        "duration_seconds": 64,
+        "output": ":**\n  - Supertrend 反転の順張りで、サインから 0.1 時間、不利な動きは +2pips でした。\n  - 2026年の PF は 1.62 です。\n  - H4 SMA10/30 は上向き、日足は 20/50/200 日線の下でした。\n  - GBP/USD の重要指標は直近2時間にありません。\n- **不明点:** 12/10 22:30 JST の米11月CPIは通過済みですが、結果は確認できませんでした。英国指標の12/11の日程も不明です。判断理由と日記には「不明」と書いています。\n- **記録と通知:** サイン日記は更新済みで、Discord にも送信しました。",
         "inferred_failure": false
       }
     },
@@ -119,8 +119,15 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796914800000,
-      "last_run": null
+      "next_run": 1796929200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-10T15:03:02.205000+00:00",
+        "completed_at": "2026-12-10T15:05:37.845000+00:00",
+        "duration_seconds": 156,
+        "output": "Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11 マーケットウォッチ.md>) に、00:05 JST時点の調査結果を記録し、末尾にLing-finと署名しました。前回からの判断変更は、USD/JPYが短期強気、EUR/USDが短期弱気です。米CPIの主要数値は予想どおりだったため、値動きの原因とは断定していません。\n\n保存内容を読み直して確認済みです。指定の文面をLing-fin名義でDiscordへ送信し、成功応答を確認しました。Wiki参照ページ：`_wiki/specs/fx-market-watch.md`。",
+        "inferred_failure": false
+      }
     },
     {
       "id": "9d165f15-fd17-46cc-98be-fa71b2f4b0a8",
@@ -208,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796914800000,
+      "next_run": 1796922000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T13:02:42.728000+00:00",
-        "completed_at": "2026-12-10T13:06:37.225000+00:00",
-        "duration_seconds": 234,
-        "output": "uments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-10%20口座別実績.md)へ保存しました。\n\nDrive CSV 11件と同期ファイルのSHA-256は全件一致し、SQLite照合も A=11、O=6、C=43、差異0でした。DB整合性は `ok`。レポートの読み戻し、署名、mtimeも確認済みです。\n\n本日推定残高は **1,214,692円**。9口座は当日CSV未取得の最終残高を含み、48時間窓外の未照合決済7件もレポートに注記しました。Discordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-10T15:03:02.209000+00:00",
+        "completed_at": "2026-12-10T15:05:30.589000+00:00",
+        "duration_seconds": 148,
+        "output": "bile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)\n- 本日推定残高：**1,214,697円**\n- Drive原本と同期CSV 11件はすべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性検査は`ok`でした。保存後の実体・mtime・frontmatter・`*longcat*`署名も確認済みです。\n- 注意：本日CSVがあるのはOandaのみで、他10口座は最終取得残高を含みます。また48時間窓外の未取得取引7件は損益未反映としてレポートに記載しています。",
         "inferred_failure": false
       }
     },
@@ -304,12 +311,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-10T15:00:00Z",
+      "next_run": "2026-12-10T18:00:00Z",
       "last_run": {
-        "status": "issue_created",
+        "status": "completed",
         "started_at": "2026-12-10T15:00:23Z",
-        "completed_at": null,
-        "duration_seconds": null,
+        "completed_at": "2026-12-10T15:01:59Z",
+        "duration_seconds": 96,
         "output": "",
         "inferred_failure": false
       }
