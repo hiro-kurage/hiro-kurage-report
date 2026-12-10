@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:00:32.880741+00:00",
+  "updated_at": "2026-12-10T23:15:24.913029+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796943600000,
+      "next_run": 1796958000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T19:03:02.402000+00:00",
-        "completed_at": "2026-12-10T19:06:10.562000+00:00",
-        "duration_seconds": 188,
-        "output": "6-12-11 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11 マーケットウォッチ.md>)の先頭に、04:05 JST時点の調査結果を追記しました。[米株安の拡大](https://fx.minkabu.jp/news/386835)を踏まえた警戒点を記録し、為替の短期方向判断は維持しています。保存内容とLing-finの署名を確認し、指定のDiscord通知も送信しました。\n\nWiki参照：`FX マーケットウォッチ スキル仕様`",
+        "started_at": "2026-12-10T23:03:02.621000+00:00",
+        "completed_at": "2026-12-10T23:05:24.359000+00:00",
+        "duration_seconds": 142,
+        "output": "[2026-12-11 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11 マーケットウォッチ.md>) のfrontmatter直後に、08:04 JST時点の調査結果を追記しました。米株の約3%安での引けとEUR/USDの下値更新を記録し、末尾の「Ling-fin」署名まで確認済みです。指定のDiscord通知も送信できました。\n\n参照Wiki：**FX マーケットウォッチ スキル仕様**。",
         "inferred_failure": false
       }
     },
@@ -215,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796943600000,
+      "next_run": 1796950800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T21:03:02.536000+00:00",
-        "completed_at": "2026-12-10T21:05:09.397000+00:00",
-        "duration_seconds": 127,
-        "output": "an/Documents/iclouddriver/2026-12-11%20口座別実績.md)へ保存しました。本日推定残高は**1,213,045円**です。\n\nDrive原本と同期CSVは11件すべて一致し、CSVの残高・取引行とSQLiteにも差異はありませんでした。SQLiteの整合性検査は`ok`。レポート本文とmtime（12月11日 06:04:10 JST）を確認し、Discordへ`longcat`名義で完了報告を送信しました。\n\n注記として、**9口座のCSVは本日分未取得**のため最終取得残高を含みます。また、決済結果の取りこぼしが**7件**あり、その損益は未反映です。",
+        "started_at": "2026-12-10T23:03:02.626000+00:00",
+        "completed_at": "2026-12-10T23:04:53.253000+00:00",
+        "duration_seconds": 111,
+        "output": "行も SQLite と照合して差異はありません。DB の整合性チェックも `ok` です。\n\n- 本日推定残高：**1,213,045円**\n- 保存先：[2026-12-11 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)\n- Discord：`longcat` 名義で完了報告を送信済み\n- レポートには当日 CSV 未取得の9口座と、48時間窓外の未反映取引7件を記載しています。残高合計には最終取得値を含みます。",
         "inferred_failure": false
       }
     },
