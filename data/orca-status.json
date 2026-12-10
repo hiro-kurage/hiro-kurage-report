@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:45:25.428646+00:00",
+  "updated_at": "2026-12-10T18:00:28.489978+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -313,10 +313,10 @@
       "schedule": "0 */3 * * *",
       "next_run": "2026-12-10T18:00:00Z",
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-10T15:00:23Z",
-        "completed_at": "2026-12-10T15:01:59Z",
-        "duration_seconds": 96,
+        "status": "issue_created",
+        "started_at": "2026-12-10T18:00:18Z",
+        "completed_at": null,
+        "duration_seconds": null,
         "output": "",
         "inferred_failure": false
       }
