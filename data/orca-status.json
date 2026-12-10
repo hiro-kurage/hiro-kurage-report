@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:00:25.434804+00:00",
+  "updated_at": "2026-12-10T03:15:24.382046+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -199,13 +199,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796871600000,
+      "next_run": 1796878800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T01:02:42.079000+00:00",
-        "completed_at": "2026-12-10T01:06:32.100000+00:00",
-        "duration_seconds": 230,
-        "output": "査も `ok`\n- レポートの実体、mtime、末尾の `*longcat*` を確認済み\n- Discordへ `longcat` 名義で完了報告を送信済み\n\n[2026-12-10 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-10%20口座別実績.md)\n\n本日CSVがあったのは11口座中2口座で、推定残高には他の9口座の最終取得値も含まれています。SQLiteには48時間窓を超えた未反映取引が7件あり、レポート内に注意を記載しています。",
+        "started_at": "2026-12-10T03:02:38.181000+00:00",
+        "completed_at": "2026-12-10T03:05:00.616000+00:00",
+        "duration_seconds": 142,
+        "output": "別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-10%20口座別実績.md) に保存しました。\n\nDrive CSVとSQLiteの照合は差異0、DB検査は `ok`。保存後の実ファイルとmtime、末尾の `*longcat*` も確認済みです。本日推定残高は **1,214,692円**。本日のCSV未取得が9口座あり、各口座の最終取得残高を含めた推定値です。\n\nDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
@@ -295,12 +295,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-10T03:00:00Z",
+      "next_run": "2026-12-10T06:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T00:00:23Z",
-        "completed_at": "2026-12-10T00:02:22Z",
-        "duration_seconds": 119,
+        "started_at": "2026-12-10T03:00:38Z",
+        "completed_at": "2026-12-10T03:02:10Z",
+        "duration_seconds": 92,
         "output": "",
         "inferred_failure": false
       }
@@ -407,12 +407,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */4 * * *",
-      "next_run": "2026-12-10T03:00:00Z",
+      "next_run": "2026-12-10T07:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-09T23:00:11Z",
-        "completed_at": "2026-12-09T23:02:14Z",
-        "duration_seconds": 123,
+        "started_at": "2026-12-10T03:00:33Z",
+        "completed_at": "2026-12-10T03:02:49Z",
+        "duration_seconds": 136,
         "output": "",
         "inferred_failure": false
       }
