@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:00:31.150949+00:00",
+  "updated_at": "2026-12-11T07:15:29.629515+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796972400000,
+      "next_run": 1796986800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T03:03:02.739000+00:00",
-        "completed_at": "2026-12-11T03:06:50.282000+00:00",
-        "duration_seconds": 228,
-        "output": "ter直後に、12:06 JSTの調査結果を追記し、読み戻して確認しました。財務相・財務官の[円安けん制発言](https://fx.minkabu.jp/news/386876)と[日経平均の前引け急落](https://s.kabutan.jp/news/n202612110614/)を反映し、USD/JPYは強気、EUR/USDは弱気の短期判断を維持しています。重要度は★4、末尾の署名はLing-finです。\n\nDiscordには指定の文面をLing-fin名義で送信できました。Wikiは「FX マーケットウォッチ スキル仕様」「EA運用のマイルールと教訓」を読み取り専用で参照しました。",
+        "started_at": "2026-12-11T07:03:03.025000+00:00",
+        "completed_at": "2026-12-11T07:06:01.164000+00:00",
+        "duration_seconds": 178,
+        "output": "le Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11 マーケットウォッチ.md>) のfrontmatter直後に、16:05 JST時点の調査結果を追記しました。[日経平均の大引けは3.76％安](https://minkabu.jp/news/4683123)と前引けから下げが拡大しましたが、USD/JPY・EUR/USDの方向判断は維持しています。既存記録と「Ling-fin」署名を確認し、指定のDiscord通知も送信しました。\n\nWiki参照：`_wiki/specs/fx-market-watch.md`",
         "inferred_failure": false
       }
     },
@@ -215,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796972400000,
+      "next_run": 1796979600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T05:03:02.958000+00:00",
-        "completed_at": "2026-12-11T05:05:22.406000+00:00",
-        "duration_seconds": 139,
-        "output": "た。\n\n- レポート：[2026-12-11 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)\n- 本日推定残高：**1,213,155円**\n- DriveのCSV 11件と同期ファイルは全件一致し、CSVとSQLiteの照合差異は0件。SQLite整合性は `ok`、レポート実体と更新時刻も確認済みです。\n- 11口座中9口座のCSVは古いデータのため、最終取得値を含む推定残高です。未反映の決済結果も7件あります。",
+        "started_at": "2026-12-11T07:03:03.038000+00:00",
+        "completed_at": "2026-12-11T07:05:54.444000+00:00",
+        "duration_seconds": 171,
+        "output": "](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)に保存しました。\n\n推定残高は **1,213,155円**です。Driveと同期CSVの11件、DBの残高・取引を照合し、差異はありませんでした。DB整合性も`ok`です。レポートには当日CSV未取得の9口座と、損益未反映の既存ポジション7件が記載されています。保存後の実体・mtime・`*longcat*`署名を確認し、Discordへ`longcat`名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
