@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:00:27.434829+00:00",
+  "updated_at": "2026-12-11T11:15:24.916124+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796986800000,
+      "next_run": 1797001200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T07:03:03.025000+00:00",
-        "completed_at": "2026-12-11T07:06:01.164000+00:00",
-        "duration_seconds": 178,
-        "output": "le Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11 マーケットウォッチ.md>) のfrontmatter直後に、16:05 JST時点の調査結果を追記しました。[日経平均の大引けは3.76％安](https://minkabu.jp/news/4683123)と前引けから下げが拡大しましたが、USD/JPY・EUR/USDの方向判断は維持しています。既存記録と「Ling-fin」署名を確認し、指定のDiscord通知も送信しました。\n\nWiki参照：`_wiki/specs/fx-market-watch.md`",
+        "started_at": "2026-12-11T11:03:03.333000+00:00",
+        "completed_at": "2026-12-11T11:05:30.957000+00:00",
+        "duration_seconds": 148,
+        "output": "//query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)ではUSD/JPYが161.35円を下回り、[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)は1.08ドルを上回ったため、両ペアの短期判断を中立に変更しました。指定の完了通知もLing-fin名義でDiscordへ送信済みです。\n\n参照したWikiページ：`_wiki/specs/fx-market-watch.md`",
         "inferred_failure": false
       }
     },
@@ -215,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796986800000,
+      "next_run": 1796994000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T09:03:02.923000+00:00",
-        "completed_at": "2026-12-11T09:06:19.634000+00:00",
-        "duration_seconds": 197,
-        "output": "n/Documents/iclouddriver/2026-12-11%20口座別実績.md)に保存しました。\n\n本日推定残高は **1,213,121円** です。Drive原本と同期CSVは11件すべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性確認は`ok`でした。保存本文・署名・mtime（18:05 JST）も確認し、Discordへ`longcat`名義で完了報告を送信しました。\n\nただし、本日更新された口座CSVは11口座中2口座で、残り9口座は最終取得残高を含みます。また、決済結果が未反映の取引が7件あります。これらの注意点もDiscordに記載しました。",
+        "started_at": "2026-12-11T11:03:03.339000+00:00",
+        "completed_at": "2026-12-11T11:05:51.823000+00:00",
+        "duration_seconds": 168,
+        "output": "**（9口座は本日CSV未更新のため、最終取得残高を含みます）\n- [2026-12-11 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md) を読み戻し、frontmatter、`*longcat*`署名、mtime（20:04 JST）を確認済み\n- Drive原本11件を取り込み、CSV行とSQLiteの照合差異は0件。SQLite整合性は `ok`\n- 既存の未反映決済7件は損益未反映としてレポートに記載しました",
         "inferred_failure": false
       }
     },
