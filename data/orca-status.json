@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:00:27.647958+00:00",
+  "updated_at": "2026-12-11T19:15:27.580504+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -55,13 +55,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797015600000,
+      "next_run": 1797102000000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-10T19:03:02.397000+00:00",
-        "completed_at": "2026-12-10T19:04:09.802000+00:00",
-        "duration_seconds": 67,
-        "output": "方と、AI駆動開発で速く効率的になる可能性をまとめた。メモにない定義・図・事例は補っていない（confidence: medium） |\n| 更新ページ | `concepts/sier-fde-transformation`、`concepts/ai-era-engineer-skills`（新ページへのリンクを足しただけ） |\n| 記録のみ／削除／要判断 | どれもなし |\n| ページ総数 | 141 |\n| lint | すべて 0 件 |\n\nindex と log.md も更新し、`--commit` で台帳に反映済みです。続けて `--check` をかけると「変更なし」と出ました。",
+        "status": "dispatched",
+        "started_at": "2026-12-11T19:03:01.752000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797015600000,
+      "next_run": 1797030000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T15:03:03.430000+00:00",
-        "completed_at": "2026-12-11T15:05:29.384000+00:00",
-        "duration_seconds": 146,
-        "output": "nts/iclouddriver/2026-12-12%20マーケットウォッチ.md) のfrontmatter直後に、00:05 JSTの調査結果を記録しました。EUR/USDは前回の確認水準1.08ドルを再び下回り、USD/JPYは161.2円前後で短期中立を維持しています。[参考レート](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)\n\nWikiの「FX マーケットウォッチ スキル仕様」を参照しました。指定のDiscord通知は **Ling-fin** 名義で送信済みです。",
+        "started_at": "2026-12-11T19:03:01.766000+00:00",
+        "completed_at": "2026-12-11T19:05:28.527000+00:00",
+        "duration_seconds": 147,
+        "output": "[2026-12-12 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12 マーケットウォッチ.md>) のfrontmatter直後に、04:04 JST時点の調査結果を追記しました。USD/JPYは注視水準の161.35円を小幅に回復しましたが、方向判断は中立を維持しています。既存記録と「Ling-fin」の署名を確認し、指定のDiscord通知も送信済みです。\n\n参照したWiki: 「FX マーケットウォッチ スキル仕様」",
         "inferred_failure": false
       }
     },
@@ -231,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797015600000,
+      "next_run": 1797022800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T17:03:03.736000+00:00",
-        "completed_at": "2026-12-11T17:05:54.070000+00:00",
-        "duration_seconds": 170,
-        "output": "12%20口座別実績.md)に保存しました。読み戻しとmtimeを確認し、末尾の`*longcat*`も確認済みです。\n\nDrive上のCSV 11件とPC内同期版はMD5がすべて一致しました。CSVのA行11件、O行6件、C行33件についてSQLiteとの照合差異は0件で、`integrity_check`も`ok`でした。\n\n本日推定残高は**1,213,121円**です。ただし、11口座中9口座は本日CSV未取得のため最終取得残高を含む推定値です。また、48時間超の未照合取引が7件あり、損益に未反映です。この注意点も含め、指定のlongcat名義でDiscordへ完了報告を送信しました。",
+        "started_at": "2026-12-11T19:03:01.768000+00:00",
+        "completed_at": "2026-12-11T19:06:01.228000+00:00",
+        "duration_seconds": 179,
+        "output": "nts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12%20口座別実績.md)へ保存しました。読み戻して内容・署名・更新時刻を確認済みです。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合もA行11件・O行7件・C行33件で差異0、`integrity_check`は`ok`でした。本日推定残高は**1,213,121円**です。CSVが本日更新されたのは2口座で、残り9口座は最終取得値を含みます。SQLiteには既存の未照合取引が7件あります。\n\nDiscordへ`longcat`名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
