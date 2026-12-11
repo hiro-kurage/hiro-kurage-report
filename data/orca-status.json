@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:00:24.757237+00:00",
+  "updated_at": "2026-12-11T09:15:25.068423+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796979600000,
+      "next_run": 1796997600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T04:01:02.803000+00:00",
-        "completed_at": "2026-12-11T04:02:50.513000+00:00",
-        "duration_seconds": 108,
-        "output": "1 の RSI 17 の売られ過ぎを追う形になるため、見送りました。\n- **ヒストリー**: 取引4ペアに5本ずつ追記しました。データ蓄積のみの7ペアは追記0です。10/20から ohlc.csv が止まっていて、EA 側の更新停止が続いています。\n- **trade_log**: AUDJPY の 133125011 を、XM の12/9分 Daily Confirmation で確定しました。決済は JST 12/9 09:55:53、決済価格105.912、-0.1pips の SL_HIT です。\n- **記録**: Obsidian の Trade日記（12/11）に追記しました。",
+        "started_at": "2026-12-11T09:01:03.016000+00:00",
+        "completed_at": "2026-12-11T09:02:52.172000+00:00",
+        "duration_seconds": 109,
+        "output": "近4日で構造が4回転換しています。GOLDはH4のATRが約52ドルで、推奨SLが約7900pipsと極端に大きい状態でした。\n- **ステータス**: 初回読込ではAUDJPYだけが14:39で止まっていました。60秒待って読み直すと、全ペアが18:01に更新されました。Driveの同期遅れと判断しています。\n- **ヒストリー**: 取引4ペアに5本ずつ追記しました。データ蓄積のみの7ペアは、`ohlc.csv`が止まっているため追記0です（朝のチェックから続いています）。\n- **記録**: Obsidianの`2026-12-11 Trade日記.md`に18:03の項を追記しました。",
         "inferred_failure": false
       }
     },
@@ -215,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796979600000,
+      "next_run": 1796986800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T07:03:03.038000+00:00",
-        "completed_at": "2026-12-11T07:05:54.444000+00:00",
-        "duration_seconds": 171,
-        "output": "](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)に保存しました。\n\n推定残高は **1,213,155円**です。Driveと同期CSVの11件、DBの残高・取引を照合し、差異はありませんでした。DB整合性も`ok`です。レポートには当日CSV未取得の9口座と、損益未反映の既存ポジション7件が記載されています。保存後の実体・mtime・`*longcat*`署名を確認し、Discordへ`longcat`名義で完了報告を送信しました。",
+        "started_at": "2026-12-11T09:03:02.923000+00:00",
+        "completed_at": "2026-12-11T09:06:19.634000+00:00",
+        "duration_seconds": 197,
+        "output": "n/Documents/iclouddriver/2026-12-11%20口座別実績.md)に保存しました。\n\n本日推定残高は **1,213,121円** です。Drive原本と同期CSVは11件すべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性確認は`ok`でした。保存本文・署名・mtime（18:05 JST）も確認し、Discordへ`longcat`名義で完了報告を送信しました。\n\nただし、本日更新された口座CSVは11口座中2口座で、残り9口座は最終取得残高を含みます。また、決済結果が未反映の取引が7件あります。これらの注意点もDiscordに記載しました。",
         "inferred_failure": false
       }
     },
@@ -311,12 +311,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-11T09:00:00Z",
+      "next_run": "2026-12-11T12:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T06:00:25Z",
-        "completed_at": "2026-12-11T06:02:24Z",
-        "duration_seconds": 119,
+        "started_at": "2026-12-11T09:00:38Z",
+        "completed_at": "2026-12-11T09:02:16Z",
+        "duration_seconds": 98,
         "output": "",
         "inferred_failure": false
       }
