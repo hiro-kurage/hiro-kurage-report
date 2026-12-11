@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:00:28.203006+00:00",
+  "updated_at": "2026-12-11T15:15:25.705650+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -71,8 +71,15 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797001200000,
-      "last_run": null
+      "next_run": 1797012000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-11T15:03:03.408000+00:00",
+        "completed_at": "2026-12-11T15:03:56.475000+00:00",
+        "duration_seconds": 53,
+        "output": "象のMarkdownはDriveに反映していません。\n- 前日付ファイルの削除：0件。DriveのDailyNotesフォルダは空でした。\n- Vaultに無く対象外だったファイル：8件  \n  `Daily Notes/2026-12-12.md`、`2026-12-12 マーケットウォッチ.md`、`2026-12-12 マーケットウオッチ.md`、`2026-12-12 ブリーフィング.md`、`2026-12-12 本日のAIニュース.md`、`2026-12-12 本日の AIニュース.md`、`2026-12-12 Trade日記.md`、`2026-12-12 A Iメモ.md`",
+        "inferred_failure": false
+      }
     },
     {
       "id": "44b51cc8-73b9-4491-8675-90e528c1357f",
@@ -128,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797001200000,
+      "next_run": 1797015600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T11:03:03.333000+00:00",
-        "completed_at": "2026-12-11T11:05:30.957000+00:00",
-        "duration_seconds": 148,
-        "output": "//query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)ではUSD/JPYが161.35円を下回り、[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)は1.08ドルを上回ったため、両ペアの短期判断を中立に変更しました。指定の完了通知もLing-fin名義でDiscordへ送信済みです。\n\n参照したWikiページ：`_wiki/specs/fx-market-watch.md`",
+        "started_at": "2026-12-11T15:03:03.430000+00:00",
+        "completed_at": "2026-12-11T15:05:29.384000+00:00",
+        "duration_seconds": 146,
+        "output": "nts/iclouddriver/2026-12-12%20マーケットウォッチ.md) のfrontmatter直後に、00:05 JSTの調査結果を記録しました。EUR/USDは前回の確認水準1.08ドルを再び下回り、USD/JPYは161.2円前後で短期中立を維持しています。[参考レート](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)\n\nWikiの「FX マーケットウォッチ スキル仕様」を参照しました。指定のDiscord通知は **Ling-fin** 名義で送信済みです。",
         "inferred_failure": false
       }
     },
@@ -224,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797001200000,
+      "next_run": 1797008400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T13:03:03.407000+00:00",
-        "completed_at": "2026-12-11T13:05:33.322000+00:00",
-        "duration_seconds": 150,
-        "output": "uments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md) に保存しました。\n\n本日推定残高は **1,213,121円** です。Drive原本と同期CSVは11件すべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性チェックも `ok` でした。レポート本文・mtime・末尾の署名も確認済みです。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。なお、残高には当日CSV未取得の9口座の最終値が含まれ、決済結果未取得の取引が7件あります。この注意も通知に記載しています。",
+        "started_at": "2026-12-11T15:03:03.432000+00:00",
+        "completed_at": "2026-12-11T15:05:31.125000+00:00",
+        "duration_seconds": 148,
+        "output": "/Documents/iclouddriver/2026-12-12 口座別実績.md>)に保存しました。読み戻して、更新時刻と `*longcat*` 署名も確認済みです。\n\nDrive原本と同期CSVは11件すべて一致し、CSVのA行11件・O行6件・C行34件はSQLiteと差異なしでした。SQLite整合性は `ok`。本日推定残高は **1,213,121円** です。\n\nレポートには、11口座中10口座が本日CSV未取得の最終取得値であることと、未取得決済7件の損益が未反映であることを記載しました。Discordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
