@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:00:26.731589+00:00",
+  "updated_at": "2026-12-11T21:15:26.511599+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797022800000,
+      "next_run": 1797033600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T18:03:03.760000+00:00",
-        "completed_at": "2026-12-11T18:04:08.751000+00:00",
-        "duration_seconds": 65,
-        "output": ".md`\n- **新規作成：0件** — Driveに同名ファイルがあったため、既存ファイルを更新しました。MD5とサイズがVaultのファイルと一致しています。\n- **前日付ファイルの削除：0件** — DriveのDailyNotesフォルダには当日分の1件だけでした。\n- **Vaultに無く対象外：** `Daily Notes/2026-12-12.md`、`2026-12-12 ブリーフィング.md`、`2026-12-12 本日のAIニュース.md`（「本日の AIニュース」表記もなし）、`2026-12-12 Trade日記.md`、`2026-12-12 A Iメモ.md`",
+        "started_at": "2026-12-11T21:03:03.960000+00:00",
+        "completed_at": "2026-12-11T21:04:07.832000+00:00",
+        "duration_seconds": 64,
+        "output": "で内容を確認しました。重複はありません。\n- **前日付ファイルの削除：0件** — 指定フォルダに前日付ファイルはありませんでした。\n- **Vaultになく対象外：5件** — `Daily Notes/2026-12-12.md`、`2026-12-12 ブリーフィング.md`、`2026-12-12 本日のAIニュース.md`（「本日の AIニュース」表記もなし）、`2026-12-12 Trade日記.md`、`2026-12-12 A Iメモ.md`\n\nVault側は読み取りのみです。参照したWikiページ：`_wiki/AI_GUIDE.md`、`_wiki/index.md`。",
         "inferred_failure": false
       }
     },
@@ -231,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797022800000,
+      "next_run": 1797030000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T19:03:01.768000+00:00",
-        "completed_at": "2026-12-11T19:06:01.228000+00:00",
-        "duration_seconds": 179,
-        "output": "nts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12%20口座別実績.md)へ保存しました。読み戻して内容・署名・更新時刻を確認済みです。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合もA行11件・O行7件・C行33件で差異0、`integrity_check`は`ok`でした。本日推定残高は**1,213,121円**です。CSVが本日更新されたのは2口座で、残り9口座は最終取得値を含みます。SQLiteには既存の未照合取引が7件あります。\n\nDiscordへ`longcat`名義で完了報告を送信しました。",
+        "started_at": "2026-12-11T21:03:03.973000+00:00",
+        "completed_at": "2026-12-11T21:05:30.130000+00:00",
+        "duration_seconds": 146,
+        "output": "日CSV未取得のため最終取得値を含みます）\n- SQLiteには48時間窓外で決済結果を取得できていない取引が7件あり、レポートにも記載しました。\n- 保存後にファイル本文・mtime・署名を確認済み。mtimeは2026-12-12 06:04:24 JSTです。\n- 指定の完了報告をDiscordへ `longcat` 名義で送信しました。\n\n[2026-12-12 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12%20口座別実績.md)",
         "inferred_failure": false
       }
     },
