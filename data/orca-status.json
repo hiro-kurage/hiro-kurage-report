@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:00:25.647337+00:00",
+  "updated_at": "2026-12-11T01:15:24.349223+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -215,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796950800000,
+      "next_run": 1796958000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T23:03:02.626000+00:00",
-        "completed_at": "2026-12-10T23:04:53.253000+00:00",
-        "duration_seconds": 111,
-        "output": "行も SQLite と照合して差異はありません。DB の整合性チェックも `ok` です。\n\n- 本日推定残高：**1,213,045円**\n- 保存先：[2026-12-11 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)\n- Discord：`longcat` 名義で完了報告を送信済み\n- レポートには当日 CSV 未取得の9口座と、48時間窓外の未反映取引7件を記載しています。残高合計には最終取得値を含みます。",
+        "started_at": "2026-12-11T01:03:02.484000+00:00",
+        "completed_at": "2026-12-11T01:05:00.950000+00:00",
+        "duration_seconds": 118,
+        "output": "le%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md)\n- 本日推定残高: **1,213,155円**\n- Drive原本と同期CSVは11件すべて一致し、CSVとSQLiteの照合差異はありません。SQLiteの整合性チェックも `ok` でした。\n- レポートの実体・mtime（10:04 JST）・frontmatter・`*longcat*` を確認済みです。\n- 11口座のうち9口座は当日CSVがなく、残高は最終取得値を使っています。既存の未取得決済7件もレポートに記載しました。",
         "inferred_failure": false
       }
     },
