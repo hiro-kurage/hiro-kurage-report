@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:00:24.818076+00:00",
+  "updated_at": "2026-12-11T13:15:26.463127+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -10,10 +10,10 @@
       "next_run": 1797130800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T18:03:05.798000+00:00",
-        "completed_at": "2026-12-10T18:03:40.912000+00:00",
-        "duration_seconds": 35,
-        "output": "と整合する。\n  - 建値からの不利は+2pips（SL幅の2%）のみ。\n  - 同通貨・同向きの重なりはなく、上限検査はOK。\n- 逆行要因: H4 SMA10/30は上向きで、24時間で-108pipsすでに下落している。戻りには注意が必要。\n- 未確認: AUD・JPYの本日の重要指標とRBA・BOJの会合日はWeb検索で確認できず「不明」とした。時刻が分からない以上、WAITの根拠にはしなかった。\n\n**日記:** 並行の記録のため日記は作られず、要点だけ記録しました。\n\n**確認したこと:** `check.py` の先頭に「並行の記録: haiku」が出ており、健全性は正常でした。",
+        "started_at": "2026-12-11T13:03:08.404000+00:00",
+        "completed_at": "2026-12-11T13:03:39.578000+00:00",
+        "duration_seconds": 31,
+        "output": "nder `bridge69(haiku)` and the heading 【試運転・haiku】.\n\nI did not read the production `decisions.csv`, `notes.csv` or 本番 サイン日記, so the judgement is independent. Sources used for the market facts were the Obsidian 12-11 マーケットウォッチ and ブリーフィング, plus web search results from investinglive and the RBNZ site.",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797079200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T12:42:03.409000+00:00",
-        "completed_at": "2026-12-11T12:42:12.807000+00:00",
-        "duration_seconds": 9,
-        "output": "録せず、Discord にも送っていません。\n\n- **記録の確認:** `check.py` の先頭に「本番の記録」と「【実取引】」が出ていました。実取引は ON で、v2 EA は正常でした。\n- **健全性:** 異常はありませんでした。\n- **擬似建玉:** 3本（上限16）で、損失見込みは109円（上限5,214円）です。\n- **間に合わなかったサイン:** JP225 SELL（79007）が、自動で記録されていました。\n- **日記:** `diary.py` を `--note` なしで実行し、2026-12-10 と 2026-12-11 の「サイン日記」を更新しました。",
+        "started_at": "2026-12-11T13:03:08.047000+00:00",
+        "completed_at": "2026-12-11T13:04:13.320000+00:00",
+        "duration_seconds": 65,
+        "output": "2 EAも正常でした。\n- **約定:** 0.03ロットが1.21112で約定しました（ticket 133275441）。SLは1.22102、TPなしで、22時間後に時間決済されます。\n- **TAKEの根拠:** H4 SMA10/30は下、日足は20・50・200日線の下で、サインの向きと一致しています。上限検査はOK、2026年のPFは1.89です。\n- **AUD/NZDの指標・要人発言:** 当日のブリーフィングとマーケットウォッチに記載がなく、不明のままにしました。調べて埋めてはいません。\n- **擬似建玉:** 3本から4本になりました。\n\nWAITとSKIPはありません。",
         "inferred_failure": false
       }
     },
@@ -64,6 +64,15 @@
         "output": "方と、AI駆動開発で速く効率的になる可能性をまとめた。メモにない定義・図・事例は補っていない（confidence: medium） |\n| 更新ページ | `concepts/sier-fde-transformation`、`concepts/ai-era-engineer-skills`（新ページへのリンクを足しただけ） |\n| 記録のみ／削除／要判断 | どれもなし |\n| ページ総数 | 141 |\n| lint | すべて 0 件 |\n\nindex と log.md も更新し、`--commit` で台帳に反映済みです。続けて `--check` をかけると「変更なし」と出ました。",
         "inferred_failure": false
       }
+    },
+    {
+      "id": "87681762-9509-4c0d-8c56-ba3a6edb8d05",
+      "name": "Obsidian当日ノートをGoogle Driveへ同期(codex/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797001200000,
+      "last_run": null
     },
     {
       "id": "44b51cc8-73b9-4491-8675-90e528c1357f",
@@ -215,13 +224,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1796994000000,
+      "next_run": 1797001200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T11:03:03.339000+00:00",
-        "completed_at": "2026-12-11T11:05:51.823000+00:00",
-        "duration_seconds": 168,
-        "output": "**（9口座は本日CSV未更新のため、最終取得残高を含みます）\n- [2026-12-11 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md) を読み戻し、frontmatter、`*longcat*`署名、mtime（20:04 JST）を確認済み\n- Drive原本11件を取り込み、CSV行とSQLiteの照合差異は0件。SQLite整合性は `ok`\n- 既存の未反映決済7件は損益未反映としてレポートに記載しました",
+        "started_at": "2026-12-11T13:03:03.407000+00:00",
+        "completed_at": "2026-12-11T13:05:33.322000+00:00",
+        "duration_seconds": 150,
+        "output": "uments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-11%20口座別実績.md) に保存しました。\n\n本日推定残高は **1,213,121円** です。Drive原本と同期CSVは11件すべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性チェックも `ok` でした。レポート本文・mtime・末尾の署名も確認済みです。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。なお、残高には当日CSV未取得の9口座の最終値が含まれ、決済結果未取得の取引が7件あります。この注意も通知に記載しています。",
         "inferred_failure": false
       }
     },
@@ -309,9 +318,9 @@
       "id": "8f703505-6d94-4404-8a1c-7ec28c4fe72c",
       "name": "Obsidian当日ノートをGoogle Driveへ同期",
       "provider": "multica",
-      "enabled": true,
+      "enabled": false,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-11T15:00:00Z",
+      "next_run": null,
       "last_run": {
         "status": "completed",
         "started_at": "2026-12-11T12:00:22Z",
