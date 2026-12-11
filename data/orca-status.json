@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:45:27.347716+00:00",
+  "updated_at": "2026-12-11T15:00:28.203006+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -39,13 +39,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797000600000,
+      "next_run": 1797087000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-10T14:53:02.227000+00:00",
-        "completed_at": "2026-12-10T14:53:23.734000+00:00",
+        "started_at": "2026-12-11T14:53:03.394000+00:00",
+        "completed_at": "2026-12-11T14:53:25.105000+00:00",
         "duration_seconds": 22,
-        "output": "rt.py 2026-10-25` で、2026-10-25以降に確定損益のあるEAを42本書き出しました。\n- **プッシュ:** コミット `aff314bf` を `origin main` にプッシュしました。`data/ea-po-data.json` は462行追加、8行削除です。\n\n確認URLは https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html です。ページの表示そのものは確認していません。\n\nEA名について指示にあった Obsidian の `2026-11-06EA一覧.md` は、今回は参照していません。",
+        "output": "ッシュ**: `data/ea-po-data.json` をコミットして `main` にプッシュしました（`a576e705..bbf54865`）。\n\n確認URLは https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html です。反映までに少し時間がかかることがあります。\n\n指示にあったObsidianの `2026-11-06EA一覧.md` は、今回は参照していません。スクリプトがDBのマジックNoからEAを抽出するだけで、EA名の付け替えは行わなかったためです。ページ上のEA名を一覧に合わせたい場合は、続けて対応します。",
         "inferred_failure": false
       }
     },
