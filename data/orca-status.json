@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:00:25.760028+00:00",
+  "updated_at": "2026-12-11T06:15:24.826923+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -311,12 +311,12 @@
       "provider": "multica",
       "enabled": true,
       "schedule": "0 */3 * * *",
-      "next_run": "2026-12-11T06:00:00Z",
+      "next_run": "2026-12-11T09:00:00Z",
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T03:00:26Z",
-        "completed_at": "2026-12-11T03:02:06Z",
-        "duration_seconds": 100,
+        "started_at": "2026-12-11T06:00:25Z",
+        "completed_at": "2026-12-11T06:02:24Z",
+        "duration_seconds": 119,
         "output": "",
         "inferred_failure": false
       }
