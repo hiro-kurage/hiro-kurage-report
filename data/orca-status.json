@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:00:26.866088+00:00",
+  "updated_at": "2026-12-12T09:15:26.511591+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797066000000,
+      "next_run": 1797076800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T06:03:04.484000+00:00",
-        "completed_at": "2026-12-12T06:04:59.200000+00:00",
-        "duration_seconds": 115,
-        "output": "2026-12-12（Asia/Tokyo）の同期が完了しました。\n\n- 更新：5件。新規作成：0件。更新後、5件すべてDriveから読み戻し、Vaultとの内容一致と保存先フォルダを確認しました。\n- 前日付ファイルの削除：0件。指定フォルダに2026-12-11付のファイルはありませんでした。\n- Vaultになく対象外：`2026-12-12 マーケットウオッチ.md`、`2026-12-12 本日のAIニュース.md`、`2026-12-12 A Iメモ.md`\n- Vault側のファイルは変更していません。Discord通知やMulticaの更新も行っていません。",
+        "started_at": "2026-12-12T09:03:04.432000+00:00",
+        "completed_at": "2026-12-12T09:05:43.005000+00:00",
+        "duration_seconds": 159,
+        "output": "riveのDailyNotesで既存ファイル5件を更新し、読み戻して内容がVaultと一致することを確認しました。新規作成はありません。\n\n- 更新：`2026-12-12.md`、`2026-12-12 マーケットウォッチ.md`、`2026-12-12 ブリーフィング.md`、`2026-12-12 本日の AIニュース.md`、`2026-12-12 Trade日記.md`（5件）\n- 前日付ファイルの削除：0件\n- Vaultになかった対象：`2026-12-12 マーケットウオッチ.md`、`2026-12-12 本日のAIニュース.md`、`2026-12-12 A Iメモ.md`",
         "inferred_failure": false
       }
     },
@@ -103,13 +103,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797066000000,
+      "next_run": 1797084000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T04:01:04.301000+00:00",
-        "completed_at": "2026-12-12T04:01:31.433000+00:00",
-        "duration_seconds": 27,
-        "output": "NNING で、同期遅れはありません。週末は最後のティック時刻で止まるのが正常です。\n- **ポジション**: 全ペアなしです。\n- **ヒストリー**: 11ペアすべて追記0本でした。ohlcの最新足が金曜23:00サーバー時刻のまま変わっていません。\n- **日記**: 今日の Trade日記に13:01の見出しで追記しました。\n- **要確認**: statusの balance が -23234、equity が 173816 で、4ペアとも同じ値です。不自然なので、週明けにEA側の表示を確認してください。日記にも書いてあります。\n\nファンダとテクニカルの分析は、週明けに持ち越しです。",
+        "started_at": "2026-12-12T09:01:04.619000+00:00",
+        "completed_at": "2026-12-12T09:01:40.164000+00:00",
+        "duration_seconds": 36,
+        "output": "送っていません。\n- **記録:** 日記に追記し、Discordに「sonnet:EAチェック完了」を送りました。\n- **ヒストリー:** 全11ペアとも新しい足はありません。`trade_log.csv`に未確定の行もありません。\n\n**要確認:** データ蓄積だけの7ペア（AUDUSD・GBPUSD・AUDNZD・EURGBP・EURJPY・GBPJPY・JP225）は、`ohlc.csv`が**10/21 04:00（JST）から更新されていません**。週末の閉場とは別の停止なので、MT4で該当チャートのEAが動いているか確認してください。取引対象の4ペアは金曜の足まで揃っています。",
         "inferred_failure": false
       }
     },
@@ -231,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797066000000,
+      "next_run": 1797073200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T07:03:04.543000+00:00",
-        "completed_at": "2026-12-12T07:05:52.120000+00:00",
-        "duration_seconds": 168,
-        "output": "ile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12%20口座別実績.md)へ保存しました。実体と更新時刻、`*longcat*`署名を確認し、Discordにも`longcat`名義で完了報告を送信しました。\n\n- 本日推定残高: **1,213,121円**\n- Drive原本と同期CSVは11件すべて一致。CSVとSQLiteのA/O/C行も差異0、DB整合性は`ok`でした。\n- 9口座は当日CSV未取得で最終取得残高を使用し、決済結果未取得の取引7件があります。レポートとDiscordに記載済みです。",
+        "started_at": "2026-12-12T09:03:04.444000+00:00",
+        "completed_at": "2026-12-12T09:05:56.973000+00:00",
+        "duration_seconds": 173,
+        "output": "md>)。ファイルの実体、mtime、frontmatter、末尾の`*longcat*`を確認済みです。\n\n本日推定残高は **1,213,121円**。Drive原本11件のA/O/C行とSQLiteの照合差異は0件で、`integrity_check`も`ok`でした。Discordへの完了報告も`longcat`名義で送信しました。\n\n注意点として、11口座中9口座は当日CSV未取得のため最終取得残高を含みます。また、48時間窓外の未反映取引が7件あります。Google Driveの原本と既存のローカルコピーで2ファイルに内容差があったため、集計には取得したDrive原本を使いました。",
         "inferred_failure": false
       }
     },
