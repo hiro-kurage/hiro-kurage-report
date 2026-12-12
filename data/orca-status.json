@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:00:27.989017+00:00",
+  "updated_at": "2026-12-12T15:15:26.412850+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797087600000,
+      "next_run": 1797098400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T12:03:04.633000+00:00",
-        "completed_at": "2026-12-12T12:05:47.959000+00:00",
-        "duration_seconds": 163,
-        "output": "自動化はすでに有効だったため、重複作成していません。\n\n- **更新：5件** — `2026-12-12.md`、`2026-12-12 マーケットウォッチ.md`、`2026-12-12 ブリーフィング.md`、`2026-12-12 本日の AIニュース.md`、`2026-12-12 Trade日記.md`\n- **新規作成：0件**\n- **前日付ファイルの削除：0件**\n- **Vaultになく対象外：** `2026-12-12 A Iメモ.md`\n\nDriveから読み戻して、5件ともVaultの内容と一致し、指定フォルダ内にあることを確認しました。Vaultは変更していません。",
+        "started_at": "2026-12-12T15:03:04.943000+00:00",
+        "completed_at": "2026-12-12T15:05:00.211000+00:00",
+        "duration_seconds": 115,
+        "output": "2026-12-13（Asia/Tokyo）の同期を確認しました。3時間ごとのOrca自動化はすでに有効で、Asia/Tokyoに設定されています。\n\n- 更新：0件、新規作成：0件\n- DriveのDailyNotesフォルダは空で、前日付ファイルの削除：0件\n- Vaultに見つからなかった対象：指定された8表記すべて\n- Multicaのissue/status更新とDiscord通知：なし",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797087600000,
+      "next_run": 1797102000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T11:03:04.601000+00:00",
-        "completed_at": "2026-12-12T11:05:00.285000+00:00",
-        "duration_seconds": 116,
-        "output": "マーケットウォッチ.md>)の先頭に20:04 JSTの調査結果を追記し、末尾にLing-finと署名しました。前回記録にはなかった[ホルムズ海峡でのタンカー被弾](https://www.ukmto.org/-/media/ukmto/products/20261211-ukmto_warning_attack_240-26.pdf)を確認しましたが、週末休場中のため為替への価格反応は未確認です。USD/JPY・EUR/USDの方向判断は維持しました。\n\n保存内容を読み直して確認し、指定のDiscord通知は送信成功しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-12T15:03:04.951000+00:00",
+        "completed_at": "2026-12-12T15:05:07.819000+00:00",
+        "duration_seconds": 123,
+        "output": "12月13日00:04 JSTに確認し、前回の為替判断を変える確定情報は見つかりませんでした。13日付ファイルがなかったため、[マーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-13%20マーケットウォッチ.md)を作成し、署名まで読み戻して確認しました。Discordへの指定文面の送信も完了しています。\n\n参照したWikiページ：`_wiki/specs/fx-market-watch.md`",
         "inferred_failure": false
       }
     },
@@ -231,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797087600000,
+      "next_run": 1797094800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T13:03:04.847000+00:00",
-        "completed_at": "2026-12-12T13:06:08.054000+00:00",
-        "duration_seconds": 183,
-        "output": "rary/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12 口座別実績.md>)。読み戻して内容と更新時刻を確認済みです。\n\nDriveのCSV 11件は同期版とすべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性確認も `ok` でした。本日未取得の9口座は最終取得残高を含めており、決済結果を取りこぼした既存取引7件もレポートに記載しています。\n\n本日推定残高は **1,213,121円**。指定の完了報告をDiscordへ `longcat` 名義で送信し、送信成功を確認しました。",
+        "started_at": "2026-12-12T15:03:04.953000+00:00",
+        "completed_at": "2026-12-12T15:05:33.973000+00:00",
+        "duration_seconds": 149,
+        "output": "nts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-13%20口座別実績.md)を読み戻して、本文・mtime・署名を確認しました。\n\nDrive原本と同期CSVは11口座すべてバイト単位で一致し、CSVとSQLiteの残高・取引49行にも相違はありませんでした。SQLiteの整合性チェックは `ok` です。\n\n本日推定残高は **1,213,121円**。10口座は当日データがなく、レポートの残高合計には最終取得値を含みます。48時間窓を超えて未反映の取引は7件です。Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
