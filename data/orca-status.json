@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:45:26.968530+00:00",
+  "updated_at": "2026-12-12T15:00:27.989017+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -39,13 +39,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797087000000,
+      "next_run": 1797173400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T14:53:03.394000+00:00",
-        "completed_at": "2026-12-11T14:53:25.105000+00:00",
-        "duration_seconds": 22,
-        "output": "ッシュ**: `data/ea-po-data.json` をコミットして `main` にプッシュしました（`a576e705..bbf54865`）。\n\n確認URLは https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html です。反映までに少し時間がかかることがあります。\n\n指示にあったObsidianの `2026-11-06EA一覧.md` は、今回は参照していません。スクリプトがDBのマジックNoからEAを抽出するだけで、EA名の付け替えは行わなかったためです。ページ上のEA名を一覧に合わせたい場合は、続けて対応します。",
+        "started_at": "2026-12-12T14:53:04.882000+00:00",
+        "completed_at": "2026-12-12T14:54:31.405000+00:00",
+        "duration_seconds": 87,
+        "output": "座名も番号のまま表示されます。\n3. **名前の反映は今回限りの後処理です。** `ea_dashboard_export.py` は変えていないので、毎回自動で入るようにするならスクリプトに組み込みます。Oanda の口座名も一緒に直せます。\n4. **別の自動実行が失敗しているようです。** `run.log` に、`account_report.py` を `Operation not permitted` で開けないエラーが並んでいます。`com.hiro.accountreport`（launchd）のログと思われますが、設定は確認していません。今回の手動実行は問題ありませんでした。",
         "inferred_failure": false
       }
     },
