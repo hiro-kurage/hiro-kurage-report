@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:00:26.094987+00:00",
+  "updated_at": "2026-12-12T01:15:26.015472+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -57,11 +57,11 @@
       "schedule": "",
       "next_run": 1797102000000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-11T19:03:01.752000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-12T01:03:03.140000+00:00",
+        "duration_seconds": 21601,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 9 sessions                                            ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
         "inferred_failure": false
       }
     },
@@ -231,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797037200000,
+      "next_run": 1797044400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T23:03:04.096000+00:00",
-        "completed_at": "2026-12-11T23:06:19.334000+00:00",
-        "duration_seconds": 195,
-        "output": "実績.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12 口座別実績.md>)\n- 本日推定残高: **1,213,121円**\n- Drive原本と同期CSVは11件すべて一致。SQLite照合はA=11、O=7、C=32行で差異0、`integrity_check` は `ok`。\n- 9口座は本日のCSV未取得のため最終取得残高を含みます。未照合取引7件もレポートに記載しました。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-12T01:03:03.936000+00:00",
+        "completed_at": "2026-12-12T01:06:23.671000+00:00",
+        "duration_seconds": 200,
+        "output": "ocuments/iclouddriver/2026-12-12 口座別実績.md>)に保存しました。\n\nDriveのCSV 11件は同期ファイルとサイズ・SHA-256が一致し、SQLiteとの照合差異は0件、`integrity_check` は `ok` でした。レポートの実体・mtime・`*longcat*` 署名も確認しています。\n\n本日推定残高は **1,213,121円** です。CSVが未更新の9口座は最終取得値を含めており、DBには損益未反映の未取得取引が7件あります。これらの注意点を添えてDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
