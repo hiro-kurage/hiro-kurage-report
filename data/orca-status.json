@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:30:25.846325+00:00",
+  "updated_at": "2026-12-12T00:45:26.845490+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -215,13 +215,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797035400000,
+      "next_run": 1797640200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-08T14:50:05.137000+00:00",
-        "completed_at": "2026-12-08T14:50:43.974000+00:00",
-        "duration_seconds": 39,
-        "output": "iusMicroの12/3の急減は、取引履歴に決済74件・合計−71,598円がありました。出金ではなく取引損失とみてよいです。この内容はW50のファイルに補足し、W49のファイルは直していません。\n- **データ停止**：GWJPNstandardとRKTNstandardは12/2から、ほかの7口座は10/21から更新がありません。±0は「未更新」の可能性があるので、EAとDriveの同期を確認してください。\n- **形式**：「週成績W○○」のスキルは一覧になかったため、前週ファイルと同じ形式で作りました。\n\nW50の確定版は、12/11（金）分のデータがそろってから作り直してください。",
+        "started_at": "2026-12-12T00:33:04.047000+00:00",
+        "completed_at": "2026-12-12T00:33:33.848000+00:00",
+        "duration_seconds": 30,
+        "output": "り8口座と X-MGR（USD）は増減なしです。\n- **停止中の口座：** GWJPNstandard、RKTNstandard など9口座は最終データが12/02以前で止まっています。この±0は「未更新」の可能性が高く、損益ゼロとは限りません。\n- **スキル：** 「今週の口座の週成績W○○を作成して」に対応するスキルは見つからなかったので、前週W49と同じ形式で作りました。\n\n保存先は `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-W50 週次成績.md` です。",
         "inferred_failure": false
       }
     },
