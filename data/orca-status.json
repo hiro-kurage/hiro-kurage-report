@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:00:26.939376+00:00",
+  "updated_at": "2026-12-12T03:15:27.054214+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797044400000,
+      "next_run": 1797055200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T00:03:04.124000+00:00",
-        "completed_at": "2026-12-12T00:05:10.280000+00:00",
-        "duration_seconds": 126,
-        "output": "tにあった5種類をDrive上の既存項目8件に更新しました。新規作成は0件です。完了後のフォルダ確認では、対象の5ファイルが各1件ずつ見えました。\n\n- 更新：`2026-12-12.md`、`2026-12-12 マーケットウォッチ.md`、`2026-12-12 ブリーフィング.md`、`2026-12-12 本日の AIニュース.md`、`2026-12-12 Trade日記.md`\n- 前日付ファイルの削除：0件\n- Vaultになく対象外：`2026-12-12 マーケットウオッチ.md`、`2026-12-12 本日のAIニュース.md`、`2026-12-12 A Iメモ.md`",
+        "started_at": "2026-12-12T03:03:04.189000+00:00",
+        "completed_at": "2026-12-12T03:10:51.111000+00:00",
+        "duration_seconds": 467,
+        "output": "本日の AIニュース.md`、`2026-12-12 Trade日記.md`\n- 前日付ファイルの削除：0件（該当ファイルなし）\n- Vaultになく対象外：`2026-12-12 マーケットウオッチ.md`、`2026-12-12 本日のAIニュース.md`、`2026-12-12 A Iメモ.md`\n\nVault側は変更していません。Multicaのissue/status更新とDiscord通知も行っていません。参照したWikiページは `_wiki/AI_GUIDE.md`、`_wiki/index.md`、`_wiki/runbooks/orca-automation.md` です。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797044400000,
+      "next_run": 1797058800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-11T23:03:04.081000+00:00",
-        "completed_at": "2026-12-11T23:05:29.689000+00:00",
-        "duration_seconds": 146,
-        "output": "ments/iclouddriver/2026-12-12 マーケットウォッチ.md>) の先頭に、08:05 JSTの記録を追記しました。FRB理事の追加利上げ発言とNY終値を反映し、USD/JPY・EUR/USDの方向判断は中立のままです。記載したレートは金曜のNY終値で、土曜朝の取引可能価格ではありません。[NY市場概況](https://zai.diamond.jp/articles/-/500675)\n\n既存記録とLing-fin署名を確認後、指定文面をLing-fin名義でDiscordへ送信しました。参照Wiki：FX マーケットウォッチ スキル仕様、EA運用のマイルールと教訓。",
+        "started_at": "2026-12-12T03:03:04.210000+00:00",
+        "completed_at": "2026-12-12T03:04:55.326000+00:00",
+        "duration_seconds": 111,
+        "output": "5の記録から**為替判断を変える重要な変化は確認できませんでした**。調査結果と週明けの監視条件を[2026-12-12 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-12 マーケットウォッチ.md>)のfrontmatter直後に追記し、Ling-finと署名しました。既存の記録も保持されています。\n\nDiscordには指定の文面を「Ling-fin」名義で送信済みです。Wikiの「FX マーケットウォッチ スキル仕様」も参照しました。",
         "inferred_failure": false
       }
     },
@@ -231,13 +231,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797044400000,
+      "next_run": 1797051600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T01:03:03.936000+00:00",
-        "completed_at": "2026-12-12T01:06:23.671000+00:00",
-        "duration_seconds": 200,
-        "output": "ocuments/iclouddriver/2026-12-12 口座別実績.md>)に保存しました。\n\nDriveのCSV 11件は同期ファイルとサイズ・SHA-256が一致し、SQLiteとの照合差異は0件、`integrity_check` は `ok` でした。レポートの実体・mtime・`*longcat*` 署名も確認しています。\n\n本日推定残高は **1,213,121円** です。CSVが未更新の9口座は最終取得値を含めており、DBには損益未反映の未取得取引が7件あります。これらの注意点を添えてDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-12T03:03:04.255000+00:00",
+        "completed_at": "2026-12-12T03:05:34.303000+00:00",
+        "duration_seconds": 150,
+        "output": "md)\n- 本日推定残高: **1,213,121円**（JPY 1,174,515円＋USD 241.29ドル×160円）\n- DriveのCSV 11口座分は同期ファイルと一致。SQLite照合はA行11件、O行7件、C行32件で差異なし、`integrity_check` は `ok` でした。\n- 9口座は当日CSV未取得のため、最終取得残高を使っている旨をレポートに記載しました。既存の未反映取引7件も警告に含めています。\n- 保存後にファイル本文、mtime、frontmatter、`*longcat*` を確認し、Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
