@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:00:25.214041+00:00",
+  "updated_at": "2026-12-13T18:15:24.256962+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797184800000,
+      "next_run": 1797195600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T15:03:13.366000+00:00",
-        "completed_at": "2026-12-13T15:07:27.971000+00:00",
-        "duration_seconds": 255,
-        "output": "でした。\n- Vaultになく対象外：7件 — `Daily Notes/2026-12-14.md`、`2026-12-14 マーケットウオッチ.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日のAIニュース.md`、`2026-12-14 本日の AIニュース.md`、`2026-12-14 Trade日記.md`、`2026-12-14 A Iメモ.md`\n\n3時間ごとのOrca自動化は有効です。参照したWikiページは `_wiki/entities/orca.md` と `_wiki/runbooks/orca-automation.md` です。",
+        "started_at": "2026-12-13T18:03:15.763000+00:00",
+        "completed_at": "2026-12-13T18:05:40.831000+00:00",
+        "duration_seconds": 145,
+        "output": "規作成：0件**\n- **前日付ファイルの削除：0件**\n- **Vaultになく対象外：5件** — `Daily Notes/2026-12-14.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日のAIニュース.md`（「本日の AIニュース」表記もなし）、`2026-12-14 Trade日記.md`、`2026-12-14 A Iメモ.md`\n\nDriveから読み戻した内容はVault原本と一致し、DailyNotesフォルダ内に同名ファイルが重複していないことも確認しました。Vault側は読み取りのみで、通知やMulticaの更新は行っていません。",
         "inferred_failure": false
       }
     },
