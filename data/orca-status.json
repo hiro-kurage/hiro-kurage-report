@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:00:23.398605+00:00",
+  "updated_at": "2026-12-13T21:15:25.393191+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797195600000,
+      "next_run": 1797206400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T18:03:15.763000+00:00",
-        "completed_at": "2026-12-13T18:05:40.831000+00:00",
-        "duration_seconds": 145,
-        "output": "規作成：0件**\n- **前日付ファイルの削除：0件**\n- **Vaultになく対象外：5件** — `Daily Notes/2026-12-14.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日のAIニュース.md`（「本日の AIニュース」表記もなし）、`2026-12-14 Trade日記.md`、`2026-12-14 A Iメモ.md`\n\nDriveから読み戻した内容はVault原本と一致し、DailyNotesフォルダ内に同名ファイルが重複していないことも確認しました。Vault側は読み取りのみで、通知やMulticaの更新は行っていません。",
+        "started_at": "2026-12-13T21:03:15.838000+00:00",
+        "completed_at": "2026-12-13T21:05:17.858000+00:00",
+        "duration_seconds": 122,
+        "output": "- 前日付ファイルの削除：0件\n- Vaultに無く対象外：`Daily Notes/2026-12-14.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日のAIニュース.md`、`2026-12-14 本日の AIニュース.md`、`2026-12-14 Trade日記.md`、`2026-12-14 A Iメモ.md`\n\nDriveから読み戻したファイルはVault原本と一致し、同名ファイルの重複がないことを確認しました。3時間ごとのAsia/Tokyoスケジュールは有効です。Vaultの変更、Multicaの更新、Discord通知は行っていません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797195600000,
+      "next_run": 1797202800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T19:03:15.694000+00:00",
-        "completed_at": "2026-12-13T19:06:18.183000+00:00",
-        "duration_seconds": 182,
-        "output": "anに保存しました](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md)。本日推定残高は **1,213,121円**です。\n\nDrive原本と同期CSVは11件すべて一致し、A/O/Cの39行をSQLiteと照合して不一致はありませんでした。SQLite整合性は`ok`、レポートの実体・更新時刻・署名も確認済みです。10口座は本日分の残高データがなく、最終取得値を含む推定である旨をレポートとDiscordに記載し、完了報告を送信しました。",
+        "started_at": "2026-12-13T21:03:15.887000+00:00",
+        "completed_at": "2026-12-13T21:05:21.079000+00:00",
+        "duration_seconds": 125,
+        "output": "ocuments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md)\n- 本日推定残高: **1,213,121円**\n- Drive CSV 11件をSQLiteと照合し、差異は0件。`integrity_check`も`ok`でした。\n- レポートを読み戻し、mtimeと`*longcat*`署名を確認しました。\n- 11口座中10口座は本日CSV未取得で、最終取得残高を含む推定です。決済結果未反映の取引が7件あります。\n- 指定の完了報告をDiscordへ`longcat`名義で送信し、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
