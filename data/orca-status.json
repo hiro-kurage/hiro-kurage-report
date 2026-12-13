@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:00:25.462895+00:00",
+  "updated_at": "2026-12-13T15:15:27.453469+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797174000000,
+      "next_run": 1797184800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T12:03:15.361000+00:00",
-        "completed_at": "2026-12-13T12:05:55.261000+00:00",
-        "duration_seconds": 160,
-        "output": "26-12-13 本日の AIニュース.md`、`2026-12-13 Trade日記.md`\n- **新規作成：0件**、**前日付ファイルの削除：0件**\n- 更新した5件はDriveから読み戻してVault原本とのバイト一致を確認しました。\n- **Vaultになく対象外：3件** — `2026-12-13 マーケットウオッチ.md`、`2026-12-13 本日のAIニュース.md`、`2026-12-13 A Iメモ.md`\n\n前日付ファイルはDriveのDailyNotesフォルダ内にありませんでした。Vault側の変更、Multicaの更新、Discord通知は行っていません。",
+        "started_at": "2026-12-13T15:03:13.366000+00:00",
+        "completed_at": "2026-12-13T15:07:27.971000+00:00",
+        "duration_seconds": 255,
+        "output": "でした。\n- Vaultになく対象外：7件 — `Daily Notes/2026-12-14.md`、`2026-12-14 マーケットウオッチ.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日のAIニュース.md`、`2026-12-14 本日の AIニュース.md`、`2026-12-14 Trade日記.md`、`2026-12-14 A Iメモ.md`\n\n3時間ごとのOrca自動化は有効です。参照したWikiページは `_wiki/entities/orca.md` と `_wiki/runbooks/orca-automation.md` です。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797174000000,
+      "next_run": 1797188400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T11:03:15.302000+00:00",
-        "completed_at": "2026-12-13T11:04:59.771000+00:00",
-        "duration_seconds": 104,
-        "output": "/iclouddriver/2026-12-13 マーケットウォッチ.md>)のfrontmatter直後に、20:04 JST時点の調査結果を追記しました。タンカー3隻の被害はイラン側の**未確認の主張**として扱い、USD/JPY・EUR/USDの方向判断は据え置いています。[AP報道](https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b)\n\n既存記録と「Ling-fin」の署名を確認し、指定文面のDiscord通知を送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-13T15:03:13.391000+00:00",
+        "completed_at": "2026-12-13T15:05:33.507000+00:00",
+        "duration_seconds": 140,
+        "output": "果をfrontmatterの直後に記録しました。\n\n[ロイターが報じた](https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/yemen-s-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline)サウジ東西パイプラインへの攻撃主張を追加しました。設備被害と供給への影響は未確認のため、USD/JPY・EUR/USDの方向判断は据え置きです。ノートの保存内容を確認し、指定のDiscord通知も送信しました。\n\nWiki参照: 「FX マーケットウォッチ スキル仕様」",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797174000000,
+      "next_run": 1797181200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T13:03:13.386000+00:00",
-        "completed_at": "2026-12-13T13:06:19.628000+00:00",
-        "duration_seconds": 186,
-        "output": "た。\n\n[2026-12-13 口座別実績.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-13 口座別実績.md>) は22:05 JSTに更新され、内容・frontmatter・`*longcat*`署名を読み戻して確認しました。本日推定残高は**1,213,121円**です。\n\nDiscordへ`longcat`名義で完了報告を送信済みです。本日CSV未取得の口座は9口座で、残高は最終取得値を使用しています。また、48時間窓外の未反映取引が7件あります。",
+        "started_at": "2026-12-13T15:03:13.412000+00:00",
+        "completed_at": "2026-12-13T15:06:16.818000+00:00",
+        "duration_seconds": 183,
+        "output": "ro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md) に保存しました。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合も差異0でした（A行11件、O行7件、C行27件）。DB整合性は `ok`、レポートの実体・署名・更新時刻も確認済みです。\n\n本日推定残高は **1,213,121円**。11口座中10口座は当日CSV未取得で最終取得値を含み、未照合決済7件の損益は未反映です。この注意を添えてDiscordへ送信し、成功を確認しました。",
         "inferred_failure": false
       }
     },
