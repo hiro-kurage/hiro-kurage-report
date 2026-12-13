@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:00:23.760970+00:00",
+  "updated_at": "2026-12-13T17:15:24.868873+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797181200000,
+      "next_run": 1797188400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T15:03:13.412000+00:00",
-        "completed_at": "2026-12-13T15:06:16.818000+00:00",
-        "duration_seconds": 183,
-        "output": "ro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md) に保存しました。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合も差異0でした（A行11件、O行7件、C行27件）。DB整合性は `ok`、レポートの実体・署名・更新時刻も確認済みです。\n\n本日推定残高は **1,213,121円**。11口座中10口座は当日CSV未取得で最終取得値を含み、未照合決済7件の損益は未反映です。この注意を添えてDiscordへ送信し、成功を確認しました。",
+        "started_at": "2026-12-13T17:03:15.665000+00:00",
+        "completed_at": "2026-12-13T17:05:24.361000+00:00",
+        "duration_seconds": 129,
+        "output": "~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md)に保存しました。読み戻して内容・署名・mtimeを確認済みです。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合もA=11件、O=7件、C=27件で差異0、`integrity_check=ok` でした。本日推定残高は **1,213,121円** です。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。報告には、11口座中10口座が本日未更新で最終取得値を使用していること、48時間窓超過の未照合ポジションが7件あることも記載しています。",
         "inferred_failure": false
       }
     },
