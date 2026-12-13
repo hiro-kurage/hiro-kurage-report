@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T09:00:26.532608+00:00",
+  "updated_at": "2026-12-13T09:15:33.089269+00:00",
   "automations": [
+    {
+      "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
+      "name": "bridge V3サイン判断(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797736200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-13T09:13:49.210000+00:00",
+        "completed_at": "2026-12-13T09:13:54.163000+00:00",
+        "duration_seconds": 5,
+        "output": "週末で閉場中のため、V3の判断も記録もせずに終了しました（`check3.py`、2026-12-13 18:13 JST）。Discordにも送っていません。",
+        "inferred_failure": false
+      }
+    },
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
       "name": "bridge69サイン判断・並行記録(haiku/Orca)",
@@ -71,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797152400000,
+      "next_run": 1797163200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T06:03:06.077000+00:00",
-        "completed_at": "2026-12-13T06:06:33.697000+00:00",
-        "duration_seconds": 208,
-        "output": "件**  \n  `2026-12-13.md`、`2026-12-13 マーケットウォッチ.md`、`2026-12-13 ブリーフィング.md`、`2026-12-13 本日の AIニュース.md`、`2026-12-13 Trade日記.md`\n- **前日付ファイルの削除：0件**  \n  Driveフォルダに前日付の対象ファイルはありませんでした。\n- **Vaultに無く対象外：1件**  \n  `2026-12-13 A Iメモ.md`\n\nDrive上の5件はVault原本とバイト一致しています。Vault側は読み取りのみで、Discord通知とMulticaの更新はしていません。",
+        "started_at": "2026-12-13T09:03:05.770000+00:00",
+        "completed_at": "2026-12-13T09:05:27.467000+00:00",
+        "duration_seconds": 142,
+        "output": "- `2026-12-13 本日の AIニュース.md`\n  - `2026-12-13 Trade日記.md`\n- **前日付ファイルの削除：0件**。同期先フォルダに該当ファイルはありませんでした。\n- **Vaultになかった対象：3表記**。`2026-12-13 マーケットウオッチ.md`、`2026-12-13 本日のAIニュース.md`、`2026-12-13 A Iメモ.md`\n- 既存の3時間間隔ジョブは有効です。実行状態は確認時点で `dispatched` でした。\n- 参照したWikiページ：`_wiki/AI_GUIDE.md`、`_wiki/index.md`",
         "inferred_failure": false
       }
     },
@@ -103,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797152400000,
+      "next_run": 1797170400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T04:01:05.729000+00:00",
-        "completed_at": "2026-12-13T04:01:44.262000+00:00",
-        "duration_seconds": 39,
-        "output": "せん。\n- [国際通貨研究所のニュースレター](https://www.iima.or.jp/docs/newsletter/2026/nl2026.27.pdf)\n- [Newsweek Japan（ロイター）](https://www.newsweekjapan.jp/articles/-/319086)\n- [OANDAのマーケットニュース](https://www.oanda.jp/lab-education/market_news/mn_1002618_202603061506/)\n- [ザイFX!](https://zai.diamond.jp/articles/-/492104)",
+        "started_at": "2026-12-13T09:01:06.106000+00:00",
+        "completed_at": "2026-12-13T09:01:40.065000+00:00",
+        "duration_seconds": 34,
+        "output": "当日の情報がないため、判断材料にしていません。\n- **記録と通知:** 「2026-12-13 Trade日記」に追記し、Discordに「sonnet:EAチェック完了」を送りました。\n\n**要確認:** データ蓄積のみの7ペア（AUDUSD・GBPUSDなど）は、`ohlc.csv`が10/21 04:00 JSTから更新されていません。今朝の日記でも指摘している件で、MT4側でこれらのチャートとEAが動いているか確認してください。\n\n次のチェックは23:00で、まだ閉場中です。12/14 08:50の日銀短観は08:30チェックの直後なので、反応を確認できるのは13:00になります。",
         "inferred_failure": false
       }
     },
@@ -231,13 +247,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797152400000,
+      "next_run": 1797159600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T07:03:05.908000+00:00",
-        "completed_at": "2026-12-13T07:05:43.318000+00:00",
-        "duration_seconds": 157,
-        "output": "保存後にファイル本文とmtimeを確認し、`*longcat*` 署名も確認しました。\n- [2026-12-13 口座別実績.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-13 口座別実績.md>)\n- Discordへ `longcat` 名義で完了報告を送信しました。\n\n本日CSV未取得の口座が9口座あり、推定残高には最終取得値が含まれます。また、決済結果を取りこぼしたポジション7件があります。これらの注意点もレポートとDiscordに記載しました。",
+        "started_at": "2026-12-13T09:03:05.781000+00:00",
+        "completed_at": "2026-12-13T09:05:11.016000+00:00",
+        "duration_seconds": 125,
+        "output": "nts/iclouddriver/2026-12-13%20口座別実績.md)\n- 本日推定残高：**1,213,121円**\n- Drive の CSV 11件を SQLite に取り込み、A=11、O=7、C=27行を照合。内容の不一致はなく、SQLite の整合性確認も `ok` でした。\n- 保存後のファイルを読み戻し、更新時刻・実体・末尾の `*longcat*` を確認しました。\n- Discord は `longcat` 名義で送信済みです。\n- 注記：11口座中9口座は本日分の CSV がなく、最終取得残高を合計に含めています。1619363口座には未反映の決済7件があります。",
         "inferred_failure": false
       }
     },
