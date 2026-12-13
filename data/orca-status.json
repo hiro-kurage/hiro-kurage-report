@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:00:35.558291+00:00",
+  "updated_at": "2026-12-13T06:15:26.359992+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797141600000,
+      "next_run": 1797152400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T03:03:05.607000+00:00",
-        "completed_at": "2026-12-13T03:10:33.188000+00:00",
-        "duration_seconds": 448,
-        "output": "ファイルは5件、新規作成は0件です。5件すべてVault原本とのバイト一致を確認しました。\n- 前日付ファイルの削除は0件でした。DailyNotesフォルダに前日付のファイルはありません。\n- Vaultになかった対象は `2026-12-13 A Iメモ.md` です。AIニュースは許容表記の「本日の AIニュース.md」を同期しました。\n- Vault側は読み取りのみです。Wiki、Multicaのissue/status、Discordには変更・通知していません。\n\nなお、今回のOrca run 13は履歴上まだ `dispatched` ですが、Drive上の同期結果は確認済みです。",
+        "started_at": "2026-12-13T06:03:06.077000+00:00",
+        "completed_at": "2026-12-13T06:06:33.697000+00:00",
+        "duration_seconds": 208,
+        "output": "件**  \n  `2026-12-13.md`、`2026-12-13 マーケットウォッチ.md`、`2026-12-13 ブリーフィング.md`、`2026-12-13 本日の AIニュース.md`、`2026-12-13 Trade日記.md`\n- **前日付ファイルの削除：0件**  \n  Driveフォルダに前日付の対象ファイルはありませんでした。\n- **Vaultに無く対象外：1件**  \n  `2026-12-13 A Iメモ.md`\n\nDrive上の5件はVault原本とバイト一致しています。Vault側は読み取りのみで、Discord通知とMulticaの更新はしていません。",
         "inferred_failure": false
       }
     },
