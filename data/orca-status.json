@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:00:28.711785+00:00",
+  "updated_at": "2026-12-13T04:15:26.403755+00:00",
   "automations": [
     {
       "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
@@ -103,13 +103,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797134400000,
+      "next_run": 1797152400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-12T14:01:04.760000+00:00",
-        "completed_at": "2026-12-12T14:01:38.365000+00:00",
-        "duration_seconds": 34,
-        "output": "、status.csv は23:00時点の内容です。ポジションはありません。\n- **ヒストリー:** 11ペアとも追加はありません。\n- **要確認:** データ蓄積のみの7ペアは、ohlc.csv が10/21 04:00(JST)から更新されていません。MT4側の確認をお願いします。\n- **週明けの注意:** マーケットウォッチ(20:04)に、ホルムズ海峡でのタンカー被弾の報があります。窓開けと原油の寄り付きに注意が必要です。\n- **口座の表示:** balance が-23234、equity が173815です。XMのボーナスクレジット分の可能性がありますが、確認していません。",
+        "started_at": "2026-12-13T04:01:05.729000+00:00",
+        "completed_at": "2026-12-13T04:01:44.262000+00:00",
+        "duration_seconds": 39,
+        "output": "せん。\n- [国際通貨研究所のニュースレター](https://www.iima.or.jp/docs/newsletter/2026/nl2026.27.pdf)\n- [Newsweek Japan（ロイター）](https://www.newsweekjapan.jp/articles/-/319086)\n- [OANDAのマーケットニュース](https://www.oanda.jp/lab-education/market_news/mn_1002618_202603061506/)\n- [ザイFX!](https://zai.diamond.jp/articles/-/492104)",
         "inferred_failure": false
       }
     },
