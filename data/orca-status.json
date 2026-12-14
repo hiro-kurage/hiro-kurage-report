@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:00:47.741673+00:00",
+  "updated_at": "2026-12-14T06:15:24.605845+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797228000000,
+      "next_run": 1797238800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T03:03:15.906000+00:00",
-        "completed_at": "2026-12-14T03:05:36.502000+00:00",
-        "duration_seconds": 141,
-        "output": "`、`2026-12-14 マーケットウォッチ.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日の AIニュース.md`、`2026-12-14 Trade日記.md`\n- **前日付ファイルの削除：0件**\n- **Vaultになく対象外：** `2026-12-14 マーケットウオッチ.md`、`2026-12-14 本日のAIニュース.md`、`2026-12-14 A Iメモ.md`\n- **定期実行：** 3時間ごと・Asia/Tokyoで有効です。確認時点の最新runは`dispatched`でしたが、Drive上の内容は読み戻して照合済みです。",
+        "started_at": "2026-12-14T06:03:16.594000+00:00",
+        "completed_at": "2026-12-14T06:05:18.157000+00:00",
+        "duration_seconds": 122,
+        "output": "ル削除：0件\n- Vaultに無かった対象名：`2026-12-14 マーケットウオッチ.md`、`2026-12-14 本日のAIニュース.md`（どちらも許容表記の別名で同期済み）、`2026-12-14 A Iメモ.md`\n\n<memory-citation>\n<citation_entries>\nMEMORY.md:214-224|note=[同期対象の扱いとDrive確認手順]\n</citation_entries>\n<rollout_ids>\n01a27092-c9a6-7f80-9191-0dee81f13062\n</rollout_ids>\n</memory-citation>",
         "inferred_failure": false
       }
     },
