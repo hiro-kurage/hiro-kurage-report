@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:00:26.226943+00:00",
+  "updated_at": "2026-12-14T09:15:25.349364+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T07:08:03.397000+00:00",
-        "completed_at": "2026-12-14T07:08:30.837000+00:00",
-        "duration_seconds": 27,
-        "output": "1619363はdryモードのため、実際の発注はありません。記録の表示は「dry(発注するはず 0.03)」です。\n\n- **価格:** 記録の建値は208.727、SLは207.715、TPはなし（時間決済）です。\n- **判断の理由:** 共通の検査はOKで、当日のブリーフィングの指標表では2時間以内にGBP・JPYの重要指標は見当たりませんでした。WebSearchでの追加確認はしていません。\n- **注意点:** H4は下向き、日足は20・50・200日線の下です。ドル円は16:05時点で161.59円まで上がっていて、円介入の警戒があります。\n\n健全性とEAに異常はありませんでした。",
+        "started_at": "2026-12-14T09:08:04.723000+00:00",
+        "completed_at": "2026-12-14T09:09:01.020000+00:00",
+        "duration_seconds": 56,
+        "output": "ws/report_usdjpy_20261214/)\n- [ザイFX！ 今週の作戦会議](https://zai.diamond.jp/articles/-/500703)\n- [Investing.com 欧米為替見通し（Fisco）](https://jp.investing.com/news/forex-news/article-1788817)\n- [Babypips USD/JPY介入警戒（12/4）](https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04)",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T03:03:10.261000+00:00",
-        "completed_at": "2026-12-14T03:03:51.011000+00:00",
-        "duration_seconds": 41,
-        "output": "内。2026年PFは1.40。\n  - 12:03 JSTから2時間以内の豪・NZ指標は確認できなかった。ブリーフィングの今週表には豪・NZの指標が載っていない。豪雇用統計は12/17（時刻不明）との報道があった。\n  - H4・日足は下向きだが、逆張りロジックなので見送りの理由にしていない。\n- **健全性:** 正常。擬似建玉は3本。\n- **日記:** 並行の記録のため日記は作らず、要点だけ記録した。\n- **Discord:** 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信済み。\n\nWeb検索の結果は断片的だったため、豪・NZの指標の確認は不完全です。",
+        "started_at": "2026-12-14T09:03:09.756000+00:00",
+        "completed_at": "2026-12-14T09:04:17.019000+00:00",
+        "duration_seconds": 67,
+        "output": "戒域としていました。\n- **SKIP: USDJPY 買い 71008**（Donchian）。見送りの理由は71003と同じです。2026年PFは71003より高いものの、TP幅42pipsがSL幅48pipsより小さい点も補足しました。\n\n**確認の範囲:** 参照したのはObsidianの12/14ブリーフィングとマーケットウォッチ（16:05記録まで）です。夕方以降の介入・レートチェック報道と金相場は検索で見つからず、「不明」と記録しました。本番側の記録・日記は読んでいません。\n\n記録は `records/` に、日記は要点だけ残しています（並行のため日記ファイルは作成されません）。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797252000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T02:03:10.535000+00:00",
-        "completed_at": "2026-12-14T02:04:14.442000+00:00",
-        "duration_seconds": 64,
-        "output": "Coming Up](https://www.rba.gov.au/coming-up/)\n- [Asian Market Sense（12/14〜18の予定）](https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-210)\n- [Westpac Australia and NZ Weekly](https://www.westpaciq.com.au/economics/2026/12/australia-and-nz-weekly-14-december-2026-monday-edition)",
+        "started_at": "2026-12-14T09:03:09.223000+00:00",
+        "completed_at": "2026-12-14T09:05:22.063000+00:00",
+        "duration_seconds": 133,
+        "output": "w.fxstreet.com/news/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612071231)\n- [Trading Economics: 米国の経済指標カレンダー](https://tradingeconomics.com/united-states/calendar)\n- [Finviz: 経済指標カレンダー](https://finviz.com/calendar/economic)\n- [Kitco: 金価格](https://www.kitco.com/charts/gold)",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797238800000,
+      "next_run": 1797249600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T06:03:16.594000+00:00",
-        "completed_at": "2026-12-14T06:05:18.157000+00:00",
-        "duration_seconds": 122,
-        "output": "ル削除：0件\n- Vaultに無かった対象名：`2026-12-14 マーケットウオッチ.md`、`2026-12-14 本日のAIニュース.md`（どちらも許容表記の別名で同期済み）、`2026-12-14 A Iメモ.md`\n\n<memory-citation>\n<citation_entries>\nMEMORY.md:214-224|note=[同期対象の扱いとDrive確認手順]\n</citation_entries>\n<rollout_ids>\n01a27092-c9a6-7f80-9191-0dee81f13062\n</rollout_ids>\n</memory-citation>",
+        "started_at": "2026-12-14T09:03:16.427000+00:00",
+        "completed_at": "2026-12-14T09:07:03.281000+00:00",
+        "duration_seconds": 227,
+        "output": "ません。\n  - `2026-12-14.md`（Daily Notes）\n  - `2026-12-14 マーケットウォッチ.md`\n  - `2026-12-14 ブリーフィング.md`\n  - `2026-12-14 本日の AIニュース.md`\n  - `2026-12-14 Trade日記.md`\n- 前日付ファイルの削除：0件（対象ファイルなし）\n- Vaultになく対象外：`2026-12-14 A Iメモ.md`\n- 定期実行：Orcaの自動化は既に有効で、3時間ごと・Asia/Tokyoに設定されています。Vaultは読み取りのみで、通知やMulticaの更新はしていません。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797238800000,
+      "next_run": 1797256800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T04:01:16.384000+00:00",
-        "completed_at": "2026-12-14T04:04:15.838000+00:00",
-        "duration_seconds": 179,
-        "output": "約30pipsしかありません。想定する損切り幅53pipsに対して、上値の余地が小さいと判断しました。\n- **今後の指標:** 12/15 22:30に米PPIがあり、EURUSDとGOLDの売りはどちらもドル高に賭けた形です。発表前のチェックで扱いを判断します。\n\n日記、trade_log、Discord通知（「sonnet:EAチェック完了」）は記録・送信済みです。\n\n**確認をお願いしたい点:** データ蓄積だけの7ペアは、ヒストリーが10/20（サーバー時刻21:00）で止まったままです。取引中の4ペアには影響ありませんが、MT4側でそのチャートのEAが動いているか確認してください。",
+        "started_at": "2026-12-14T09:01:16.685000+00:00",
+        "completed_at": "2026-12-14T09:02:12.481000+00:00",
+        "duration_seconds": 56,
+        "output": "要確認:** データ蓄積のみの7ペアは、H1データが10/20で止まったままです。MT4側の確認をお願いします。\n\n日記に追記し、Discordに「sonnet:EAチェック完了」を送りました。\n\nWeb検索では本日分の新しい材料は見つからず、ファンダはマーケットウォッチを基にしています。\n\nSources: [moneypost（欧州為替）](https://www.moneypost.jp/1472068)、[livepriceofgold](https://www.livepriceofgold.com/exchange-rate/aud.html)（どちらも判断材料には使っていません）",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797238800000,
+      "next_run": 1797246000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T07:03:16.500000+00:00",
-        "completed_at": "2026-12-14T07:06:28.565000+00:00",
-        "duration_seconds": 192,
-        "output": "obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md) に保存しました。\n\n- 本日推定残高：**1,213,121円**\n- Drive CSV 11件とSQLiteの照合：差異なし（A=11、O=8、C=27）。`integrity_check` は `ok`\n- 保存後の実体を読み戻し、署名 `*longcat*` とmtime（16:05 JST）を確認\n- Discordへ `longcat` 名義で完了報告を送信済み\n- 注意点：本日CSV未取得の口座が10口座あり、既存の未反映決済が7件あります。レポートと通知に記載しました。",
+        "started_at": "2026-12-14T09:03:16.443000+00:00",
+        "completed_at": "2026-12-14T09:05:39.721000+00:00",
+        "duration_seconds": 143,
+        "output": "ongcat*` と `from: codex`、実ファイルの更新時刻（18:04 JST）を確認しています。\n\nDriveのCSV原本11件は同期ファイルとすべて一致し、CSVのA 11行・O 10行・C 27行とSQLiteの照合差異は0件でした。SQLiteの `integrity_check` も `ok` です。\n\n本日推定残高は **1,213,121円** です。ただし11口座中10口座は本日CSV未取得で、残高に最終取得値を含みます。また、決済結果が未反映の取引が7件あります。この注意点も含めてDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
