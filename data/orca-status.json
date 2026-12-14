@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:00:24.513100+00:00",
+  "updated_at": "2026-12-14T14:15:25.507386+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797256800000,
+      "next_run": 1797307200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T09:01:16.685000+00:00",
-        "completed_at": "2026-12-14T09:02:12.481000+00:00",
-        "duration_seconds": 56,
-        "output": "要確認:** データ蓄積のみの7ペアは、H1データが10/20で止まったままです。MT4側の確認をお願いします。\n\n日記に追記し、Discordに「sonnet:EAチェック完了」を送りました。\n\nWeb検索では本日分の新しい材料は見つからず、ファンダはマーケットウォッチを基にしています。\n\nSources: [moneypost（欧州為替）](https://www.moneypost.jp/1472068)、[livepriceofgold](https://www.livepriceofgold.com/exchange-rate/aud.html)（どちらも判断材料には使っていません）",
+        "started_at": "2026-12-14T14:01:16.942000+00:00",
+        "completed_at": "2026-12-14T14:02:00.621000+00:00",
+        "duration_seconds": 44,
+        "output": "蓄積だけの7ペアは、今回もH1の追加がありませんでした。MT4側で`ohlc.csv`の出力が止まっていないか確認してください。\n\nファンダは20:05のマーケットウォッチを使いました。Web検索では本日分の相場情報が取れませんでした（出てきたのは[6月末までのOANDAの記事](https://www.oanda.com/eu-en/newsfeed/usd/jpy-price-forecast-holds-breakout-above-16200)などです）。\n\n日記（`2026-12-14 Trade日記.md`）に追記し、Discordに「sonnet:EAチェック完了」を送りました。",
         "inferred_failure": false
       }
     },
@@ -199,13 +199,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797256800000,
+      "next_run": 1797343200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T12:54:55.898000+00:00",
-        "completed_at": "2026-12-14T12:55:17.912000+00:00",
-        "duration_seconds": 22,
-        "output": "」が左上の0の目盛りに重なっています。アイキャッチに使う前に直すほうがよいと思います。\n- **線の上端:** 12/2付近がグラフの上端で少し切れています。\n- **古いデータ:** GWJPNstandardとRKTNstandardは、最終データが12/2のままです。VPSの停止中7口座とは別なので、確認をおすすめします。\n- **12/3の急落:** 12/2の1,282,595円から12/3の1,214,857円へ、約6.8万円下がっています。原因は今回調べていません。\n\n表示崩れと上端の切れは、指示があればスクリプトを直します。解決済みになった「入力欠落」の古いメモは削除しました。",
+        "started_at": "2026-12-14T14:03:16.938000+00:00",
+        "completed_at": "2026-12-14T14:03:33.971000+00:00",
+        "duration_seconds": 17,
+        "output": "今月のグラフは生成できました。いまタイトルの「%)」が左上に離れて表示される点を確認し、結果をまとめています。",
         "inferred_failure": false
       }
     },
