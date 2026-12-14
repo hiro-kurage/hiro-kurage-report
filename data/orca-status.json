@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:30:25.805017+00:00",
+  "updated_at": "2026-12-14T12:45:28.654255+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -39,13 +39,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797252000000,
+      "next_run": 1797338400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T09:03:09.223000+00:00",
-        "completed_at": "2026-12-14T09:05:22.063000+00:00",
-        "duration_seconds": 133,
-        "output": "w.fxstreet.com/news/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612071231)\n- [Trading Economics: 米国の経済指標カレンダー](https://tradingeconomics.com/united-states/calendar)\n- [Finviz: 経済指標カレンダー](https://finviz.com/calendar/economic)\n- [Kitco: 金価格](https://www.kitco.com/charts/gold)",
+        "started_at": "2026-12-14T12:42:17.093000+00:00",
+        "completed_at": "2026-12-14T12:42:27.324000+00:00",
+        "duration_seconds": 10,
+        "output": "本番の記録を確認しました。未判断の候補は無かったため、判断の記録は追加せず、CHECK.mdの手順どおりDiscordにも送っていません。\n\n- **健全性:** 正常です。実取引はON、v2 EAも正常です。\n- **建玉:** 擬似建玉は5本、実建玉も5本です。今日の確定損失は0円で、上限は5,215円です。\n- **サイン日記:** `diary.py` で2026-12-07と2026-12-14の分を更新しました。指標やニュースは調べていないので、`--note` は付けていません。",
         "inferred_failure": false
       }
     },
