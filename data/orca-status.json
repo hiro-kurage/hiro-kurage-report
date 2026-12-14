@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:00:24.626344+00:00",
+  "updated_at": "2026-12-14T01:15:23.853317+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -73,11 +73,11 @@
       "schedule": "",
       "next_run": 1797274800000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-13T19:03:15.678000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-14T01:03:17.214000+00:00",
+        "duration_seconds": 21602,
+        "output": "cted                  │\n │  19 tools · 103 skills · /help for            │\n │  commands                                     │\n │                                               │\n ╰───────────────────────────────────────────────╯\n ─ ready │ opus 5.5           ─ ~/.hermes/wiki-tools\n ❯ Ask me anything…",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797210000000,
+      "next_run": 1797217200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T23:03:13.835000+00:00",
-        "completed_at": "2026-12-13T23:05:50.215000+00:00",
-        "duration_seconds": 156,
-        "output": "dian/Documents/iclouddriver/2026-12-14%20口座別実績.md)に保存しました。mtimeは08:04 JST、本文・frontmatter・`*longcat*`署名を読み戻して確認済みです。\n\nDrive原本と同期CSVは11件すべて一致し、DB照合も差異0（A=11、O=7、C=27）、SQLite整合性は`ok`でした。本日推定残高は**1,213,121円**です。10口座は本日CSV未取得の最終残高を含み、SagitariusMicroには未照合決済7件があります。\n\nDiscordへ`longcat`名義で完了報告を送信し、受理を確認しました。",
+        "started_at": "2026-12-14T01:03:15.976000+00:00",
+        "completed_at": "2026-12-14T01:05:21.870000+00:00",
+        "duration_seconds": 126,
+        "output": "/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md)。本日推定残高は**1,213,121円**です。\n\nDrive CSV 11件とSQLiteを照合し、不一致はありませんでした。SQLiteの整合性確認は`ok`、保存ファイルは読み戻して内容とmtimeを確認済みです。Discordにも`longcat`名義で完了報告を送信しました。\n\nレポートには、CSV未取得の10口座は最終取得残高を含めていること、1619363口座で決済結果未反映の取引が7件あることを記載しています。",
         "inferred_failure": false
       }
     },
