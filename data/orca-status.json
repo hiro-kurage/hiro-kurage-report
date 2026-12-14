@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:00:24.644146+00:00",
+  "updated_at": "2026-12-14T07:15:24.746105+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T02:08:06.392000+00:00",
-        "completed_at": "2026-12-14T02:08:59.634000+00:00",
-        "duration_seconds": 53,
-        "output": "です。\n- **指標:** 2時間以内の豪・NZの重要指標は、当日のブリーフィングと検索では見つかりませんでした。中国の11月指標は[NBSの公開予定](https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html)で12/15 11:00 JSTなので、WAITにはしていません。\n- **不明な点:** 豪・NZの週内の発表時刻は確認できていません。\n- **通貨の重なり:** AUD買いとNZD売りは既存の建玉と重なりますが、このロジックの上限（最大7本）の範囲内です。",
+        "started_at": "2026-12-14T07:08:03.397000+00:00",
+        "completed_at": "2026-12-14T07:08:30.837000+00:00",
+        "duration_seconds": 27,
+        "output": "1619363はdryモードのため、実際の発注はありません。記録の表示は「dry(発注するはず 0.03)」です。\n\n- **価格:** 記録の建値は208.727、SLは207.715、TPはなし（時間決済）です。\n- **判断の理由:** 共通の検査はOKで、当日のブリーフィングの指標表では2時間以内にGBP・JPYの重要指標は見当たりませんでした。WebSearchでの追加確認はしていません。\n- **注意点:** H4は下向き、日足は20・50・200日線の下です。ドル円は16:05時点で161.59円まで上がっていて、円介入の警戒があります。\n\n健全性とEAに異常はありませんでした。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797231600000,
+      "next_run": 1797246000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T03:03:15.913000+00:00",
-        "completed_at": "2026-12-14T03:06:23.179000+00:00",
-        "duration_seconds": 187,
-        "output": "/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14 マーケットウォッチ.md>) のfrontmatter直後に12:05 JSTの調査結果を追記し、末尾にLing-finと署名しました。日銀短観の予想上振れと米・サウジ会談の続報を記録し、USD/JPY・EUR/USDの方向判断は据え置いています。参照したWikiページは「FX マーケットウォッチ スキル仕様」です。\n\n既存記録を保持していることを確認後、指定のDiscord通知をLing-fin名義で送信しました。",
+        "started_at": "2026-12-14T07:03:16.494000+00:00",
+        "completed_at": "2026-12-14T07:05:52.479000+00:00",
+        "duration_seconds": 156,
+        "output": "nts/iclouddriver/2026-12-14%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JSTの調査結果を追記しました。USD/JPYの161.50円突破と、[クウェートでのドローン攻撃に関する続報](https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81)を記録し、被害や原油供給への影響は未確認と明記しています。\n\n保存内容を確認済みです。指定の文面を表示名「Ling-fin」でDiscordへ送信し、成功を確認しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797231600000,
+      "next_run": 1797238800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T05:03:16.490000+00:00",
-        "completed_at": "2026-12-14T05:07:18.712000+00:00",
-        "duration_seconds": 242,
-        "output": "ddriver/2026-12-14%20口座別実績.md)へ保存しました。\n\n- 本日推定残高：**1,213,121円**\n- Drive原本11件とSQLiteのA/O/C行を照合し、差異は0件。SQLiteの整合性検査も `ok` でした。\n- 保存ファイルを読み戻し、`*longcat*` の署名とmtime（14:06 JST）を確認しました。\n- Discordへ `longcat` 名義で完了報告を送信しました。\n- **注意:** 11口座中10口座は本日分のCSVがなく、最終取得残高を使用しています。決済結果の未反映取引は7件です。レポートとDiscordにも記載しました。",
+        "started_at": "2026-12-14T07:03:16.500000+00:00",
+        "completed_at": "2026-12-14T07:06:28.565000+00:00",
+        "duration_seconds": 192,
+        "output": "obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md) に保存しました。\n\n- 本日推定残高：**1,213,121円**\n- Drive CSV 11件とSQLiteの照合：差異なし（A=11、O=8、C=27）。`integrity_check` は `ok`\n- 保存後の実体を読み戻し、署名 `*longcat*` とmtime（16:05 JST）を確認\n- Discordへ `longcat` 名義で完了報告を送信済み\n- 注意点：本日CSV未取得の口座が10口座あり、既存の未反映決済が7件あります。レポートと通知に記載しました。",
         "inferred_failure": false
       }
     },
