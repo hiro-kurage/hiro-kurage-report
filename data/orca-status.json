@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:45:24.339317+00:00",
+  "updated_at": "2026-12-14T23:00:24.183785+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -185,11 +185,11 @@
       "schedule": "",
       "next_run": 1797374400000,
       "last_run": {
-        "status": "dispatched",
+        "status": "completed",
         "started_at": "2026-12-14T22:40:17.468000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-14T22:46:51.331000+00:00",
+        "duration_seconds": 394,
+        "output": "日ECB会合の2027年ガイダンスと本日の独ZEW（19:00 JST）が焦点。\n  3. 14日の米国株はS&P 500が6,984.58（-1.15%）と7,000割れ、SOX -3.07%、大阪日経225夜間先物も58,220円（-720円）へ反落（一方、引け後のオラクル好決算で時間外+4%超）。\n  4. 今夜は米11月PPI（22:30 JST）とボウマンFRB副議長・ウィリアムズNY連銀総裁の発言が控え、1月FOMC連続利上げ織り込み（82%）の検証材料となる。\n- **Discord通知:** `ブリーフィング資料作成完了` を送信済み（username: `longcat`）。",
         "inferred_failure": false
       }
     },
