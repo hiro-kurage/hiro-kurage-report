@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:00:24.846051+00:00",
+  "updated_at": "2026-12-14T02:15:25.793570+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T00:08:02.716000+00:00",
-        "completed_at": "2026-12-14T00:08:37.487000+00:00",
-        "duration_seconds": 35,
-        "output": "況記事で見ただけで公式発表は確認していません。\n- **不明点:** 今週の豪・NZ・中国の指標の発表時刻は確認できませんでした。\n\n参照: [FinScans（RBNZ利上げ・RBA据え置き）](https://finscans.com/news/2026/12/09/audnzd-slips-to-12110-as-rbnz-hikes-rates-to-300-and-rba)、[TradingPedia](https://www.tradingpedia.com/2026/12/09/kiwi-advances-as-rbnz-rate-hike-pressures-aud-nzd/)",
+        "started_at": "2026-12-14T02:08:06.392000+00:00",
+        "completed_at": "2026-12-14T02:08:59.634000+00:00",
+        "duration_seconds": 53,
+        "output": "です。\n- **指標:** 2時間以内の豪・NZの重要指標は、当日のブリーフィングと検索では見つかりませんでした。中国の11月指標は[NBSの公開予定](https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html)で12/15 11:00 JSTなので、WAITにはしていません。\n- **不明な点:** 豪・NZの週内の発表時刻は確認できていません。\n- **通貨の重なり:** AUD買いとNZD売りは既存の建玉と重なりますが、このロジックの上限（最大7本）の範囲内です。",
         "inferred_failure": false
       }
     },
@@ -25,8 +25,8 @@
       "schedule": "",
       "next_run": 1797735600000,
       "last_run": {
-        "status": "skipped_precheck",
-        "started_at": "2026-12-13T03:01:05.748000+00:00",
+        "status": "dispatched",
+        "started_at": "2026-12-14T02:03:10.957000+00:00",
         "completed_at": null,
         "duration_seconds": null,
         "output": "",
@@ -42,10 +42,10 @@
       "next_run": 1797252000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T12:42:15.418000+00:00",
-        "completed_at": "2026-12-13T12:42:24.407000+00:00",
-        "duration_seconds": 9,
-        "output": "週末で閉場中のため、今回は判断も記録もしていません。\n\n- **確認結果:** `check.py` の先頭は「本番の記録／【実取引】」でした（JST 2026-12-13 21:42、残高 173,788円）。\n- **日記:** CHECK.mdの手順どおり `--note` なしで `diary.py` を実行し、「変更なし」でした。\n- **Discord:** 判断もCLOSEもないので送っていません。",
+        "started_at": "2026-12-14T02:03:10.535000+00:00",
+        "completed_at": "2026-12-14T02:04:14.442000+00:00",
+        "duration_seconds": 64,
+        "output": "Coming Up](https://www.rba.gov.au/coming-up/)\n- [Asian Market Sense（12/14〜18の予定）](https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-210)\n- [Westpac Australia and NZ Weekly](https://www.westpaciq.com.au/economics/2026/12/australia-and-nz-weekly-14-december-2026-monday-edition)",
         "inferred_failure": false
       }
     },
