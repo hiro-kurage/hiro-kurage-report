@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:00:24.183785+00:00",
+  "updated_at": "2026-12-14T23:15:24.505965+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797289200000,
+      "next_run": 1797303600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T19:03:17.385000+00:00",
-        "completed_at": "2026-12-14T19:05:59.801000+00:00",
-        "duration_seconds": 162,
-        "output": "n/Documents/iclouddriver/2026-12-15 マーケットウォッチ.md>)のfrontmatter直後に04:05 JSTの調査結果を追記しました。EUR/USDは[参考気配](https://finance.yahoo.co.jp/quote/EURUSD=FX)で1.0754ドルを引き続き下回り、USD/JPYは[参考気配](https://finance.yahoo.co.jp/quote/USDJPY=FX)で162円手前にとどまっています。既存記録とLing-fin署名を確認済みです。\n\nDiscordへ指定の文面を表示名「Ling-fin」で送信しました。",
+        "started_at": "2026-12-14T23:03:17.406000+00:00",
+        "completed_at": "2026-12-14T23:05:34.144000+00:00",
+        "duration_seconds": 137,
+        "output": "ts/iclouddriver/2026-12-15 マーケットウォッチ.md>) のfrontmatter直後に、08:04 JST時点の調査結果を追記しました。04:05の記録で未確認だったEUR/USDの1.0754ドル割れは、[14日のNY終値1.0743ドル](https://www.traderswebfx.jp/news/article/1245892)で確認できました。既存記録とLing-finの署名を読み戻して確認済みです。\n\nDiscordにも指定の文面を表示名「Ling-fin」で送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照し、変更していません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797289200000,
+      "next_run": 1797296400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T21:03:17.242000+00:00",
-        "completed_at": "2026-12-14T21:06:01.460000+00:00",
-        "duration_seconds": 164,
-        "output": "0Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md)に保存しました。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合も差異0件、整合性チェックは`ok`でした。レポートの実体・署名・mtime（06:04 JST）も確認済みです。\n\n本日推定残高は**1,214,422円**です。11口座中9口座は本日のCSVがなく最終取得残高を含みます。また、未反映のmissing取引が7件あります。この制約を添えて、指定の`longcat`名義でDiscordへ完了報告を送信しました。",
+        "started_at": "2026-12-14T23:03:17.417000+00:00",
+        "completed_at": "2026-12-14T23:05:26.245000+00:00",
+        "duration_seconds": 129,
+        "output": "Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md) の実体と更新時刻（08:04 JST）を確認済みです。本日推定残高は **1,214,422円** です。\n\nDrive原本11件と同期CSVは全件一致し、SQLiteとの照合差異は0件でした（A 11件、O 11件、C 35件）。SQLiteの整合性確認も `ok` です。レポートには、**11口座中9口座が本日未取得で最終取得残高を使用**していることと、**決済結果未反映が7件**あることを記載しています。",
         "inferred_failure": false
       }
     },
