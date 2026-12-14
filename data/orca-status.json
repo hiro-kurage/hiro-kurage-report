@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:00:39.291335+00:00",
+  "updated_at": "2026-12-14T18:15:22.901876+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797271200000,
+      "next_run": 1797282000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T15:03:16.859000+00:00",
-        "completed_at": "2026-12-14T15:05:05.900000+00:00",
-        "duration_seconds": 109,
-        "output": "りませんでした。\n- 前日付ファイルの削除：0件。DriveのDailyNotesフォルダは空でした。\n- Vaultになかった対象：`Daily Notes/2026-12-15.md`、`2026-12-15 マーケットウォッチ.md`、`2026-12-15 マーケットウオッチ.md`、`2026-12-15 ブリーフィング.md`、`2026-12-15 本日のAIニュース.md`、`2026-12-15 本日の AIニュース.md`、`2026-12-15 Trade日記.md`、`2026-12-15 A Iメモ.md`\n- 3時間ごとのOrca自動化は有効で、設定を確認しました。",
+        "started_at": "2026-12-14T18:02:17.450000+00:00",
+        "completed_at": "2026-12-14T18:06:58.296000+00:00",
+        "duration_seconds": 281,
+        "output": "s/2026-12-15.md`、`2026-12-15 マーケットウオッチ.md`、`2026-12-15 ブリーフィング.md`、`2026-12-15 本日のAIニュース.md`、`2026-12-15 本日の AIニュース.md`、`2026-12-15 Trade日記.md`、`2026-12-15 A Iメモ.md`\n\n03:00 JSTのOrca実行は最終確認時点で `dispatched` でした。Driveの内容とフォルダを別途確認しています。Wikiの参照ページ：`_wiki/AI_GUIDE.md`、`_wiki/runbooks/orca-automation.md`。",
         "inferred_failure": false
       }
     },
