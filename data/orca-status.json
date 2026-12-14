@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:00:28.333154+00:00",
+  "updated_at": "2026-12-14T03:15:23.575545+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -25,11 +25,11 @@
       "schedule": "",
       "next_run": 1797735600000,
       "last_run": {
-        "status": "dispatched",
-        "started_at": "2026-12-14T02:03:10.957000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "status": "completed",
+        "started_at": "2026-12-14T03:03:10.261000+00:00",
+        "completed_at": "2026-12-14T03:03:51.011000+00:00",
+        "duration_seconds": 41,
+        "output": "内。2026年PFは1.40。\n  - 12:03 JSTから2時間以内の豪・NZ指標は確認できなかった。ブリーフィングの今週表には豪・NZの指標が載っていない。豪雇用統計は12/17（時刻不明）との報道があった。\n  - H4・日足は下向きだが、逆張りロジックなので見送りの理由にしていない。\n- **健全性:** 正常。擬似建玉は3本。\n- **日記:** 並行の記録のため日記は作らず、要点だけ記録した。\n- **Discord:** 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信済み。\n\nWeb検索の結果は断片的だったため、豪・NZの指標の確認は不完全です。",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797217200000,
+      "next_run": 1797228000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T00:03:15.990000+00:00",
-        "completed_at": "2026-12-14T00:05:28.765000+00:00",
-        "duration_seconds": 133,
-        "output": "`\n  - `2026-12-14 ブリーフィング.md`\n  - `2026-12-14 本日の AIニュース.md`\n  - `2026-12-14 Trade日記.md`\n- **今回の更新／新規作成**：更新0件、新規0件\n- **前日付ファイルの削除**：0件（Driveフォルダに前日付のファイルなし）\n- **Vaultになく対象外**：`2026-12-14 マーケットウオッチ.md`、`2026-12-14 本日のAIニュース.md`、`2026-12-14 A Iメモ.md`\n- **定期実行**：Orca自動化は有効で、3時間ごと・Asia/Tokyoの設定を確認しました。",
+        "started_at": "2026-12-14T03:03:15.906000+00:00",
+        "completed_at": "2026-12-14T03:05:36.502000+00:00",
+        "duration_seconds": 141,
+        "output": "`、`2026-12-14 マーケットウォッチ.md`、`2026-12-14 ブリーフィング.md`、`2026-12-14 本日の AIニュース.md`、`2026-12-14 Trade日記.md`\n- **前日付ファイルの削除：0件**\n- **Vaultになく対象外：** `2026-12-14 マーケットウオッチ.md`、`2026-12-14 本日のAIニュース.md`、`2026-12-14 A Iメモ.md`\n- **定期実行：** 3時間ごと・Asia/Tokyoで有効です。確認時点の最新runは`dispatched`でしたが、Drive上の内容は読み戻して照合済みです。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797217200000,
+      "next_run": 1797231600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T23:03:13.831000+00:00",
-        "completed_at": "2026-12-13T23:05:35.686000+00:00",
-        "duration_seconds": 142,
-        "output": "e%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20マーケットウォッチ.md)のfrontmatter直後に、**08:04 JST時点の調査結果**を追記しました。月曜朝の気配は確認できましたが、前回から判断を変える重要な変化は確認できず、USD/JPY・EUR/USDの方向判断は据え置きです。末尾の「Ling-fin」署名と既存記録の保持を確認しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。\n\n指定の文面を表示名「Ling-fin」でDiscordに送信し、成功を確認しました。",
+        "started_at": "2026-12-14T03:03:15.913000+00:00",
+        "completed_at": "2026-12-14T03:06:23.179000+00:00",
+        "duration_seconds": 187,
+        "output": "/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14 マーケットウォッチ.md>) のfrontmatter直後に12:05 JSTの調査結果を追記し、末尾にLing-finと署名しました。日銀短観の予想上振れと米・サウジ会談の続報を記録し、USD/JPY・EUR/USDの方向判断は据え置いています。参照したWikiページは「FX マーケットウォッチ スキル仕様」です。\n\n既存記録を保持していることを確認後、指定のDiscord通知をLing-fin名義で送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797217200000,
+      "next_run": 1797224400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T01:03:15.976000+00:00",
-        "completed_at": "2026-12-14T01:05:21.870000+00:00",
-        "duration_seconds": 126,
-        "output": "/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14%20口座別実績.md)。本日推定残高は**1,213,121円**です。\n\nDrive CSV 11件とSQLiteを照合し、不一致はありませんでした。SQLiteの整合性確認は`ok`、保存ファイルは読み戻して内容とmtimeを確認済みです。Discordにも`longcat`名義で完了報告を送信しました。\n\nレポートには、CSV未取得の10口座は最終取得残高を含めていること、1619363口座で決済結果未反映の取引が7件あることを記載しています。",
+        "started_at": "2026-12-14T03:03:15.916000+00:00",
+        "completed_at": "2026-12-14T03:05:27.781000+00:00",
+        "duration_seconds": 132,
+        "output": "ts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-14 口座別実績.md>)に保存しました。実体を読み戻し、mtimeが12:04 JST、署名と推定残高を確認しました。\n\n- 本日推定残高: **1,213,121円**\n- Drive CSV 11件とSQLiteの照合: **差異0件**。SQLite `integrity_check` は `ok`\n- 10口座は本日CSV未取得のため、最終取得残高を含みます。決済未取得ポジションは7件です。\n- Discordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
