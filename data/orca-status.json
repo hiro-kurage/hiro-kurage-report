@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:00:24.139833+00:00",
+  "updated_at": "2026-12-14T19:15:22.964451+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797274800000,
+      "next_run": 1797361200000,
       "last_run": {
-        "status": "dispatch_failed",
-        "started_at": "2026-12-13T19:03:15.678000+00:00",
-        "completed_at": "2026-12-14T01:03:17.214000+00:00",
-        "duration_seconds": 21602,
-        "output": "cted                  │\n │  19 tools · 103 skills · /help for            │\n │  commands                                     │\n │                                               │\n ╰───────────────────────────────────────────────╯\n ─ ready │ opus 5.5           ─ ~/.hermes/wiki-tools\n ❯ Ask me anything…",
+        "status": "dispatched",
+        "started_at": "2026-12-14T19:03:17.373000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797274800000,
+      "next_run": 1797289200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T15:03:16.872000+00:00",
-        "completed_at": "2026-12-14T15:05:36.655000+00:00",
-        "duration_seconds": 140,
-        "output": "ary/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15 マーケットウォッチ.md>)を作成し、00:05 JSTの調査結果をfrontmatter直後に記録しました。EUR/USDは前回の注視水準1.0754ドルを一時下回りましたが、下での定着は未確認です。保存内容とLing-finの署名を確認し、指定のDiscord通知も送信できました。\n\nWiki参照ページ：`_wiki/specs/fx-market-watch.md`、`_wiki/concepts/ea-operating-rules.md`",
+        "started_at": "2026-12-14T19:03:17.385000+00:00",
+        "completed_at": "2026-12-14T19:05:59.801000+00:00",
+        "duration_seconds": 162,
+        "output": "n/Documents/iclouddriver/2026-12-15 マーケットウォッチ.md>)のfrontmatter直後に04:05 JSTの調査結果を追記しました。EUR/USDは[参考気配](https://finance.yahoo.co.jp/quote/EURUSD=FX)で1.0754ドルを引き続き下回り、USD/JPYは[参考気配](https://finance.yahoo.co.jp/quote/USDJPY=FX)で162円手前にとどまっています。既存記録とLing-fin署名を確認済みです。\n\nDiscordへ指定の文面を表示名「Ling-fin」で送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797274800000,
+      "next_run": 1797282000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T17:03:17.270000+00:00",
-        "completed_at": "2026-12-14T17:05:47.766000+00:00",
-        "duration_seconds": 150,
-        "output": "cuments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md)。本日推定残高は **1,214,375円** です。\n\nDriveのCSV 11件は同期ファイルとバイト単位で一致し、SQLiteとの残高・取引照合に差異はありませんでした。SQLite整合性は `ok`、レポートの実体・更新時刻・`*longcat*` 署名も確認済みです。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。なお、11口座中9口座は当日CSV未取得のため推定残高に最終取得値を含み、未反映の決済取引が7件あります。",
+        "started_at": "2026-12-14T19:03:17.388000+00:00",
+        "completed_at": "2026-12-14T19:05:36.675000+00:00",
+        "duration_seconds": 139,
+        "output": "d~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md)に保存しました。\n\n推定残高は **1,214,422円**（USDを160円換算）です。DriveのCSV 11件とSQLiteを照合し、A行11件・O行10件・C行35件の差異は0件、DB整合性は `ok`。レポートの実体・frontmatter・署名を読み戻し、mtimeも確認しました。\n\n当日CSVが未取得の9口座は最終取得残高を含めています。また、決済損益が未反映の取りこぼしが7件あります。Discordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
