@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:00:24.929683+00:00",
+  "updated_at": "2026-12-14T04:15:24.070234+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797220800000,
+      "next_run": 1797238800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-13T14:01:13.399000+00:00",
-        "completed_at": "2026-12-13T14:02:06.967000+00:00",
-        "duration_seconds": 54,
-        "output": "* データ蓄積だけの7ペア（AUDUSD・GBPUSDなど）は、10/21 04:00 JSTから更新が止まったままです。取引4ペアの判断には影響しませんが、MT4でこの7ペアのチャートとEAが動いているか確認してください。\n\nSources（ニュース確認の検索。今週向けの新しい材料はありませんでした）: [FOREX.com USD/JPY weekly outlook](https://www.forex.com/en-uk/news-and-analysis/usd-jpy-weekly-outlook-hormuz-overshadows-huge-boj-and-fed-week/)",
+        "started_at": "2026-12-14T04:01:16.384000+00:00",
+        "completed_at": "2026-12-14T04:04:15.838000+00:00",
+        "duration_seconds": 179,
+        "output": "約30pipsしかありません。想定する損切り幅53pipsに対して、上値の余地が小さいと判断しました。\n- **今後の指標:** 12/15 22:30に米PPIがあり、EURUSDとGOLDの売りはどちらもドル高に賭けた形です。発表前のチェックで扱いを判断します。\n\n日記、trade_log、Discord通知（「sonnet:EAチェック完了」）は記録・送信済みです。\n\n**確認をお願いしたい点:** データ蓄積だけの7ペアは、ヒストリーが10/20（サーバー時刻21:00）で止まったままです。取引中の4ペアには影響ありませんが、MT4側でそのチャートのEAが動いているか確認してください。",
         "inferred_failure": false
       }
     },
