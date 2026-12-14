@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:30:23.847053+00:00",
+  "updated_at": "2026-12-14T22:45:24.339317+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -183,13 +183,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797288000000,
+      "next_run": 1797374400000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-13T22:41:13.882000+00:00",
-        "completed_at": "2026-12-13T22:47:21.460000+00:00",
-        "duration_seconds": 368,
-        "output": "戒。\n  3. WTI原油が77.20ドル（-5.75%）へ急落し中東リスクプレミアムが剥落、米10年債利回りは4.883%へ小幅低下した一方、ドル高基調（DXY 105.49）は継続。\n  4. 日経225の12/11急落（57,564.61円、-3.76%）後に米SOX（+4.24%）とCME日経先物（58,670円）が反発しており、本日09:00 JSTの東京市場で自律反発が続くかが焦点。\n  5. 今週は火曜米PPI・水曜米小売売上高・木曜BoE/ECB（EUR/USD 1.0792で1.08攻防）・金曜BOJの3大中銀スーパーウィークのため、EA運用も高ボラ・介入急変への警戒が必要。",
+        "status": "dispatched",
+        "started_at": "2026-12-14T22:40:17.468000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
