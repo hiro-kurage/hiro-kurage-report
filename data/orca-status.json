@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:00:26.065180+00:00",
+  "updated_at": "2026-12-14T11:15:24.184803+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797246000000,
+      "next_run": 1797260400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T07:03:16.494000+00:00",
-        "completed_at": "2026-12-14T07:05:52.479000+00:00",
-        "duration_seconds": 156,
-        "output": "nts/iclouddriver/2026-12-14%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JSTの調査結果を追記しました。USD/JPYの161.50円突破と、[クウェートでのドローン攻撃に関する続報](https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81)を記録し、被害や原油供給への影響は未確認と明記しています。\n\n保存内容を確認済みです。指定の文面を表示名「Ling-fin」でDiscordへ送信し、成功を確認しました。",
+        "started_at": "2026-12-14T11:03:16.779000+00:00",
+        "completed_at": "2026-12-14T11:05:40.545000+00:00",
+        "duration_seconds": 144,
+        "output": "は未確認と明記しています。[USD/JPY気配](https://finance.yahoo.co.jp/quote/USDJPY=FX)、[EUR/USD気配](https://finance.yahoo.co.jp/quote/EURUSD=FX)、[欧州市場報告](https://hirose-fx.co.jp/contents/news/MaView?from=2&hrsCrpIdx=0&hrsCrpNo=194922)\n\nDiscordへ指定の文面を **Ling-fin** 名義で送信できました。Wiki参照ページ：`_wiki/specs/fx-market-watch.md`。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797246000000,
+      "next_run": 1797253200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T09:03:16.443000+00:00",
-        "completed_at": "2026-12-14T09:05:39.721000+00:00",
-        "duration_seconds": 143,
-        "output": "ongcat*` と `from: codex`、実ファイルの更新時刻（18:04 JST）を確認しています。\n\nDriveのCSV原本11件は同期ファイルとすべて一致し、CSVのA 11行・O 10行・C 27行とSQLiteの照合差異は0件でした。SQLiteの `integrity_check` も `ok` です。\n\n本日推定残高は **1,213,121円** です。ただし11口座中10口座は本日CSV未取得で、残高に最終取得値を含みます。また、決済結果が未反映の取引が7件あります。この注意点も含めてDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-14T11:03:16.841000+00:00",
+        "completed_at": "2026-12-14T11:06:12.445000+00:00",
+        "duration_seconds": 176,
+        "output": "6-12-14%20口座別実績.md)に保存しました。読み戻したファイルは10,204 bytes、mtimeは20:05 JSTで、`*longcat*` 署名を確認しています。\n\nDrive原本11件と同期CSVは全件一致しました。SQLiteとの照合はA行11件・O/C行37件で差異0、integrity checkも`ok`です。\n\n本日推定残高は**1,214,190円**です。ただし11口座のうち10口座は本日CSV未取得のため最終取得残高を含み、決済結果未反映の取引が7件あります。この注意点も含め、指定のlongcat名義でDiscordへ完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
