@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:00:25.463765+00:00",
+  "updated_at": "2026-12-15T19:15:27.342382+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T09:08:04.723000+00:00",
-        "completed_at": "2026-12-14T09:09:01.020000+00:00",
-        "duration_seconds": 56,
-        "output": "ws/report_usdjpy_20261214/)\n- [ザイFX！ 今週の作戦会議](https://zai.diamond.jp/articles/-/500703)\n- [Investing.com 欧米為替見通し（Fisco）](https://jp.investing.com/news/forex-news/article-1788817)\n- [Babypips USD/JPY介入警戒（12/4）](https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04)",
+        "started_at": "2026-12-15T19:08:07.388000+00:00",
+        "completed_at": "2026-12-15T19:08:28.956000+00:00",
+        "duration_seconds": 22,
+        "output": "JP225の売りサイン（79007）を1件判断し、TAKEで記録しました。Discordにも送信済みです。\n\n- **根拠:** H4が下向き、日足は20日・50日・200日線のすべての下で、株安基調です。2時間以内に重要指標はなく、次はECBとBOEで12/17の夜です。建値から見て不利は8pipsで、共通の検査もOKでした。\n- **実取引:** XM1619363は dry なので、実際の発注はありません。発注するなら0.1ロットでした。\n- **健全性:** 異常はなく、口座のEAも正常でした。\n\n既存のN225売りと同じ向きですが、上限の16本には収まっています。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T09:03:09.756000+00:00",
-        "completed_at": "2026-12-14T09:04:17.019000+00:00",
-        "duration_seconds": 67,
-        "output": "戒域としていました。\n- **SKIP: USDJPY 買い 71008**（Donchian）。見送りの理由は71003と同じです。2026年PFは71003より高いものの、TP幅42pipsがSL幅48pipsより小さい点も補足しました。\n\n**確認の範囲:** 参照したのはObsidianの12/14ブリーフィングとマーケットウォッチ（16:05記録まで）です。夕方以降の介入・レートチェック報道と金相場は検索で見つからず、「不明」と記録しました。本番側の記録・日記は読んでいません。\n\n記録は `records/` に、日記は要点だけ残しています（並行のため日記ファイルは作成されません）。",
+        "started_at": "2026-12-15T19:03:10.344000+00:00",
+        "completed_at": "2026-12-15T19:03:43.593000+00:00",
+        "duration_seconds": 33,
+        "output": "lliams' 03:15 JST speech, so I recorded it as 不明. The BOJ and ECB decisions are on 12/17–18, beyond the 2-hour window.\n- **Checks:** Health normal, 0 pseudo positions, limit check OK.\n\nThe diary step ran but, in parallel mode, `diary.py` does not write a diary file, so only the points were recorded.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797424800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T12:42:18.637000+00:00",
-        "completed_at": "2026-12-15T12:42:31.825000+00:00",
-        "duration_seconds": 13,
-        "output": "でした。\n\n- **記録の種類:** `check.py` の先頭に「本番の記録」と「【実取引】」が出ました。\n- **健全性・実取引:** 健全性は正常です。実取引はONで、v2 EAも正常です。\n- **未判断の候補:** なし。\n- **擬似建玉:** 2本です（AUDNZD買、USDJPY買）。\n- **日記:** `diary.py` を `--note` なしで実行し、12/11・12/14・12/15のサイン日記を更新しました。\n- **Discord:** 判断（TAKE・SKIP・WAIT・CLOSE）を記録していないので、送っていません。\n\n発注や記録の操作はしていません。",
+        "started_at": "2026-12-15T19:03:09.756000+00:00",
+        "completed_at": "2026-12-15T19:04:21.349000+00:00",
+        "duration_seconds": 72,
+        "output": "、これが1本目です。\n  - H4のSMA10/30は下向きで、日足は20/50/200日線の下にあります。売りと同じ方向です。\n  - 12/16 03:15 JSTのウィリアムズNY連銀総裁の講演はもう終わっています。次の指標は08:50 JSTの機械受注で、2時間以上先です。日銀会合は12/17〜18日です。\n- **記録の確認:** `check.py` の先頭は「本番の記録」と「【実取引】」で、健全性は正常でした。\n- **Discordの本文:** 擬似建玉は「2本」と書きました。実際は `check.py` 実行時の1本に今回のTAKEを足した数で、記録後には再確認していません。",
         "inferred_failure": false
       }
     },
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797361200000,
+      "next_run": 1797447600000,
       "last_run": {
-        "status": "dispatch_failed",
-        "started_at": "2026-12-14T19:03:17.373000+00:00",
-        "completed_at": "2026-12-15T01:03:18.931000+00:00",
-        "duration_seconds": 21602,
-        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 12 sessions                                           ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
+        "status": "dispatched",
+        "started_at": "2026-12-15T19:03:18.603000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797361200000,
+      "next_run": 1797375600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T15:03:18.379000+00:00",
-        "completed_at": "2026-12-15T15:05:37.701000+00:00",
-        "duration_seconds": 139,
-        "output": "/www.bls.gov/news.release/ppi.nr0.htm)・[指標結果](https://fx.minkabu.jp/news/387196)・[USD/JPY気配](https://finance.yahoo.co.jp/quote/USDJPY=FX)・[EUR/USD気配](https://finance.yahoo.co.jp/quote/EURUSD=FX)\n\nノートは保存後に読み戻して確認済みです。Discordにも指定の文面をLing-fin名義で送信できました。Wikiは「FX マーケットウォッチ スキル仕様」と「LLM Wiki 利用ガイド」を参照しました。",
+        "started_at": "2026-12-15T19:03:18.612000+00:00",
+        "completed_at": "2026-12-15T19:05:35.562000+00:00",
+        "duration_seconds": 137,
+        "output": "[2026-12-16 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 マーケットウォッチ.md>)のfrontmatter直後に、04:05 JSTの調査結果を追記しました。USD/JPYの下落とEUR/USDの反発を受け、短期判断を両通貨とも**Neutral**に変更しています。既存本文とLing-fin署名を確認しました。\n\n指定文面をLing-fin名義でDiscordに送信し、成功を確認しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797361200000,
+      "next_run": 1797368400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T17:03:18.732000+00:00",
-        "completed_at": "2026-12-15T17:05:01.382000+00:00",
-        "duration_seconds": 103,
-        "output": "別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16%20口座別実績.md)\n- DriveのCSV 11件はローカル同期版と全件一致。CSVのA/O/C行とSQLiteの照合差異は0件、DB整合性チェックは `ok` でした。\n- レポートの実体・mtime・署名を確認済みです。11口座中9口座は本日CSV未取得で最終取得残高を使用し、48時間窓外の未照合決済が7件あります。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-15T19:03:18.614000+00:00",
+        "completed_at": "2026-12-15T19:05:37.539000+00:00",
+        "duration_seconds": 139,
+        "output": "bile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 口座別実績.md>)に保存しました。\n\nDrive原本11口座分とSQLiteを照合し、A=11件・O=7件・C=41件の差異は0件、SQLiteの整合性チェックは`ok`でした。レポートの実体・署名・更新時刻も確認済みです。\n\n本日推定残高は**1,214,616円**です。9口座は当日CSV未取得のため最終取得残高を含み、決済損益未反映の履歴が7件あります。これらの注記を含めてDiscordへ`longcat`名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
