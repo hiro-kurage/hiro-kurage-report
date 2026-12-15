@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:00:30.192404+00:00",
+  "updated_at": "2026-12-15T17:15:25.056206+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797354000000,
+      "next_run": 1797361200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T15:03:18.388000+00:00",
-        "completed_at": "2026-12-15T15:06:24.821000+00:00",
-        "duration_seconds": 186,
-        "output": "cuments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 口座別実績.md>)へ保存しました。読み戻しで内容・署名・mtimeを確認しています。\n\n本日推定残高は**1,214,515円**です。DriveのCSV 11件はローカル同期版とすべて一致し、CSVとSQLiteの照合差異は0件、SQLiteの整合性チェックも `ok` でした。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。注記のとおり、当日CSV未取得の10口座は最終取得残高を含み、SagitariusMicroには未取得決済が7件あります。",
+        "started_at": "2026-12-15T17:03:18.732000+00:00",
+        "completed_at": "2026-12-15T17:05:01.382000+00:00",
+        "duration_seconds": 103,
+        "output": "別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16%20口座別実績.md)\n- DriveのCSV 11件はローカル同期版と全件一致。CSVのA/O/C行とSQLiteの照合差異は0件、DB整合性チェックは `ok` でした。\n- レポートの実体・mtime・署名を確認済みです。11口座中9口座は本日CSV未取得で最終取得残高を使用し、48時間窓外の未照合決済が7件あります。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
