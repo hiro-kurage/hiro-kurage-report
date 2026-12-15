@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:00:26.799826+00:00",
+  "updated_at": "2026-12-15T23:15:24.904800+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797375600000,
+      "next_run": 1797390000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T19:03:18.612000+00:00",
-        "completed_at": "2026-12-15T19:05:35.562000+00:00",
-        "duration_seconds": 137,
-        "output": "[2026-12-16 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 マーケットウォッチ.md>)のfrontmatter直後に、04:05 JSTの調査結果を追記しました。USD/JPYの下落とEUR/USDの反発を受け、短期判断を両通貨とも**Neutral**に変更しています。既存本文とLing-fin署名を確認しました。\n\n指定文面をLing-fin名義でDiscordに送信し、成功を確認しました。",
+        "started_at": "2026-12-15T23:03:19.112000+00:00",
+        "completed_at": "2026-12-15T23:05:35.026000+00:00",
+        "duration_seconds": 136,
+        "output": "ers/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 マーケットウォッチ.md>)のfrontmatter直後に、08:05 JSTの調査結果を追記しました。USD/JPY・EUR/USDとも短期判断はNeutralを維持し、**重要な変化なし**と記録しています。既存本文とLing-fin署名を確認済みです。\n\nDiscordへ指定の文面をLing-fin名義で送信し、成功を確認しました。Wiki参照ページ：`_wiki/specs/fx-market-watch.md`。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797375600000,
+      "next_run": 1797382800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T21:03:18.810000+00:00",
-        "completed_at": "2026-12-15T21:05:53.582000+00:00",
-        "duration_seconds": 155,
-        "output": "ian/Documents/iclouddriver/2026-12-16%20口座別実績.md)に保存しました。\n\n- 本日推定残高：**1,214,616円**\n- Drive原本と同期CSVは11件すべてバイト一致。CSVの残高・取引行とSQLiteの照合差異は0件、DB integrityは`ok`でした。\n- レポート本文とmtime、frontmatter、末尾の`*longcat*`を確認しました。\n- **11口座中9口座のCSVが当日未更新**で、SQLiteには48時間超の未照合取引が7件あります。これらの注記を含めてDiscordへ完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-15T23:03:19.116000+00:00",
+        "completed_at": "2026-12-15T23:05:42.377000+00:00",
+        "duration_seconds": 143,
+        "output": "louddriver/2026-12-16%20口座別実績.md) に保存しました。mtimeは **2026-12-16 08:04 JST**、本文と `*longcat*` の署名を読み直して確認しています。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合も一致しました。`integrity_check` は `ok`。本日推定残高は **1,214,616円**です。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。レポートには、**本日CSV未取得の9口座**は最終取得残高を使用していること、**未取得決済7件**の注意を記載しています。",
         "inferred_failure": false
       }
     },
