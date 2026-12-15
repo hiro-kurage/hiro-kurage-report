@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:00:25.875094+00:00",
+  "updated_at": "2026-12-15T03:15:24.405008+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797303600000,
+      "next_run": 1797314400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T00:02:17.603000+00:00",
-        "completed_at": "2026-12-15T00:05:14.156000+00:00",
-        "duration_seconds": 177,
-        "output": "3時間ごとの同期は、既存のOrca自動化で有効になっていました。重複登録はしていません。Asia/Tokyoの設定で、次回は12:00です。\n\n09:00の実行はまだ `dispatched` で、完了結果を確認できていません。更新・新規作成したファイルや削除件数は、現時点では未確認です。",
+        "started_at": "2026-12-15T03:02:17.819000+00:00",
+        "completed_at": "2026-12-15T03:04:30.001000+00:00",
+        "duration_seconds": 132,
+        "output": "a/Tokyo）の同期が完了しました。**\n\n- Driveで更新：5件（Daily Note、マーケットウォッチ、ブリーフィング、本日の AIニュース、Trade日記）\n- 新規作成：0件。更新後、5件ともVaultとの内容一致を確認しました。\n- 前日付ファイルの削除：0件。DailyNotesフォルダに前日付のファイルはありませんでした。\n- Vaultになく対象外：`2026-12-15 マーケットウオッチ.md`、`2026-12-15 本日のAIニュース.md`、`2026-12-15 A Iメモ.md`\n- 3時間ごとのOrca自動化は、Asia/Tokyoで有効になっています。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797303600000,
+      "next_run": 1797318000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T23:03:17.406000+00:00",
-        "completed_at": "2026-12-14T23:05:34.144000+00:00",
-        "duration_seconds": 137,
-        "output": "ts/iclouddriver/2026-12-15 マーケットウォッチ.md>) のfrontmatter直後に、08:04 JST時点の調査結果を追記しました。04:05の記録で未確認だったEUR/USDの1.0754ドル割れは、[14日のNY終値1.0743ドル](https://www.traderswebfx.jp/news/article/1245892)で確認できました。既存記録とLing-finの署名を読み戻して確認済みです。\n\nDiscordにも指定の文面を表示名「Ling-fin」で送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照し、変更していません。",
+        "started_at": "2026-12-15T03:03:17.635000+00:00",
+        "completed_at": "2026-12-15T03:05:42.076000+00:00",
+        "duration_seconds": 144,
+        "output": "ud~md~obsidian/Documents/iclouddriver/2026-12-15%20マーケットウォッチ.md)のfrontmatter直後に、12:05 JST時点の調査結果を追記しました。ドル円は162円手前から反落、ユーロドルは前日安値を小幅に更新。方向判断は据え置きです。[東京市場報告](https://zai.diamond.jp/articles/-/500765)、[参考気配](https://finance.yahoo.co.jp/quote/EURUSD=FX)\n\n既存記録とLing-fin署名を読み戻して確認し、指定文面のDiscord通知も送信できました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797303600000,
+      "next_run": 1797310800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T01:03:17.774000+00:00",
-        "completed_at": "2026-12-15T01:06:28.427000+00:00",
-        "duration_seconds": 191,
-        "output": "/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md)に保存しました。推定残高は **1,214,417円** です。\n\nDrive原本11件と同期CSVは全件一致し、A/O/C行とSQLiteの照合差異は0件、`integrity_check` は `ok` でした。レポートの実体・mtimeも確認済みです。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。なお、11口座中9口座のCSVは本日未取得で、口座1619363には決済結果未取得の取引が7件あります。推定残高には最終取得値が含まれます。",
+        "started_at": "2026-12-15T03:03:17.646000+00:00",
+        "completed_at": "2026-12-15T03:06:05.322000+00:00",
+        "duration_seconds": 168,
+        "output": "/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15 口座別実績.md>)\n- Drive原本と同期CSVは11件すべて一致。SQLite照合は差異0、整合性チェックは `ok` でした。\n- 保存後にファイルを読み戻し、mtimeと `*longcat*` 署名を確認しました。\n- Discordへ `longcat` 名義で完了報告を送信済みです。\n- レポートには、本日残高を取得できたのは11口座中2口座であることと、1619363口座に未反映扱いの取引が7件あることを記載しています。",
         "inferred_failure": false
       }
     },
