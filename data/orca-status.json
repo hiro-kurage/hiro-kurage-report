@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:00:24.158525+00:00",
+  "updated_at": "2026-12-15T01:15:26.337670+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -73,11 +73,11 @@
       "schedule": "",
       "next_run": 1797361200000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-14T19:03:17.373000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-15T01:03:18.931000+00:00",
+        "duration_seconds": 21602,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 12 sessions                                           ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797296400000,
+      "next_run": 1797303600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T23:03:17.417000+00:00",
-        "completed_at": "2026-12-14T23:05:26.245000+00:00",
-        "duration_seconds": 129,
-        "output": "Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md) の実体と更新時刻（08:04 JST）を確認済みです。本日推定残高は **1,214,422円** です。\n\nDrive原本11件と同期CSVは全件一致し、SQLiteとの照合差異は0件でした（A 11件、O 11件、C 35件）。SQLiteの整合性確認も `ok` です。レポートには、**11口座中9口座が本日未取得で最終取得残高を使用**していることと、**決済結果未反映が7件**あることを記載しています。",
+        "started_at": "2026-12-15T01:03:17.774000+00:00",
+        "completed_at": "2026-12-15T01:06:28.427000+00:00",
+        "duration_seconds": 191,
+        "output": "/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md)に保存しました。推定残高は **1,214,417円** です。\n\nDrive原本11件と同期CSVは全件一致し、A/O/C行とSQLiteの照合差異は0件、`integrity_check` は `ok` でした。レポートの実体・mtimeも確認済みです。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。なお、11口座中9口座のCSVは本日未取得で、口座1619363には決済結果未取得の取引が7件あります。推定残高には最終取得値が含まれます。",
         "inferred_failure": false
       }
     },
