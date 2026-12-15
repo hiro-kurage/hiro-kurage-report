@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:00:23.978870+00:00",
+  "updated_at": "2026-12-15T04:15:23.507652+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797307200000,
+      "next_run": 1797325200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-14T14:01:16.942000+00:00",
-        "completed_at": "2026-12-14T14:02:00.621000+00:00",
-        "duration_seconds": 44,
-        "output": "蓄積だけの7ペアは、今回もH1の追加がありませんでした。MT4側で`ohlc.csv`の出力が止まっていないか確認してください。\n\nファンダは20:05のマーケットウォッチを使いました。Web検索では本日分の相場情報が取れませんでした（出てきたのは[6月末までのOANDAの記事](https://www.oanda.com/eu-en/newsfeed/usd/jpy-price-forecast-holds-breakout-above-16200)などです）。\n\n日記（`2026-12-14 Trade日記.md`）に追記し、Discordに「sonnet:EAチェック完了」を送りました。",
+        "started_at": "2026-12-15T04:01:17.778000+00:00",
+        "completed_at": "2026-12-15T04:03:56.409000+00:00",
+        "duration_seconds": 159,
+        "output": "tatus.csv`がサーバー時刻の10/20 22:00で止まっています。MT4側でこの7ペアのEAが動いているか確認してください。取引4ペアは正常です。\n\n日記と`trade_log.csv`は更新済みです。\n\nSources:\n- [ザイFX！：中国11月の鉱工業生産・小売売上高](https://zai.diamond.jp/articles/-/500764)\n- [Mitrade：金の3700ドル割れ](https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi)",
         "inferred_failure": false
       }
     },
