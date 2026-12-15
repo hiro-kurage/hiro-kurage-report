@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:00:25.050986+00:00",
+  "updated_at": "2026-12-15T09:15:23.121083+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797325200000,
+      "next_run": 1797336000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T06:02:18.046000+00:00",
-        "completed_at": "2026-12-15T06:07:09.382000+00:00",
-        "duration_seconds": 291,
-        "output": "ウォッチ.md`、`2026-12-15 ブリーフィング.md`、`2026-12-15 本日の AIニュース.md`、`2026-12-15 Trade日記.md`\n- 新規作成：0件\n- 前日付ファイルの削除：0件\n- Vaultに無かった候補：`2026-12-15 マーケットウオッチ.md`、`2026-12-15 本日のAIニュース.md`、`2026-12-15 A Iメモ.md`\n\n5件とも既存Driveファイルを更新し、Driveから名前・サイズ・格納先を読み戻して確認しました。Vault側のファイルは変更していません。Discord通知とMulticaの更新も行っていません。",
+        "started_at": "2026-12-15T09:02:18.017000+00:00",
+        "completed_at": "2026-12-15T09:10:10.892000+00:00",
+        "duration_seconds": 473,
+        "output": "-12-15.md`、`2026-12-15 Trade日記.md`\n- **新規作成：0件**。ほかの対象3件はDrive上の内容がVaultと一致していました。5件すべての内容一致を確認しました。\n- **前日付ファイルの削除：0件** — DailyNotesフォルダ内に前日付のファイルはありませんでした。\n- **Vaultになく対象外：** `2026-12-15 マーケットウオッチ.md`、`2026-12-15 本日のAIニュース.md`、`2026-12-15 A Iメモ.md`\n\n同期元のVaultは読み取りのみです。Discord通知とMulticaの更新は行っていません。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797325200000,
+      "next_run": 1797343200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T04:01:17.778000+00:00",
-        "completed_at": "2026-12-15T04:03:56.409000+00:00",
-        "duration_seconds": 159,
-        "output": "tatus.csv`がサーバー時刻の10/20 22:00で止まっています。MT4側でこの7ペアのEAが動いているか確認してください。取引4ペアは正常です。\n\n日記と`trade_log.csv`は更新済みです。\n\nSources:\n- [ザイFX！：中国11月の鉱工業生産・小売売上高](https://zai.diamond.jp/articles/-/500764)\n- [Mitrade：金の3700ドル割れ](https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi)",
+        "started_at": "2026-12-15T09:01:18.290000+00:00",
+        "completed_at": "2026-12-15T09:03:26.244000+00:00",
+        "duration_seconds": 128,
+        "output": "期SL 1.08482のまま持ちます。\n- **GOLD**: 再エントリーは見送りました。H1のRSIが68.5まで戻っており、PPI直前でSL幅も約$55と大きいためです。\n- **USDJPY**: 新規は見送りました。現値が162円の介入警戒に近く、想定SL（40pips）より余裕がありません。\n- **記録**: Trade日記に追記し、trade_log.csvのAUDJPY行に建値化したことを書き足しました。\n- **要確認**: データ蓄積のみの7ペアは、今回もヒストリーが追記0本でした。MT4側のEA稼働確認が必要です。\n\n次回の23:00チェックはPPI発表の30分後です。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797325200000,
+      "next_run": 1797332400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T07:03:17.989000+00:00",
-        "completed_at": "2026-12-15T07:05:34.580000+00:00",
-        "duration_seconds": 137,
-        "output": "ile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15 口座別実績.md>)に保存しました。\n\n本日推定残高は **1,214,485円** です。DriveのCSV 11件と同期ファイルは全件一致し、SQLiteとの照合も差異0、DB整合性は `ok`。レポート本文・署名・更新時刻も読み戻して確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\nなお、11口座中9口座は本日未更新で、最終取得残高を含む推定です。SQLiteには決済結果の取りこぼしが7件あり、レポートと通知に記載しています。",
+        "started_at": "2026-12-15T09:03:18.023000+00:00",
+        "completed_at": "2026-12-15T09:06:35.989000+00:00",
+        "duration_seconds": 198,
+        "output": "louddriver/2026-12-15%20口座別実績.md)  \n  読み戻し、更新時刻、frontmatter、末尾の`*longcat*`を確認済みです。\n- Drive原本11件とSQLiteの照合差異は0件、SQLiteの整合性確認は`ok`でした。同期CSVとDrive原本が異なる2口座は、取得したDrive原本を使って取り込みました。\n- 注意点：本日CSV未取得の口座が9口座あり、その残高は最終取得値です。口座1619363には決済結果を取得できていない取引が7件あり、損益に未反映です。\n- Discordへ`longcat`名義で完了報告を送信し、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
