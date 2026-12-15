@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:00:25.726590+00:00",
+  "updated_at": "2026-12-15T11:15:22.426253+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797332400000,
+      "next_run": 1797346800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T07:03:17.985000+00:00",
-        "completed_at": "2026-12-15T07:05:50.431000+00:00",
-        "duration_seconds": 152,
-        "output": "し、読み戻して確認しました。\n\nUSD/JPYの参考気配は**161.932円**で162円手前、EUR/USDは午後に**1.0722ドル**まで下落した後、参考気配で**1.07297ドル**でした。方向判断は据え置きです。[参考気配](https://finance.yahoo.co.jp/quote/USDJPY=FX)・[午後の市況](https://www.zaikei.co.jp/article/20261215/882432.html)\n\nDiscordには指定の文面を**Ling-fin名義で送信済み**です。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-15T11:03:18.191000+00:00",
+        "completed_at": "2026-12-15T11:06:22.133000+00:00",
+        "duration_seconds": 184,
+        "output": "/2026-12-15 マーケットウォッチ.md>) のfrontmatter直後に、**20:06 JST**の調査結果を追記しました。USD/JPYは[日銀資料で162.01円の一時高値](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf)を確認しましたが、定着は確認できず、方向判断は据え置きです。既存本文とLing-fin署名を確認済みです。\n\n指定の文面を、表示名「Ling-fin」でDiscordに送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照のみで使用しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797332400000,
+      "next_run": 1797339600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T09:03:18.023000+00:00",
-        "completed_at": "2026-12-15T09:06:35.989000+00:00",
-        "duration_seconds": 198,
-        "output": "louddriver/2026-12-15%20口座別実績.md)  \n  読み戻し、更新時刻、frontmatter、末尾の`*longcat*`を確認済みです。\n- Drive原本11件とSQLiteの照合差異は0件、SQLiteの整合性確認は`ok`でした。同期CSVとDrive原本が異なる2口座は、取得したDrive原本を使って取り込みました。\n- 注意点：本日CSV未取得の口座が9口座あり、その残高は最終取得値です。口座1619363には決済結果を取得できていない取引が7件あり、損益に未反映です。\n- Discordへ`longcat`名義で完了報告を送信し、送信成功を確認しました。",
+        "started_at": "2026-12-15T11:03:18.218000+00:00",
+        "completed_at": "2026-12-15T11:05:10.705000+00:00",
+        "duration_seconds": 112,
+        "output": "口座分をSQLiteと照合: **差異なし**（A行11件、O行8件、C行38件）\n- レポートの実体、署名、mtimeを確認済み\n- Discordへ `longcat` 名義で完了報告を送信済み\n\n[2026-12-15 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-15%20口座別実績.md)\n\n当日更新のない口座が9口座あり、残高には最終取得値を含みます。また、48時間窓を超えて決済結果が未取得の取引が7件あり、レポートに記載しました。",
         "inferred_failure": false
       }
     },
