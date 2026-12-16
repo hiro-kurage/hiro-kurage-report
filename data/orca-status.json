@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:00:25.663617+00:00",
+  "updated_at": "2026-12-16T01:15:25.155667+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -73,11 +73,11 @@
       "schedule": "",
       "next_run": 1797447600000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-15T19:03:18.603000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-16T01:03:20.561000+00:00",
+        "duration_seconds": 21602,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 13 sessions                                           ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797382800000,
+      "next_run": 1797390000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T23:03:19.116000+00:00",
-        "completed_at": "2026-12-15T23:05:42.377000+00:00",
-        "duration_seconds": 143,
-        "output": "louddriver/2026-12-16%20口座別実績.md) に保存しました。mtimeは **2026-12-16 08:04 JST**、本文と `*longcat*` の署名を読み直して確認しています。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合も一致しました。`integrity_check` は `ok`。本日推定残高は **1,214,616円**です。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。レポートには、**本日CSV未取得の9口座**は最終取得残高を使用していること、**未取得決済7件**の注意を記載しています。",
+        "started_at": "2026-12-16T01:03:19.120000+00:00",
+        "completed_at": "2026-12-16T01:07:13.927000+00:00",
+        "duration_seconds": 235,
+        "output": "/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 口座別実績.md>) — 読み戻し済み。mtimeは10:05:48 JSTです。\n- Drive原本11件と同期CSVは一致。A/O/C行（11/6/42件）はSQLiteと一致し、`integrity_check` は `ok` でした。\n- 本日推定残高は **1,214,655円**。本日データのない9口座の最終取得残高を含みます。1619363口座には決済結果未反映が7件あります。\n- 指定の完了報告を `longcat` 名義でDiscordへ送信し、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
