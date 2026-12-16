@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:00:27.240566+00:00",
+  "updated_at": "2026-12-16T08:15:26.516170+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T19:08:07.388000+00:00",
-        "completed_at": "2026-12-15T19:08:28.956000+00:00",
-        "duration_seconds": 22,
-        "output": "JP225の売りサイン（79007）を1件判断し、TAKEで記録しました。Discordにも送信済みです。\n\n- **根拠:** H4が下向き、日足は20日・50日・200日線のすべての下で、株安基調です。2時間以内に重要指標はなく、次はECBとBOEで12/17の夜です。建値から見て不利は8pipsで、共通の検査もOKでした。\n- **実取引:** XM1619363は dry なので、実際の発注はありません。発注するなら0.1ロットでした。\n- **健全性:** 異常はなく、口座のEAも正常でした。\n\n既存のN225売りと同じ向きですが、上限の16本には収まっています。",
+        "started_at": "2026-12-16T08:08:07.585000+00:00",
+        "completed_at": "2026-12-16T08:08:35.703000+00:00",
+        "duration_seconds": 28,
+        "output": "通の検査は OK で、不利な値動きは 7pips だけでした。162円付近は介入への警戒が強い局面です。ただ、重要指標の米小売売上高は 22:30 発表で、5時間以上先です。\n- **GBPUSD 売り:** 共通の検査は OK で、不利な値動きは 3pips だけでした。日足は全移動平均線の下にあり、ドル高の方向と合っています。\n- **不明な点:** 16:00 に出た英国の11月CPIの結果は確認できませんでした。判断理由とDiscordには「不明」と書いています。\n- **直近の指標:** 17:30〜18:30 の独・欧・英PMIが近いですが、基準どおり既定の TAKE にしました。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T19:03:10.344000+00:00",
-        "completed_at": "2026-12-15T19:03:43.593000+00:00",
-        "duration_seconds": 33,
-        "output": "lliams' 03:15 JST speech, so I recorded it as 不明. The BOJ and ECB decisions are on 12/17–18, beyond the 2-hour window.\n- **Checks:** Health normal, 0 pseudo positions, limit check OK.\n\nThe diary step ran but, in parallel mode, `diary.py` does not write a diary file, so only the points were recorded.",
+        "started_at": "2026-12-16T08:03:10.117000+00:00",
+        "completed_at": "2026-12-16T08:04:00.939000+00:00",
+        "duration_seconds": 51,
+        "output": "I didn't guess it. UK PMI at 18:30 is within 2 hours. The next check is around 19:03.\n\nHealth was normal, and the header confirmed the parallel record. The diary entry was not written because the parallel record only logs key points. Discord was sent as `bridge69(haiku)` with the header 【試運転・haiku】.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797424800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T19:03:09.756000+00:00",
-        "completed_at": "2026-12-15T19:04:21.349000+00:00",
-        "duration_seconds": 72,
-        "output": "、これが1本目です。\n  - H4のSMA10/30は下向きで、日足は20/50/200日線の下にあります。売りと同じ方向です。\n  - 12/16 03:15 JSTのウィリアムズNY連銀総裁の講演はもう終わっています。次の指標は08:50 JSTの機械受注で、2時間以上先です。日銀会合は12/17〜18日です。\n- **記録の確認:** `check.py` の先頭は「本番の記録」と「【実取引】」で、健全性は正常でした。\n- **Discordの本文:** 擬似建玉は「2本」と書きました。実際は `check.py` 実行時の1本に今回のTAKEを足した数で、記録後には再確認していません。",
+        "started_at": "2026-12-16T08:03:09.601000+00:00",
+        "completed_at": "2026-12-16T08:04:13.470000+00:00",
+        "duration_seconds": 64,
+        "output": "す。英CPI（16:00）は通過済みですが、結果は調べられず不明です。米小売売上高は22:30、BOEは12/17 21:00です。 |\n| 71001 USDJPY 買い | SKIP | 同じ買いの71008（建値161.806）をすでに保有中で、同方向が重なります。現在の162.128は7月末の日米協調介入以来の高値圏で、介入警戒が強い状況です（Obsidianの12/16ブリーフィング）。71008が決済されるか、162円を割れて再びサインが出ればTAKEしていました。 |\n\nGBPUSDの実取引は、約定1.27819、ticket 133343674です。判断後の擬似建玉は2本です。",
         "inferred_failure": false
       }
     },
