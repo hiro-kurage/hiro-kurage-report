@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:00:30.012841+00:00",
+  "updated_at": "2026-12-16T15:15:28.492546+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T10:03:10.688000+00:00",
-        "completed_at": "2026-12-16T10:03:50.444000+00:00",
-        "duration_seconds": 40,
-        "output": "1月CPIと英PMIの結果は検索で確認できず「不明」と記録しました。次の指標の米小売売上高（22:30 JST）は2時間を超えるため、もう待たずに判断しています。不利は+6pipsでSLまでは94pipsあり、異常足の方向への売りという前提は崩れていないと見ました。\n- **記録:** `decide.py` の記録は完了。`diary.py` は並行の記録なので日記は作らず、要点だけ残しています。\n- **未確認:** `check.py` の先頭は「並行の記録: haiku」で、B69_WHOは効いていました。ただし、健全性は「正常」でしたが、英CPIと英PMIの結果は取得できていません。",
+        "started_at": "2026-12-16T15:03:11.755000+00:00",
+        "completed_at": "2026-12-16T15:03:51.191000+00:00",
+        "duration_seconds": 39,
+        "output": "2時間超先なので、WAITは使っていません。出典は Obsidian の 2026-12-16 ブリーフィングです。\n- **記録**: `decide.py` で記録済みです。並行の記録なので日記は作られず、要点だけ残っています。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。\n- **未確認**: 12/16夜の米小売売上高の結果は、Obsidianの資料に無いため「不明」です。\n\n`B69_WHO=haiku` を付けて実行し、`check.py` の先頭に「並行の記録: haiku」が出ることを確認しています。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797511200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T12:42:20.182000+00:00",
-        "completed_at": "2026-12-16T12:42:30.740000+00:00",
-        "duration_seconds": 11,
-        "output": "今回は判断した候補がなく、発注も記録もありません。\n\n- `check.py` の先頭に「本番の記録」と「【実取引】」が出ていることを確認しました。\n- 健全性は正常で、v2 EA も正常です。実取引は ON です。\n- 「4. 未判断の候補」は「なし」でした。そのため、CHECK.md の手順4どおり `diary.py` で日記だけ更新しました（`--note` なし）。\n- Discord には何も送っていません。送るのは判断や CLOSE を記録したときだけなので、今回は対象外です。\n\n擬似建玉は4本で、損失見込みは299円です。",
+        "started_at": "2026-12-16T15:03:11.167000+00:00",
+        "completed_at": "2026-12-16T15:04:21.246000+00:00",
+        "duration_seconds": 70,
+        "output": "きの重なりもありません。\n  - 直近2時間以内にEURJPYへ影響する重要指標はなく、サインの前提も崩れていません。\n  - H4はSMA10/30が下、日足は20/50/200日線の下（逆向き）でした。ただ、逆向きだけでは見送らない基準なのでTAKEにしています。\n- **指標の時刻**: ECB・BoEの政策金利発表は12/17日中、日銀は18日の発表です。ただ、ECB・BoEの正確な時刻は確認できず、記録には「不明」と書きました。\n- **記録と通知**: サイン日記を更新し、Discordにも送りました。`check.py` の先頭は「本番の記録」と「【実取引】」で、手順どおりです。",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797433200000,
+      "next_run": 1797444000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T12:02:20.212000+00:00",
-        "completed_at": "2026-12-16T12:04:11.673000+00:00",
-        "duration_seconds": 111,
-        "output": "riveから再取得した内容がVaultの原本と一致することを確認しました。\n\n- 更新：5件（`2026-12-16.md`、`2026-12-16 マーケットウォッチ.md`、`2026-12-16 ブリーフィング.md`、`2026-12-16 本日の AIニュース.md`、`2026-12-16 Trade日記.md`）\n- 新規作成：0件\n- 前日付ファイルの削除：0件（Driveフォルダに該当なし）\n- Vaultになく対象外：`2026-12-16 A Iメモ.md`\n\nDriveフォルダ内に当日分の重複はありませんでした。Discord通知とMulticaの更新は行っていません。",
+        "started_at": "2026-12-16T15:02:20.535000+00:00",
+        "completed_at": "2026-12-16T15:03:40.403000+00:00",
+        "duration_seconds": 80,
+        "output": "**2026-12-17（Asia/Tokyo）の同期結果**\n\n- 更新：0件、新規作成：0件\n- Vaultに存在しなかった対象：当日分の指定対象すべて\n- 前日付ファイル：Driveから5件をゴミ箱へ移動し、フォルダを再確認。前日付の残存はありません",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797433200000,
+      "next_run": 1797447600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T11:03:20.036000+00:00",
-        "completed_at": "2026-12-16T11:05:39.542000+00:00",
-        "duration_seconds": 140,
-        "output": "ents/iclouddriver/2026-12-16 マーケットウォッチ.md>)のfrontmatter直後に、20:05 JSTの調査結果を追記しました。[ユーロ圏PMIの予想割れ](https://www.traderswebfx.jp/news/article/1246172)と為替の下落を受け、EUR/USDの短期判断を **Neutral → Bearish** に変更。USD/JPYは **Neutral** を維持しました。既存本文と署名を確認し、指定文面のDiscord通知も送信済みです。\n\nWiki参照: `_wiki/specs/fx-market-watch.md`",
+        "started_at": "2026-12-16T15:03:20.121000+00:00",
+        "completed_at": "2026-12-16T15:05:48.350000+00:00",
+        "duration_seconds": 148,
+        "output": "ッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17 マーケットウォッチ.md>)を作成し、00:05 JST時点の調査結果をfrontmatter直後に記録しました。米PMIの予想割れを受け、ドル優勢の一服とUSD/JPYの下方リスク増を記載しています。EUR/USDの短期弱気判断は維持しました。数値・署名を読み戻して確認し、指定のDiscord通知も送信済みです。\n\nWiki参照ページ：`_wiki/specs/fx-market-watch.md`",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797433200000,
+      "next_run": 1797440400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T13:03:20.067000+00:00",
-        "completed_at": "2026-12-16T13:05:46.391000+00:00",
-        "duration_seconds": 146,
-        "output": "16%20口座別実績.md) に保存しました。実ファイルを読み戻し、更新時刻・frontmatter・`*longcat*` の署名を確認しています。\n\nDrive CSV 11件は同期版とSHA-256が一致し、A 11件・O 15件・C 40件をSQLiteと照合した結果、差異は0件でした。DBの整合性チェックも `ok` です。本日推定残高は **1,214,649円**（USDを160円換算）。9口座は本日CSV未取得のため、最終取得残高を含む推定値です。既存の未反映取引は7件あります。\n\n指定の内容でDiscordへ `longcat` 名義の完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-16T15:03:20.136000+00:00",
+        "completed_at": "2026-12-16T15:05:56.814000+00:00",
+        "duration_seconds": 157,
+        "output": "した。\n\n- DriveのCSV 11件は同期ファイルとすべて一致。SQLiteとの照合差異は0件（A行11、O行13、C行42）、`integrity_check` は `ok` でした。\n- 保存ファイルを読み戻し、frontmatter・`*longcat*` 署名・mtime（12月17日 00:04 JST）を確認しました。\n- 本日推定残高は **1,214,841円**。本日更新されたスナップショットはOandaのみで、他10口座は最終取得残高を含みます。また、48時間窓外の未反映取引が7件あります。\n- 指定の完了報告をDiscordへ `longcat` 名義で送信しました。",
         "inferred_failure": false
       }
     },
