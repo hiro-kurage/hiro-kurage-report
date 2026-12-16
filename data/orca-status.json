@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:00:24.438715+00:00",
+  "updated_at": "2026-12-16T19:15:28.492046+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797447600000,
+      "next_run": 1797534000000,
       "last_run": {
-        "status": "dispatch_failed",
-        "started_at": "2026-12-15T19:03:18.603000+00:00",
-        "completed_at": "2026-12-16T01:03:20.561000+00:00",
-        "duration_seconds": 21602,
-        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 13 sessions                                           ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
+        "status": "dispatched",
+        "started_at": "2026-12-16T19:03:20.851000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797447600000,
+      "next_run": 1797462000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T15:03:20.121000+00:00",
-        "completed_at": "2026-12-16T15:05:48.350000+00:00",
-        "duration_seconds": 148,
-        "output": "ッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17 マーケットウォッチ.md>)を作成し、00:05 JST時点の調査結果をfrontmatter直後に記録しました。米PMIの予想割れを受け、ドル優勢の一服とUSD/JPYの下方リスク増を記載しています。EUR/USDの短期弱気判断は維持しました。数値・署名を読み戻して確認し、指定のDiscord通知も送信済みです。\n\nWiki参照ページ：`_wiki/specs/fx-market-watch.md`",
+        "started_at": "2026-12-16T19:03:20.880000+00:00",
+        "completed_at": "2026-12-16T19:05:42.426000+00:00",
+        "duration_seconds": 142,
+        "output": "2026-12-17 マーケットウォッチ.md>)のfrontmatter直後に、04:05 JSTの調査結果を追記しました。\n\n[取得時の参考気配](https://finance.yahoo.co.jp/fx)はUSD/JPYが162.247円、EUR/USDが1.06654ドル。前回判断と比べ、USD/JPYは中立を維持しつつ上方向を再試行、EUR/USDは短期弱気が強まったと記録しました。Wikiは「FX マーケットウォッチ スキル仕様」と「LLM Wiki 利用ガイド」を参照しました。\n\n保存内容と既存記録の保持を確認し、指定のDiscord通知をLing-fin名義で送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797447600000,
+      "next_run": 1797454800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T17:03:20.408000+00:00",
-        "completed_at": "2026-12-16T17:05:25.706000+00:00",
-        "duration_seconds": 125,
-        "output": "合性確認は `ok` です。\n- **9口座は当日CSV未取得**のため、最終取得残高を表示しています。SagitariusMicroには決済結果未取得の取引が7件あります。\n- 保存後にファイル本文・mtime（2026-12-17 02:04 JST）を確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\nレポート: [2026-12-17 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)",
+        "started_at": "2026-12-16T19:03:20.940000+00:00",
+        "completed_at": "2026-12-16T19:06:00.484000+00:00",
+        "duration_seconds": 160,
+        "output": "ibrary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)\n- 本日推定残高: **1,214,887円**\n- Drive CSV 11口座分とSQLiteを照合し、差異はありませんでした。レポート実体と `*longcat*` 署名を読み戻し、更新時刻 **2026-12-17 04:05 JST** を確認しました。\n- CSVが未更新の9口座は、レポートに最終取得値と鮮度警告を記載しています。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
