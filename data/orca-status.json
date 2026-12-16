@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:00:26.242912+00:00",
+  "updated_at": "2026-12-16T09:15:25.950227+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T08:08:07.585000+00:00",
-        "completed_at": "2026-12-16T08:08:35.703000+00:00",
-        "duration_seconds": 28,
-        "output": "通の検査は OK で、不利な値動きは 7pips だけでした。162円付近は介入への警戒が強い局面です。ただ、重要指標の米小売売上高は 22:30 発表で、5時間以上先です。\n- **GBPUSD 売り:** 共通の検査は OK で、不利な値動きは 3pips だけでした。日足は全移動平均線の下にあり、ドル高の方向と合っています。\n- **不明な点:** 16:00 に出た英国の11月CPIの結果は確認できませんでした。判断理由とDiscordには「不明」と書いています。\n- **直近の指標:** 17:30〜18:30 の独・欧・英PMIが近いですが、基準どおり既定の TAKE にしました。",
+        "started_at": "2026-12-16T09:08:07.718000+00:00",
+        "completed_at": "2026-12-16T09:08:29.075000+00:00",
+        "duration_seconds": 21,
+        "output": ") | 206.948、SL 207.704、TP 206.304 | 不利幅はSL幅の4%で、共通の検査はOKでした。H4と日足が下向きです。JPY買いは既存のJPY売り建玉と相殺されるので、通貨の偏りは悪化しません。 |\n\n- **待機(WAIT)にしなかった理由:** 次の重要指標は今夜22:30の米小売売上高です。判断時点の18:08から4時間以上先なので、待機は不要と判断しました。\n- **実取引:** XM1619363はdryモードなので、実際の発注はありません。ログには「dry(発注するはず 0.03)」と出ています。\n- **健全性:** 異常はなく、口座のEAも正常でした。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T08:03:10.117000+00:00",
-        "completed_at": "2026-12-16T08:04:00.939000+00:00",
-        "duration_seconds": 51,
-        "output": "I didn't guess it. UK PMI at 18:30 is within 2 hours. The next check is around 19:03.\n\nHealth was normal, and the header confirmed the parallel record. The diary entry was not written because the parallel record only logs key points. Discord was sent as `bridge69(haiku)` with the header 【試運転・haiku】.",
+        "started_at": "2026-12-16T09:03:13.769000+00:00",
+        "completed_at": "2026-12-16T09:04:40.104000+00:00",
+        "duration_seconds": 86,
+        "output": "）は今回判断していません（CHECK.md どおり）。\n- 日記は並行のため作られず、要点だけ記録しました。\n\n**気づいたこと（報告のみ、変更はしていません）**\n- check.py の「不利 +24pips」という表示は、実際には**有利方向**に動いた値です（`check.py:74` で `adv = d*(price-e0)/pip`。買い・売りの利益方向がプラス）。表示の「不利」ラベルは誤解を招くので、直すかどうかは判断が必要です。\n- 「ブリーフィング」の金先物 3,738ドル（12/15終値）と check.py の金 3663 は銘柄・時点が違うため、比較せずに扱いました。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797424800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T08:03:09.601000+00:00",
-        "completed_at": "2026-12-16T08:04:13.470000+00:00",
-        "duration_seconds": 64,
-        "output": "す。英CPI（16:00）は通過済みですが、結果は調べられず不明です。米小売売上高は22:30、BOEは12/17 21:00です。 |\n| 71001 USDJPY 買い | SKIP | 同じ買いの71008（建値161.806）をすでに保有中で、同方向が重なります。現在の162.128は7月末の日米協調介入以来の高値圏で、介入警戒が強い状況です（Obsidianの12/16ブリーフィング）。71008が決済されるか、162円を割れて再びサインが出ればTAKEしていました。 |\n\nGBPUSDの実取引は、約定1.27819、ticket 133343674です。判断後の擬似建玉は2本です。",
+        "started_at": "2026-12-16T09:03:13.231000+00:00",
+        "completed_at": "2026-12-16T09:05:12.055000+00:00",
+        "duration_seconds": 119,
+        "output": "45262 |\n\n- **GOLD（74006）:** H4の SMA10/30 は下向きで、日足は200日線の下にあり、サインと同じ方向です。米11月小売売上高は22:30 JST で、約4.5時間先なので待ちませんでした。\n- **GBPJPY（77002）:** H4の SMA10/30 は下向きで、日足は20・50・200日線のすべての下にあり、サインと同じ方向です。BOE（17日21:00 JST）と日銀（18日）は、どちらも2時間以内ではありません。\n- **英11月CPI:** 16:00 JST に発表済みですが、結果は検索で確認できなかったため、記録には「不明」と書きました。",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797411600000,
+      "next_run": 1797422400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T06:02:19.846000+00:00",
-        "completed_at": "2026-12-16T06:05:44.992000+00:00",
-        "duration_seconds": 205,
-        "output": "md`、`2026-12-16 マーケットウォッチ.md`、`2026-12-16 ブリーフィング.md`、`2026-12-16 本日の AIニュース.md`、`2026-12-16 Trade日記.md`\n- 新規作成：0件\n- 前日付ファイルの削除：0件\n- Vaultになく対象外：`2026-12-16 マーケットウオッチ.md`、`2026-12-16 本日のAIニュース.md`、`2026-12-16 A Iメモ.md`\n\nDrive上の更新後ファイル5件を読み戻し、Vaultとバイト単位で一致することを確認しました。前日付ファイルはDailyNotesフォルダにありませんでした。",
+        "started_at": "2026-12-16T09:02:19.765000+00:00",
+        "completed_at": "2026-12-16T09:03:49.737000+00:00",
+        "duration_seconds": 90,
+        "output": "**2026-12-16（JST）同期完了**\n\nVaultにあった5件を、Driveの同名ファイルへ更新しました。新規作成は0件です。\n\n- 更新：`2026-12-16.md`、`2026-12-16 マーケットウォッチ.md`、`2026-12-16 ブリーフィング.md`、`2026-12-16 本日の AIニュース.md`、`2026-12-16 Trade日記.md`\n- 前日付ファイルの削除：0件（該当なし）\n- Vaultになく対象外：`2026-12-16 A Iメモ.md`\n\nDriveフォルダを再確認し、対象5件が各1件ずつ存在することを確認しました。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797411600000,
+      "next_run": 1797429600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T04:01:19.423000+00:00",
-        "completed_at": "2026-12-16T04:03:55.482000+00:00",
-        "duration_seconds": 156,
-        "output": "1.07436）。今夜22:30の米小売売上高の前ですが、建値化はせず初期SLのままにしました。\n- **GOLD:** 売りを保有継続しています。`trail_check.py` の判定は HOLD（未ARM）で、SL/TPには触れていません。\n- **USDJPY:** 見送りです。162円は介入警戒帯で、日銀会合（12/18）の2日前でもあるためです。\n- **記録:** `status.csv` の鮮度はOKでした（中身はJST 13:00:56）。`ohlc.csv` から取引4ペアのヒストリーを +5本ずつ追記し、Trade日記と `trade_log.csv` も更新しています。",
+        "started_at": "2026-12-16T09:01:20.016000+00:00",
+        "completed_at": "2026-12-16T09:03:28.159000+00:00",
+        "duration_seconds": 128,
+        "output": "）です。\n- **USDJPY:** 見送りです。H4は上向きですが、162円は介入警戒帯で、18日に日銀会合があります。円売りはAUDJPYの売りとも逆向きになります。\n\nヒストリーはEAが動いている4ペアで5本ずつ追記しました。ほかの7ペアは、`ohlc.csv`が10/21 04:00以降更新されておらず、追記できていません。EAが止まっている可能性があります。Trade日記には追記し、`trade_log.csv`のEURUSD行には初期SL（65pips）の注記を入れました。\n\nオーダーブックのスナップショットは00:00のもので6時間を超えているため、今回の判断には使っていません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797411600000,
+      "next_run": 1797418800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T07:03:19.853000+00:00",
-        "completed_at": "2026-12-16T07:03:25.692000+00:00",
-        "duration_seconds": 6,
-        "output": "s://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/\nusage to purchase more credits or try again at 5:00 PM.\n› Ask Codex to do anything\n  GPT-6-Luna high · ~/Documents/cloude/AccountReport · 目的 口座別EA別に残高、収益を集計する。 Googleドライブに\n  accountreportのフォルダのなかにあるファ…\n  ← for agents · ? for shortcuts",
+        "started_at": "2026-12-16T09:03:19.719000+00:00",
+        "completed_at": "2026-12-16T09:05:48.835000+00:00",
+        "duration_seconds": 149,
+        "output": "ts/iclouddriver/2026-12-16%20口座別実績.md)に保存しました。\n\nDrive原本と同期CSVは11件すべて一致し、CSVとSQLiteの照合も差異0でした（A=11、O=12、C=44、`integrity_check=ok`）。レポートの実体、更新時刻、frontmatter、末尾の `*longcat*` も確認済みです。\n\n本日推定残高は **1,214,625円** です。9口座は本日CSV未取得で、決済結果未反映の `missing` が7件あります。これらの情報を添えてDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
