@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:00:30.431620+00:00",
+  "updated_at": "2026-12-16T17:15:27.343027+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797440400000,
+      "next_run": 1797447600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T15:03:20.136000+00:00",
-        "completed_at": "2026-12-16T15:05:56.814000+00:00",
-        "duration_seconds": 157,
-        "output": "した。\n\n- DriveのCSV 11件は同期ファイルとすべて一致。SQLiteとの照合差異は0件（A行11、O行13、C行42）、`integrity_check` は `ok` でした。\n- 保存ファイルを読み戻し、frontmatter・`*longcat*` 署名・mtime（12月17日 00:04 JST）を確認しました。\n- 本日推定残高は **1,214,841円**。本日更新されたスナップショットはOandaのみで、他10口座は最終取得残高を含みます。また、48時間窓外の未反映取引が7件あります。\n- 指定の完了報告をDiscordへ `longcat` 名義で送信しました。",
+        "started_at": "2026-12-16T17:03:20.408000+00:00",
+        "completed_at": "2026-12-16T17:05:25.706000+00:00",
+        "duration_seconds": 125,
+        "output": "合性確認は `ok` です。\n- **9口座は当日CSV未取得**のため、最終取得残高を表示しています。SagitariusMicroには決済結果未取得の取引が7件あります。\n- 保存後にファイル本文・mtime（2026-12-17 02:04 JST）を確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\nレポート: [2026-12-17 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)",
         "inferred_failure": false
       }
     },
