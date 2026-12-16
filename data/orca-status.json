@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:00:50.265115+00:00",
+  "updated_at": "2026-12-16T23:15:25.444288+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797462000000,
+      "next_run": 1797476400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T19:03:20.880000+00:00",
-        "completed_at": "2026-12-16T19:05:42.426000+00:00",
-        "duration_seconds": 142,
-        "output": "2026-12-17 マーケットウォッチ.md>)のfrontmatter直後に、04:05 JSTの調査結果を追記しました。\n\n[取得時の参考気配](https://finance.yahoo.co.jp/fx)はUSD/JPYが162.247円、EUR/USDが1.06654ドル。前回判断と比べ、USD/JPYは中立を維持しつつ上方向を再試行、EUR/USDは短期弱気が強まったと記録しました。Wikiは「FX マーケットウォッチ スキル仕様」と「LLM Wiki 利用ガイド」を参照しました。\n\n保存内容と既存記録の保持を確認し、指定のDiscord通知をLing-fin名義で送信しました。",
+        "started_at": "2026-12-16T23:03:21.140000+00:00",
+        "completed_at": "2026-12-16T23:05:12.105000+00:00",
+        "duration_seconds": 111,
+        "output": "08:04 JST時点の調査では、前回の為替判断を変える重要な変化は確認できませんでした。結果を[当日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20マーケットウォッチ.md:16)のfrontmatter直後に追記し、既存本文とLing-fin署名を確認しました。指定のDiscord通知も送信済みです。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797462000000,
+      "next_run": 1797469200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T21:03:20.868000+00:00",
-        "completed_at": "2026-12-16T21:05:10.981000+00:00",
-        "duration_seconds": 110,
-        "output": "**\n- 保存先：[2026-12-17 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)\n- Driveの11 CSVはローカル同期ファイルと一致。残高・取引データのDB照合とSQLite整合性確認も完了しました。\n- Discordへ `longcat` 名義で完了報告を送信しました。\n- レポートには、本日CSV未取得の9口座と、最終データが古い口座の注意を記載しています。mtimeと保存後の実体も確認済みです。",
+        "started_at": "2026-12-16T23:03:21.231000+00:00",
+        "completed_at": "2026-12-16T23:06:07.630000+00:00",
+        "duration_seconds": 166,
+        "output": "ポート](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)の内容・mtime・署名を確認しました。\n\n本日推定残高は **1,214,783円** です。DriveのCSV 11件は同期ファイルとすべて一致し、DB照合差異は0件、`integrity_check`は`ok`でした。Discordにも`longcat`名義で完了報告を送信済みです。\n\nレポートには、当日CSV未取得の9口座と、損益未反映の決済取りこぼし7件を記載しています。",
         "inferred_failure": false
       }
     },
