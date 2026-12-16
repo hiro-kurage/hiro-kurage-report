@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:00:26.431698+00:00",
+  "updated_at": "2026-12-16T21:15:27.186177+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797454800000,
+      "next_run": 1797465600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T18:02:20.734000+00:00",
-        "completed_at": "2026-12-16T18:04:07.453000+00:00",
-        "duration_seconds": 107,
-        "output": "**2026-12-17（Asia/Tokyo）の同期結果**\n\n- 新規作成：1件 — `2026-12-17 マーケットウォッチ.md`\n- 更新：0件\n- 前日付ファイルの削除：0件（対象なし）\n- 同名重複：1件をDriveのゴミ箱へ移動。残った1件はVault原本と内容一致を確認しました。\n- Vaultになかった対象：`Daily Notes/2026-12-17.md`、ブリーフィング、本日のAIニュース（空白あり表記を含む）、Trade日記、A Iメモ、マーケットウオッチ表記",
+        "started_at": "2026-12-16T21:02:21.137000+00:00",
+        "completed_at": "2026-12-16T21:05:41.829000+00:00",
+        "duration_seconds": 201,
+        "output": "削除：0件。DailyNotesフォルダの一覧に前日付ファイルはありませんでした。\n- Vaultになかった対象：`Daily Notes/2026-12-17.md`、`2026-12-17 ブリーフィング.md`、`2026-12-17 本日のAIニュース.md`／`2026-12-17 本日の AIニュース.md`、`2026-12-17 Trade日記.md`、`2026-12-17 A Iメモ.md`\n\nなお、06:00 JSTのOrca実行は確認時点で `dispatched` のままで、Orca側の完了結果は未確定です。上記はVaultとDriveを直接照合して確認した内容です。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797454800000,
+      "next_run": 1797462000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T19:03:20.940000+00:00",
-        "completed_at": "2026-12-16T19:06:00.484000+00:00",
-        "duration_seconds": 160,
-        "output": "ibrary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)\n- 本日推定残高: **1,214,887円**\n- Drive CSV 11口座分とSQLiteを照合し、差異はありませんでした。レポート実体と `*longcat*` 署名を読み戻し、更新時刻 **2026-12-17 04:05 JST** を確認しました。\n- CSVが未更新の9口座は、レポートに最終取得値と鮮度警告を記載しています。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-16T21:03:20.868000+00:00",
+        "completed_at": "2026-12-16T21:05:10.981000+00:00",
+        "duration_seconds": 110,
+        "output": "**\n- 保存先：[2026-12-17 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)\n- Driveの11 CSVはローカル同期ファイルと一致。残高・取引データのDB照合とSQLite整合性確認も完了しました。\n- Discordへ `longcat` 名義で完了報告を送信しました。\n- レポートには、本日CSV未取得の9口座と、最終データが古い口座の注意を記載しています。mtimeと保存後の実体も確認済みです。",
         "inferred_failure": false
       }
     },
