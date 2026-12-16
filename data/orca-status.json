@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:00:26.446507+00:00",
+  "updated_at": "2026-12-16T03:15:25.903850+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797390000000,
+      "next_run": 1797400800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T00:02:19.212000+00:00",
-        "completed_at": "2026-12-16T00:05:28.536000+00:00",
-        "duration_seconds": 189,
-        "output": "`\n  - `2026-12-16 本日の AIニュース.md`\n  - `2026-12-16 Trade日記.md`\n- 5件ともVault原本とDriveの内容がバイト単位で一致し、最終一覧に重複はありません。\n- **前日付ファイル:** 削除対象は見つからず、削除0件。\n- **Vaultになかった対象:** `2026-12-16 A Iメモ.md`\n- Orcaの実行状態は最終確認時点で `dispatched` のままです。Drive上の同期結果は確認済みですが、Orca側の完了状態は未確定です。Multicaのissue/status更新とDiscord通知は行っていません。",
+        "started_at": "2026-12-16T03:02:17.412000+00:00",
+        "completed_at": "2026-12-16T03:04:40.828000+00:00",
+        "duration_seconds": 143,
+        "output": "トウォッチ.md`、`2026-12-16 ブリーフィング.md`、`2026-12-16 本日の AIニュース.md`、`2026-12-16 Trade日記.md`\n- **新規作成：0件**\n- **前日付ファイルの削除：0件** — Driveの一覧に2026-12-15付けのファイルはありませんでした。\n- **Vaultになく対象外：3件** — `2026-12-16 マーケットウオッチ.md`、`2026-12-16 本日のAIニュース.md`、`2026-12-16 A Iメモ.md`\n\nDriveから読み戻した5件は、Vaultの内容とバイト単位で一致し、重複もありません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797390000000,
+      "next_run": 1797404400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-15T23:03:19.112000+00:00",
-        "completed_at": "2026-12-15T23:05:35.026000+00:00",
-        "duration_seconds": 136,
-        "output": "ers/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 マーケットウォッチ.md>)のfrontmatter直後に、08:05 JSTの調査結果を追記しました。USD/JPY・EUR/USDとも短期判断はNeutralを維持し、**重要な変化なし**と記録しています。既存本文とLing-fin署名を確認済みです。\n\nDiscordへ指定の文面をLing-fin名義で送信し、成功を確認しました。Wiki参照ページ：`_wiki/specs/fx-market-watch.md`。",
+        "started_at": "2026-12-16T03:03:17.217000+00:00",
+        "completed_at": "2026-12-16T03:05:38.352000+00:00",
+        "duration_seconds": 141,
+        "output": "予想より弱い結果でしたが、USD/JPY・EUR/USDの短期判断はNeutralを維持し、ユーロの下方を警戒する内容です。[財務省の貿易統計](https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf)、[内閣府の機械受注](https://www.esri.cao.go.jp/jp/stat/juchu/2026/2610juchu-1.pdf)\n\n既存本文とLing-fin署名を確認し、指定のDiscord通知を送信しました。Wikiの「AI_GUIDE」と「FX マーケットウォッチ スキル仕様」を参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797390000000,
+      "next_run": 1797397200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T01:03:19.120000+00:00",
-        "completed_at": "2026-12-16T01:07:13.927000+00:00",
-        "duration_seconds": 235,
-        "output": "/iCloud~md~obsidian/Documents/iclouddriver/2026-12-16 口座別実績.md>) — 読み戻し済み。mtimeは10:05:48 JSTです。\n- Drive原本11件と同期CSVは一致。A/O/C行（11/6/42件）はSQLiteと一致し、`integrity_check` は `ok` でした。\n- 本日推定残高は **1,214,655円**。本日データのない9口座の最終取得残高を含みます。1619363口座には決済結果未反映が7件あります。\n- 指定の完了報告を `longcat` 名義でDiscordへ送信し、送信成功を確認しました。",
+        "started_at": "2026-12-16T03:03:17.230000+00:00",
+        "completed_at": "2026-12-16T03:05:36.371000+00:00",
+        "duration_seconds": 139,
+        "output": "sidian/Documents/iclouddriver/2026-12-16%20口座別実績.md) に保存しました。\n\n- 本日推定残高：**1,214,206円**（USDを160円換算）\n- Drive 原本と同期 CSV は11件すべて一致。DB照合は A=11、O=6、C=43、差異0。SQLite整合性チェックも `ok`。\n- 保存後にファイル実体と更新時刻（12:04 JST）を確認しました。\n- 11口座中9口座は本日CSV未取得で、既存の未反映決済が7件あります。推定残高には最終取得値を含みます。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
