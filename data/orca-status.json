@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:00:21.084209+00:00",
+  "updated_at": "2026-12-17T21:15:19.040476+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797541200000,
+      "next_run": 1797552000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T18:02:20.286000+00:00",
-        "completed_at": "2026-12-17T18:04:00.608000+00:00",
-        "duration_seconds": 100,
-        "output": "2026-12-18.md`、`2026-12-18 マーケットウオッチ.md`、`2026-12-18 ブリーフィング.md`、`2026-12-18 本日のAIニュース.md`、`2026-12-18 本日の AIニュース.md`、`2026-12-18 Trade日記.md`、`2026-12-18 A Iメモ.md`\n\nDriveでファイル名、サイズ（6,158 bytes）、格納先を確認しました。3時間ごとのOrca自動化はAsia/Tokyoで有効です。確認時点では今回の実行履歴は `dispatched`（結果スナップショットなし）でしたが、Drive上の同期結果は確認済みです。",
+        "started_at": "2026-12-17T21:02:20.424000+00:00",
+        "completed_at": "2026-12-17T21:03:47.260000+00:00",
+        "duration_seconds": 87,
+        "output": "トウォッチ.md`。既存のDriveファイルを更新し、読み戻した内容がVaultと一致することを確認しました。\n- **新規作成:** 0件\n- **前日付ファイルの削除:** 0件（DailyNotesフォルダに前日付のファイルはありませんでした）\n- **Vaultになく同期対象外:** `Daily Notes/2026-12-18.md`、ブリーフィング、AIニュース、Trade日記、A Iメモ。マーケットウオッチ表記の別ファイルもありませんでした。\n- **定期実行:** 同じ同期要件のOrca自動化がAsia/Tokyoで3時間ごとに有効なため、重複登録せず既存設定を維持しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797541200000,
+      "next_run": 1797548400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T19:03:20.202000+00:00",
-        "completed_at": "2026-12-17T19:05:47.197000+00:00",
-        "duration_seconds": 147,
-        "output": "/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md) に保存し、実ファイルとmtimeを確認しました。\n\nDrive CSV 11件とSQLiteの照合は差異なし（A=11、O=6、C=49）、DB整合性も `ok` です。本日推定残高は **1,212,659円**。9口座は本日分の残高データがなく、最終取得値を含む推定です。また、SagitariusMicroに決済結果未取得が7件あり、損益未反映の注記をレポートとDiscordに記載しました。Discordへの完了報告は `longcat` 名義で送信済みです。",
+        "started_at": "2026-12-17T21:03:20.429000+00:00",
+        "completed_at": "2026-12-17T21:05:37.458000+00:00",
+        "duration_seconds": 137,
+        "output": "uments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md)へ保存しました。本日推定残高は**1,212,659円**です。\n\nDrive上のCSV 11件は同期ファイルとすべて一致し、CSVのA/O/C行とSQLiteの照合差異は0件、DB整合性チェックも`ok`でした。レポート本文とmtimeを読み戻して確認し、Discordへ`longcat`名義で完了報告を送信済みです。\n\nレポートには、**11口座中9口座で本日のCSVが未取得**であることと、**決済結果未取得のポジション7件**が注記されています。",
         "inferred_failure": false
       }
     },
