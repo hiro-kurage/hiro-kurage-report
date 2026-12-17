@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:00:20.618616+00:00",
+  "updated_at": "2026-12-17T23:15:20.461309+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797548400000,
+      "next_run": 1797562800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T19:03:20.200000+00:00",
-        "completed_at": "2026-12-17T19:04:59.604000+00:00",
-        "duration_seconds": 99,
-        "output": "uery1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)、[EUR/USDが1.07181ドル](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)。前回からユーロドルは約19pips反発しましたが、方向判断は両通貨ともNeutralを維持しました。Wiki「FX マーケットウォッチ スキル仕様」も参照しています。\n\n指定の文面を表示名「Ling-fin」でDiscordに送信し、成功を確認しました。",
+        "started_at": "2026-12-17T23:03:20.638000+00:00",
+        "completed_at": "2026-12-17T23:05:01.693000+00:00",
+        "duration_seconds": 101,
+        "output": "を維持しました。参考気配は[USD/JPY](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)と[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)で確認しています。Wikiでは「FX マーケットウォッチ スキル仕様」を参照しました。\n\n保存内容を読み戻して確認済みです。指定の文面を表示名「Ling-fin」でDiscordへ送信し、成功応答を確認しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797548400000,
+      "next_run": 1797555600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T21:03:20.429000+00:00",
-        "completed_at": "2026-12-17T21:05:37.458000+00:00",
-        "duration_seconds": 137,
-        "output": "uments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md)へ保存しました。本日推定残高は**1,212,659円**です。\n\nDrive上のCSV 11件は同期ファイルとすべて一致し、CSVのA/O/C行とSQLiteの照合差異は0件、DB整合性チェックも`ok`でした。レポート本文とmtimeを読み戻して確認し、Discordへ`longcat`名義で完了報告を送信済みです。\n\nレポートには、**11口座中9口座で本日のCSVが未取得**であることと、**決済結果未取得のポジション7件**が注記されています。",
+        "started_at": "2026-12-17T23:03:20.641000+00:00",
+        "completed_at": "2026-12-17T23:07:49.648000+00:00",
+        "duration_seconds": 269,
+        "output": "Documents/iclouddriver/2026-12-18 口座別実績.md>)に保存しました。本日推定残高は **1,212,659円** です。\n\nDriveのCSV 11件とSQLiteを照合し、A=11、O=6、C=49の行で差異はありませんでした。DBの整合性チェックも`ok`で、保存後の本文・署名・mtimeを確認しました。Discordにも`longcat`名義で完了報告を送信済みです。\n\nただし、9口座のCSVは未取得で、最終データが10月または12月2日です。また、48時間を超えて決済結果が未反映の取引が7件あります。該当口座の残高と一部損益は最終取得値に基づきます。",
         "inferred_failure": false
       }
     },
