@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:00:30.190235+00:00",
+  "updated_at": "2026-12-17T01:15:26.749538+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -73,11 +73,11 @@
       "schedule": "",
       "next_run": 1797534000000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-16T19:03:20.851000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-17T01:03:34.426000+00:00",
+        "duration_seconds": 21614,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 37m │ ✓ 5h 37m │ voice off │ 14 sessions                                ─ ~/.hermes/wiki-tools\n ❯ Try \"write a test for…\"",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797469200000,
+      "next_run": 1797476400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T23:03:21.231000+00:00",
-        "completed_at": "2026-12-16T23:06:07.630000+00:00",
-        "duration_seconds": 166,
-        "output": "ポート](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)の内容・mtime・署名を確認しました。\n\n本日推定残高は **1,214,783円** です。DriveのCSV 11件は同期ファイルとすべて一致し、DB照合差異は0件、`integrity_check`は`ok`でした。Discordにも`longcat`名義で完了報告を送信済みです。\n\nレポートには、当日CSV未取得の9口座と、損益未反映の決済取りこぼし7件を記載しています。",
+        "started_at": "2026-12-17T01:03:21.591000+00:00",
+        "completed_at": "2026-12-17T01:06:51.745000+00:00",
+        "duration_seconds": 210,
+        "output": "n/Documents/iclouddriver/2026-12-17%20口座別実績.md)へ保存しました。\n\n- 本日推定残高: **1,214,780円**\n- DriveのCSV 11件とSQLiteのA/O/C行を照合し、差異は0件。SQLiteのintegrity checkも`ok`でした。\n- 保存ファイルを読み戻し、署名と更新時刻（12月17日 10:05 JST）を確認しました。\n- **11口座中9口座は本日のCSV未取得**で、最終取得残高を含む推定です。未反映の決済結果7件もレポートに記載しました。\n- Discordへ`longcat`名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
