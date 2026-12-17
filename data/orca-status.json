@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:00:33.000139+00:00",
+  "updated_at": "2026-12-17T11:15:34.875866+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797505200000,
+      "next_run": 1797519600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T07:03:22.085000+00:00",
-        "completed_at": "2026-12-17T07:06:18.087000+00:00",
-        "duration_seconds": 176,
-        "output": "nts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JST時点の調査を追記しました。USD/JPYは中立、EUR/USDは弱気を維持し、**重要な判断変更なし**と記録しています。[東京市場概況](https://fx.minkabu.jp/news/387434)\n\n既存本文とLing-finの署名を読み戻して確認済みです。指定文面のDiscord通知も、表示名「Ling-fin」で送信に成功しました。Wiki参照:「FX マーケットウォッチ スキル仕様」。",
+        "started_at": "2026-12-17T11:03:23.188000+00:00",
+        "completed_at": "2026-12-17T11:05:42.674000+00:00",
+        "duration_seconds": 139,
+        "output": "ce/chart/EURUSD=X?interval=1m&range=1d)・[ロンドン市況](https://fx.minkabu.jp/news/387464)\n\n結果を[当日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20マーケットウォッチ.md)のfrontmatter直後に追記し、既存本文とLing-fin署名を確認しました。指定のDiscord通知も送信済みです。Wiki参照:「FX マーケットウォッチ スキル仕様」。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797505200000,
+      "next_run": 1797512400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T09:03:22.048000+00:00",
-        "completed_at": "2026-12-17T09:05:44.925000+00:00",
-        "duration_seconds": 143,
-        "output": "/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)\n- 本日推定残高: **1,214,780円**\n- Drive CSV 11件とSQLiteの照合差異は0件（A=11、O=13、C=40）。`integrity_check` は `ok`。\n- 保存ファイルを読み戻し、mtime（18:04 JST）と末尾の `*longcat*` を確認しました。\n- レポートには、本日CSV未取得の9口座が最終取得残高であることと、決済取りこぼし7件を記載しています。",
+        "started_at": "2026-12-17T11:03:23.530000+00:00",
+        "completed_at": "2026-12-17T11:05:25.986000+00:00",
+        "duration_seconds": 122,
+        "output": "・取引54件で差異0件、`integrity_check`も`ok`です。\n- レポート本文・署名・更新時刻を読み戻して確認しました。\n- 9口座はCSVが当日更新されておらず、最終取得残高を表示する警告があります。既存の未反映取引は1619363口座の7件です。\n- Discordへ `longcat` 名義で完了報告を送信しました。\n\n保存先：[2026-12-17 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)",
         "inferred_failure": false
       }
     },
