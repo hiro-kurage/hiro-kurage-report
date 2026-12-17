@@ -1,6 +1,214 @@
 {
-  "updated_at": "2026-12-17T14:45:22.509257+00:00",
+  "updated_at": "2026-12-17T15:00:25.072525+00:00",
   "automations": [
+    {
+      "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
+      "name": "bridge V3サイン判断(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797736200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T13:08:31.112000+00:00",
+        "completed_at": "2026-12-17T13:14:40.855000+00:00",
+        "duration_seconds": 370,
+        "output": "いて、共通の検査もOKでした。\n- **相場の向き:** H4 SMA10/30は下、RSI14は33、日足は20/50/200日線の下です。不利は-23pips（SL幅の-32%）でした。\n- **重なり:** 同じ通貨の同じ向きの擬似建玉はv2の同じキーだけです。これは2重の相方なので、重なりには数えていません。\n- **日銀会合:** 12/18で、時刻は未確認です。2時間以内の指標はありませんでした。\n\n`decide3.py` は約3分かかり、最初の120秒でタイムアウトしてバックグラウンドに回りました。再実行はせず、そのまま完了を待ちました。記録は1件だけで、二重発注はありません。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
+      "name": "bridge69サイン判断・並行記録(haiku/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797735600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T13:03:31.279000+00:00",
+        "completed_at": "2026-12-17T13:04:29.186000+00:00",
+        "duration_seconds": 58,
+        "output": "tion.\n- **Diary:** `diary.py` didn't write a diary entry, as expected for the parallel record. It only saved the summary.\n- **Discord:** sent with the header 【試運転・haiku】 and sender bridge69(haiku).\n- **Open-position check:** 2 pseudo positions remain (GBPUSD SELL and EURJPY BUY), both within limits.",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "1f2459be-2b98-4b15-a7bc-5ab41e858bee",
+      "name": "bridge69サイン判断・本番(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797597600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T13:03:20.391000+00:00",
+        "completed_at": "2026-12-17T13:04:38.104000+00:00",
+        "duration_seconds": 78,
+        "output": "て、SL までは 36pips です。ロジックの SL/TP は変えていません。ECB は 22:15 JST、日銀は 12/18 昼頃です。\n- **記録:** サイン日記を更新し、Discord に送信しました。\n\n調べられなかったのは、市場の織り込みの変化と日銀の発表時刻です（時刻は未定）。日記には「不明」と書きました。\n\n出典: [OANDA証券 BOE据え置き](https://www.oanda.jp/lab-education/market_news/boe-dec-2026-review/)、[みんかぶFX](https://fx.minkabu.jp/news/387473)",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "45eefc8a-b5e5-4dd7-9b4e-74fba602776f",
+      "name": "EA-PO推移グラフ更新(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797605400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T14:53:20.529000+00:00",
+        "completed_at": "2026-12-17T14:53:52.322000+00:00",
+        "duration_seconds": 32,
+        "output": "26-11-06 EA一覧.md` から埋めてからプッシュしました。\n- **EA名が空のEA:** 1619363と900382850の30件は、EA一覧に載っておらず、前回の公開版でも空でした。そのため空のまま、マジックNoだけの表示です。名前が必要なら、EA一覧にこれらのマジックNoを追加してください。\n- **差分:** 前回との差分が大きい（1784行追加、396行削除）のは、日付が進んだ分の系列が増えたためと思われます。中身までは比較していません。\n\n確認URL: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "2c2fc4db-0b6a-4ae8-a3c1-18a135d94034",
+      "name": "LLM Wiki 日次取り込み(Hermes/Opus)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797534000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T14:51:57.987000+00:00",
+        "completed_at": "2026-12-17T14:55:25.336000+00:00",
+        "duration_seconds": 207,
+        "output": "、次回の差分チェックでまた「追加」として出てきます。\n- そのため、確認コマンド（`wiki_diff.py --check`）はこの3本が残っている限り「変更あり」を返します。\n\n**判断したこと：**\n- 処理した10本の内訳は、同じ作業のノート8本と、小さい2本（役割分担と、変更のあったブログ手順ノート）です。\n- 12/16 の各回は合格基準や SL の上限が回ごとに違うので、数字を1つの表にまとめず回ごとに並べました。「現在」には最新の回の結果を置いています。\n\n確定済みのパラメータや統計の全表はページに写さず、元ノートを参照する形にしました。口座番号・IP・実パスは書いていません。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "87681762-9509-4c0d-8c56-ba3a6edb8d05",
+      "name": "Obsidian当日ノートをGoogle Driveへ同期(codex/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797519600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T12:02:22.638000+00:00",
+        "completed_at": "2026-12-17T12:04:54.220000+00:00",
+        "duration_seconds": 152,
+        "output": "**2026-12-17（Asia/Tokyo）の同期が完了しました。** Vault原本とDriveの内容は5件すべて一致し、同名ファイルの重複はありません。\n\n- 更新：5件（Daily Notes、マーケットウォッチ、ブリーフィング、本日の AIニュース、Trade日記）\n- 新規作成：0件\n- 前日付ファイルの削除：0件（対象なし）\n- Vaultになく対象外：`2026-12-17 マーケットウオッチ.md`、`2026-12-17 本日のAIニュース.md`、`2026-12-17 A Iメモ.md`",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "44b51cc8-73b9-4491-8675-90e528c1357f",
+      "name": "ブリッジEAチェック(sonnet/Orca) 0830",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797550200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-16T23:33:21.116000+00:00",
+        "completed_at": "2026-12-16T23:36:15.209000+00:00",
+        "duration_seconds": 174,
+        "output": "rocessed_idの一致とポジション消滅を確認しています。確定損益は約+0.08Rで、決済価格はまだ推定です。\n- **AUDJPY保有**: 建値104.087のSELLを保有継続しています。\n- **USDJPYとEURUSD**: 新規エントリーは見送りました。USDJPYは162円台の介入警戒帯で、明日12/18に日銀会合があります。EURUSDは売られすぎで、今夜22:15のECB前に反発する恐れがあります。\n\n`trade_log.csv`と`2026-12-17 Trade日記.md`も更新済みです。GOLD行の決済価格は推定値のままなので、翌日のXM確認メールで確定します。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "b1935323-a86d-48fd-81ef-e6bf345974d8",
+      "name": "ブリッジEAチェック(sonnet/Orca) 1300-1800-2300",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797566400000,
+      "last_run": {
+        "status": "skipped_missed",
+        "started_at": "2026-12-17T14:46:19.978000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "d81c6565-e0d3-4160-9e29-f8d3a46c4880",
+      "name": "マーケットウオッチ(codex/ling-fin, gpt-6-sol)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797519600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T11:03:23.188000+00:00",
+        "completed_at": "2026-12-17T11:05:42.674000+00:00",
+        "duration_seconds": 139,
+        "output": "ce/chart/EURUSD=X?interval=1m&range=1d)・[ロンドン市況](https://fx.minkabu.jp/news/387464)\n\n結果を[当日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20マーケットウォッチ.md)のfrontmatter直後に追記し、既存本文とLing-fin署名を確認しました。指定のDiscord通知も送信済みです。Wiki参照:「FX マーケットウォッチ スキル仕様」。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "96baf6d0-ac54-412f-9781-691aa74b1096",
+      "name": "口座別週次成績集計(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797640200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-12T00:33:04.047000+00:00",
+        "completed_at": "2026-12-12T00:33:33.848000+00:00",
+        "duration_seconds": 30,
+        "output": "り8口座と X-MGR（USD）は増減なしです。\n- **停止中の口座：** GWJPNstandard、RKTNstandard など9口座は最終データが12/02以前で止まっています。この±0は「未更新」の可能性が高く、損益ゼロとは限りません。\n- **スキル：** 「今週の口座の週成績W○○を作成して」に対応するスキルは見つからなかったので、前週W49と同じ形式で作りました。\n\n保存先は `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-W50 週次成績.md` です。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "06201755-31e0-4899-9202-dd585cf0993a",
+      "name": "口座別集計(longcat/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797519600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T13:03:22.510000+00:00",
+        "completed_at": "2026-12-17T13:06:16.059000+00:00",
+        "duration_seconds": 174,
+        "output": "bsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)\n- 本日推定残高: **1,212,766円**\n- Drive 原本と同期 CSV は11件すべて一致。SQLite との照合は A=11、O=9、C=45で差異0件、integrity check は `ok`。\n- 保存本文と mtime（22:04 JST）を確認しました。\n- Discord へ `longcat` 名義で完了報告を送信しました。\n\nレポートには、**11口座中9口座が本日未取得**で最終取得残高を含むこと、**決済結果未反映が7件**あることを記載しています。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "83dbcc43-bdea-4ede-ab49-4244d48f2b8a",
+      "name": "朝のブリーフィング(antigravity/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797547200000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-16T22:40:21.280000+00:00",
+        "completed_at": "2026-12-16T22:47:02.427000+00:00",
+        "duration_seconds": 401,
+        "output": "10年債利回りの4.90%上昇と日本11月貿易赤字の拡大（-1.22兆円）を受け USD/JPY は162.14円まで上昇しており、明日の日銀会合（1.50%利上げ有力）と本邦当局の介入警戒が交錯。\n  3. EUR/USD はドル独歩高と欧州景況感の弱さから1.0675ドル（約21カ月ぶり安値圏）へ下落しており、今夜の ECB が2027年利上げ余地を残すかが転換点。\n  4. 中東ペルシャ湾周辺のタンカー攻撃と米 EIA 原油在庫の予想外減少で WTI 原油が78ドル台後半へ3%超急反発する一方、米半導体株急騰（SOX +5.99%）を映して日経先物は58,850円〜59,000円へ上昇。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "57ec7171-81b0-4388-adb3-4f5f4d6a6335",
+      "name": "残高推移グラフ更新(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1797602400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-17T14:46:20+00:00",
+        "completed_at": "2026-12-17T14:46:30.566000+00:00",
+        "duration_seconds": 11,
+        "output": "obsidian/Documents/iclouddriver/2026-12 残高推移.jpg`\n- **前日比**: -0.17%\n- **月初比**: -5.27%（残高は1,280,201円から1,212,766円）\n- **対象口座**: 11口座。うちVPS停止中の7口座は、グラフ下に「停止中」と表示されます。\n- **注意**: VPS以外で、GWJPNstandard と RKTNstandard の2口座は最終データが12/2のままです。\n\n12/3に残高が1,282,595円から1,214,857円へ約6.8万円下がっています。月初比のマイナスはほぼこの下落によるものです。",
+        "inferred_failure": false
+      }
+    },
     {
       "id": "20ca0259-9f2c-4ae2-a7d6-af7bd7854733",
       "name": "bridge69サイン判断・並行記録(haiku)",
