@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:00:30.063334+00:00",
+  "updated_at": "2026-12-17T03:15:27.214566+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797476400000,
+      "next_run": 1797487200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T00:02:21.380000+00:00",
-        "completed_at": "2026-12-17T00:05:52.795000+00:00",
-        "duration_seconds": 211,
-        "output": "-17 本日の AIニュース.md`、`2026-12-17 Trade日記.md`\n- 前日付ファイルの削除：0件\n- Vaultになかった対象：`2026-12-17 マーケットウオッチ.md`、`2026-12-17 A Iメモ.md`。AIニュースは許容表記の空白ありファイルを同期しました。\n\n同期後に同名ファイルが4組見つかったため、重複分4件をゴミ箱へ移しました。Driveのフォルダ一覧では更新したマーケットウォッチだけが表示される一方、個別メタデータでは新規作成した4件がフォルダ内にあると確認できました。一覧と個別情報が一致しないため、フォルダ全体の最終状態は確定できていません。",
+        "started_at": "2026-12-17T03:02:21.674000+00:00",
+        "completed_at": "2026-12-17T03:04:54.614000+00:00",
+        "duration_seconds": 153,
+        "output": "2026-12-17 JST の確認結果です。\n\n- 3時間ごとの自動化は有効です（Asia/Tokyo、`0 */3 * * *`）。\n- 今回の同期による更新：0件。新規作成：0件。Driveにある当日分5ファイルはVault原本とバイト単位で一致していました。\n- 前日付ファイルの削除：0件。DailyNotesフォルダに前日付ファイルはありませんでした。\n- Vaultになかった対象：`2026-12-17 マーケットウオッチ.md`、`2026-12-17 A Iメモ.md`",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797476400000,
+      "next_run": 1797490800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T23:03:21.140000+00:00",
-        "completed_at": "2026-12-16T23:05:12.105000+00:00",
-        "duration_seconds": 111,
-        "output": "08:04 JST時点の調査では、前回の為替判断を変える重要な変化は確認できませんでした。結果を[当日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20マーケットウォッチ.md:16)のfrontmatter直後に追記し、既存本文とLing-fin署名を確認しました。指定のDiscord通知も送信済みです。",
+        "started_at": "2026-12-17T03:03:21.663000+00:00",
+        "completed_at": "2026-12-17T03:05:09.293000+00:00",
+        "duration_seconds": 108,
+        "output": "026-12-17 マーケットウォッチ.md>)のfrontmatter直後に、12:04 JST時点の調査結果を追記しました。USD/JPYとEUR/USDは朝から小幅に動きましたが、判断は**重要な変更なし**です。[参考気配：USD/JPY](https://finance.yahoo.co.jp/quote/USDJPY=FX)、[EUR/USD](https://finance.yahoo.co.jp/quote/EURUSD=FX)\n\n既存記録とLing-fin署名を確認し、指定のDiscord通知も送信しました。Wikiの「FX マーケットウォッチ スキル仕様」を参照しています。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797476400000,
+      "next_run": 1797483600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T01:03:21.591000+00:00",
-        "completed_at": "2026-12-17T01:06:51.745000+00:00",
-        "duration_seconds": 210,
-        "output": "n/Documents/iclouddriver/2026-12-17%20口座別実績.md)へ保存しました。\n\n- 本日推定残高: **1,214,780円**\n- DriveのCSV 11件とSQLiteのA/O/C行を照合し、差異は0件。SQLiteのintegrity checkも`ok`でした。\n- 保存ファイルを読み戻し、署名と更新時刻（12月17日 10:05 JST）を確認しました。\n- **11口座中9口座は本日のCSV未取得**で、最終取得残高を含む推定です。未反映の決済結果7件もレポートに記載しました。\n- Discordへ`longcat`名義で完了報告を送信しました。",
+        "started_at": "2026-12-17T03:03:21.693000+00:00",
+        "completed_at": "2026-12-17T03:05:47.315000+00:00",
+        "duration_seconds": 146,
+        "output": "uments/iclouddriver/2026-12-17%20口座別実績.md)に保存しました。実ファイルを読み戻し、更新時刻が12:04 JSTであること、frontmatterと末尾の `*longcat*` を確認しました。\n\nDrive CSV 11件はPC同期版とすべて一致し、SQLiteとの照合差異は0件、`integrity_check` は `ok` です。本日推定残高は **1,214,780円**。当日CSV未取得の9口座は最終残高を表示し、未反映取引7件もレポートに記載しています。\n\nDiscordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
