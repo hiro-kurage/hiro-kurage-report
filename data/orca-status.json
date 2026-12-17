@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:30:33.865990+00:00",
+  "updated_at": "2026-12-17T12:45:36.625947+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -39,13 +39,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797511200000,
+      "next_run": 1797597600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-16T18:03:13.288000+00:00",
-        "completed_at": "2026-12-16T18:04:21.244000+00:00",
-        "duration_seconds": 68,
-        "output": "信は完了しました。日記の更新では、`diary.py` が2026-12-14と2026-12-17の2ファイルを出力しました。\n\nDiscordの本文には「擬似建玉 5本」と書きました。これは判断前の4本にこのTAKE分を足した数で、記録後の `check.py` では確認していません。\n\n出典: [日銀の公式カレンダー](https://www.boj.or.jp/announcements/calendar/)、[OANDA証券の日銀会合解説](https://www.oanda.jp/lab-education/beginners/fundamentals_analysis/boj/)",
+        "started_at": "2026-12-17T12:42:22.846000+00:00",
+        "completed_at": "2026-12-17T12:42:34.112000+00:00",
+        "duration_seconds": 11,
+        "output": "ge69 の判断は、今回は何もありませんでした。\n\n- `check.py` の先頭は「本番の記録」「【実取引】」でした。健全性は正常で、v2 EA も正常です。実取引は ON です。\n- 未判断の候補は 0 件だったので、TAKE・SKIP・WAIT・CLOSE は記録していません。\n- 日記は `--note` なしで更新しました。更新したのは 2026-12-16 と 2026-12-17 の「サイン日記.md」です。\n- 判断が 0 件なので、Discord には送っていません。\n- 擬似建玉は 4 本で、損失見込みは 106 円です。実建玉は 2 本で、今日の確定損失は 0 円です。",
         "inferred_failure": false
       }
     },
