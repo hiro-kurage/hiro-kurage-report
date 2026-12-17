@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:00:28.315823+00:00",
+  "updated_at": "2026-12-17T07:16:01.858689+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797490800000,
+      "next_run": 1797505200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T03:03:21.663000+00:00",
-        "completed_at": "2026-12-17T03:05:09.293000+00:00",
-        "duration_seconds": 108,
-        "output": "026-12-17 マーケットウォッチ.md>)のfrontmatter直後に、12:04 JST時点の調査結果を追記しました。USD/JPYとEUR/USDは朝から小幅に動きましたが、判断は**重要な変更なし**です。[参考気配：USD/JPY](https://finance.yahoo.co.jp/quote/USDJPY=FX)、[EUR/USD](https://finance.yahoo.co.jp/quote/EURUSD=FX)\n\n既存記録とLing-fin署名を確認し、指定のDiscord通知も送信しました。Wikiの「FX マーケットウォッチ スキル仕様」を参照しています。",
+        "started_at": "2026-12-17T07:03:22.085000+00:00",
+        "completed_at": "2026-12-17T07:06:18.087000+00:00",
+        "duration_seconds": 176,
+        "output": "nts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JST時点の調査を追記しました。USD/JPYは中立、EUR/USDは弱気を維持し、**重要な判断変更なし**と記録しています。[東京市場概況](https://fx.minkabu.jp/news/387434)\n\n既存本文とLing-finの署名を読み戻して確認済みです。指定文面のDiscord通知も、表示名「Ling-fin」で送信に成功しました。Wiki参照:「FX マーケットウォッチ スキル仕様」。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797490800000,
+      "next_run": 1797498000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T05:03:19.891000+00:00",
-        "completed_at": "2026-12-17T05:06:18.044000+00:00",
-        "duration_seconds": 178,
-        "output": "）、`integrity_check` は `ok` でした。\n- 当日CSV未取得の9口座は最終取得残高を含めています。未照合取引7件の警告もレポートに記載しました。\n- 保存ファイルを読み戻し、frontmatter・`*longcat*`・mtimeを確認しました。\n- Discordへ `longcat` 名義で完了報告を送信済みです。\n\n[2026-12-17 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)",
+        "started_at": "2026-12-17T07:03:22.145000+00:00",
+        "completed_at": "2026-12-17T07:05:50.777000+00:00",
+        "duration_seconds": 149,
+        "output": "Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-17%20口座別実績.md)に保存しました。読み戻しで署名と更新時刻（16:05 JST）を確認しています。\n\nDrive CSVとSQLiteの照合は A 11件・O 13件・C 41件で差異0、整合性チェックも `ok` でした。本日推定残高は **1,214,780円** です。CSV未更新の9口座と、決済結果未取得の7件はレポートに明記しました。Discordへ `longcat` 名義で完了報告を送信済みです。",
         "inferred_failure": false
       }
     },
