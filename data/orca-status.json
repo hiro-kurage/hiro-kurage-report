@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:00:21.512351+00:00",
+  "updated_at": "2026-12-17T18:15:19.226284+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T13:08:31.112000+00:00",
-        "completed_at": "2026-12-17T13:14:40.855000+00:00",
-        "duration_seconds": 370,
-        "output": "いて、共通の検査もOKでした。\n- **相場の向き:** H4 SMA10/30は下、RSI14は33、日足は20/50/200日線の下です。不利は-23pips（SL幅の-32%）でした。\n- **重なり:** 同じ通貨の同じ向きの擬似建玉はv2の同じキーだけです。これは2重の相方なので、重なりには数えていません。\n- **日銀会合:** 12/18で、時刻は未確認です。2時間以内の指標はありませんでした。\n\n`decide3.py` は約3分かかり、最初の120秒でタイムアウトしてバックグラウンドに回りました。再実行はせず、そのまま完了を待ちました。記録は1件だけで、二重発注はありません。",
+        "started_at": "2026-12-17T18:08:04.325000+00:00",
+        "completed_at": "2026-12-17T18:10:04.702000+00:00",
+        "duration_seconds": 120,
+        "output": "- 擬似建玉にAUDとJPYの重なりはありません。v2の同じサインは2重の相方なので、重なりに数えていません。\n- **相場と指標:** H4 SMA10/30=下、日足は20/50/200日線の下ですが、順張りのサインなので見送りの理由にはしていません。日本CPI（08:30）と日銀の決定（正午頃）はどちらも2時間以上先で、結果は分かりません。日銀が利上げして円高に振れるリスクは、SL100pipsで限られます。\n- **記録と通知:** `decide3.py` で記録し、Discord に「【V3】サイン判断」を送りました。\n\n健全性と口座（XM1619363）に異常はありませんでした。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T13:03:31.279000+00:00",
-        "completed_at": "2026-12-17T13:04:29.186000+00:00",
-        "duration_seconds": 58,
-        "output": "tion.\n- **Diary:** `diary.py` didn't write a diary entry, as expected for the parallel record. It only saved the summary.\n- **Discord:** sent with the header 【試運転・haiku】 and sender bridge69(haiku).\n- **Open-position check:** 2 pseudo positions remain (GBPUSD SELL and EURJPY BUY), both within limits.",
+        "started_at": "2026-12-17T18:03:08.434000+00:00",
+        "completed_at": "2026-12-17T18:03:41.194000+00:00",
+        "duration_seconds": 33,
+        "output": "**記録と通知**\n- `decide.py`: `OK 73008-B-2026121719 TAKE 0.03 104.031`。`実取引:` 行は出ません（並行の記録のため）。\n- `diary.py`: 並行の記録のため日記は作らず、要点のみ記録しました。\n- Discord: 差出人 `bridge69(haiku)`、見出し `【試運転・haiku】` で送信。\n\n**参照したもの**: `check.py` の出力、Obsidianの12/17ブリーフィング、12/18 00:04時点のマーケットウォッチ。12/18のブリーフィングは未作成のため、当日の指標結果は「未確認」です。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797597600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T13:03:20.391000+00:00",
-        "completed_at": "2026-12-17T13:04:38.104000+00:00",
-        "duration_seconds": 78,
-        "output": "て、SL までは 36pips です。ロジックの SL/TP は変えていません。ECB は 22:15 JST、日銀は 12/18 昼頃です。\n- **記録:** サイン日記を更新し、Discord に送信しました。\n\n調べられなかったのは、市場の織り込みの変化と日銀の発表時刻です（時刻は未定）。日記には「不明」と書きました。\n\n出典: [OANDA証券 BOE据え置き](https://www.oanda.jp/lab-education/market_news/boe-dec-2026-review/)、[みんかぶFX](https://fx.minkabu.jp/news/387473)",
+        "started_at": "2026-12-17T18:03:08.234000+00:00",
+        "completed_at": "2026-12-17T18:04:17.507000+00:00",
+        "duration_seconds": 69,
+        "output": "PUSD 売りの1本だけなので、AUD/JPY とは重なりません。H4 の SMA10/30 は下、日足は20・50・200日線のすべての下で、サインとは逆向きです。ただ、逆向きだけでは見送らない基準なので TAKE にしました。\n- **日銀会合:** 12/18 に決定会合がありますが、時刻は公式日程でもブリーフィングでも未定でした。今は JST 03:03 で、少なくとも2時間以上先なので WAIT は使いませんでした。AUD 側の当日指標は調べられず、不明のままです。\n- **記録:** 日記は 12/17 と 12/18 の2ファイルを更新しました。Discord にも送信済みです。",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797530400000,
+      "next_run": 1797541200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T15:02:20.119000+00:00",
-        "completed_at": "2026-12-17T15:04:40.681000+00:00",
-        "duration_seconds": 141,
-        "output": "成：0件\n- 前日付ファイルの削除：0件（DailyNotesフォルダに対象なし）\n- Vaultになく対象外：`Daily Notes/2026-12-18.md`、`2026-12-18 マーケットウォッチ.md`、`2026-12-18 マーケットウオッチ.md`、`2026-12-18 ブリーフィング.md`、`2026-12-18 本日のAIニュース.md`、`2026-12-18 本日の AIニュース.md`、`2026-12-18 Trade日記.md`、`2026-12-18 A Iメモ.md`\n\nVaultは読み取りのみで扱いました。通知やMulticaの更新はしていません。",
+        "started_at": "2026-12-17T18:02:20.286000+00:00",
+        "completed_at": "2026-12-17T18:04:00.608000+00:00",
+        "duration_seconds": 100,
+        "output": "2026-12-18.md`、`2026-12-18 マーケットウオッチ.md`、`2026-12-18 ブリーフィング.md`、`2026-12-18 本日のAIニュース.md`、`2026-12-18 本日の AIニュース.md`、`2026-12-18 Trade日記.md`、`2026-12-18 A Iメモ.md`\n\nDriveでファイル名、サイズ（6,158 bytes）、格納先を確認しました。3時間ごとのOrca自動化はAsia/Tokyoで有効です。確認時点では今回の実行履歴は `dispatched`（結果スナップショットなし）でしたが、Drive上の同期結果は確認済みです。",
         "inferred_failure": false
       }
     },
