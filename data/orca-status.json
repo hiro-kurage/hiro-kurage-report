@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:00:19.954898+00:00",
+  "updated_at": "2026-12-17T19:15:20.022705+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797534000000,
+      "next_run": 1797620400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T14:51:57.987000+00:00",
-        "completed_at": "2026-12-17T14:55:25.336000+00:00",
-        "duration_seconds": 207,
-        "output": "、次回の差分チェックでまた「追加」として出てきます。\n- そのため、確認コマンド（`wiki_diff.py --check`）はこの3本が残っている限り「変更あり」を返します。\n\n**判断したこと：**\n- 処理した10本の内訳は、同じ作業のノート8本と、小さい2本（役割分担と、変更のあったブログ手順ノート）です。\n- 12/16 の各回は合格基準や SL の上限が回ごとに違うので、数字を1つの表にまとめず回ごとに並べました。「現在」には最新の回の結果を置いています。\n\n確定済みのパラメータや統計の全表はページに写さず、元ノートを参照する形にしました。口座番号・IP・実パスは書いていません。",
+        "started_at": "2026-12-17T19:03:20.173000+00:00",
+        "completed_at": "2026-12-17T19:06:50.144000+00:00",
+        "duration_seconds": 210,
+        "output": "ILY.md の秘密情報ルールが SECRET への追加を指示しているので、それに従いました。\n- **Fugu の発表時期**：「4月発表」と「6/22 リリース」の食い違いは、今回のメモで「4月ベータ、6/22 一般提供」と分かりました。食い違いではなく経緯として並べています。\n- **OANDA の口座**：計画書の「OANDA MT5 v1（magic 71001）」は、BestEA 本番と残高が一致します。ただしノートに同じ口座とは書かれていないので、ページでは「同じ口座とみられる」としました。\n- **XM の7本停止**：astra の提案で、ノートの時点では適用されていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797534000000,
+      "next_run": 1797548400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T15:03:20.086000+00:00",
-        "completed_at": "2026-12-17T15:05:25.123000+00:00",
-        "duration_seconds": 125,
-        "output": "iclouddriver/2026-12-18 マーケットウォッチ.md>)を作成し、00:04 JST時点の調査を記録しました。[ECBの0.25ポイント利上げ](https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf)と、前回記録からのUSD/JPYの下落を反映しています。保存内容とLing-finの署名を確認し、指定のDiscord通知も送信しました。\n\nWiki参照: 「FX マーケットウォッチ スキル仕様」。",
+        "started_at": "2026-12-17T19:03:20.200000+00:00",
+        "completed_at": "2026-12-17T19:04:59.604000+00:00",
+        "duration_seconds": 99,
+        "output": "uery1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)、[EUR/USDが1.07181ドル](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)。前回からユーロドルは約19pips反発しましたが、方向判断は両通貨ともNeutralを維持しました。Wiki「FX マーケットウォッチ スキル仕様」も参照しています。\n\n指定の文面を表示名「Ling-fin」でDiscordに送信し、成功を確認しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797534000000,
+      "next_run": 1797541200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T17:03:20.167000+00:00",
-        "completed_at": "2026-12-17T17:05:35.338000+00:00",
-        "duration_seconds": 135,
-        "output": "Documents/iclouddriver/2026-12-18%20口座別実績.md)に保存しました。実ファイルを読み戻し、更新時刻はJST 02:04、末尾の`*longcat*`も確認済みです。\n\n本日推定残高は**1,212,672円**です。DriveのCSV 11件とSQLiteの照合差異は0件、DB整合性チェックは`ok`でした。Discordへ`longcat`名義で完了報告を送信済みです。\n\nレポートには注意点も記載しています。**9口座のCSVが本日未更新**のため、残高は最終取得値を含む推定です。また、SagitariusMicroに決済結果未反映の取引が7件あります。",
+        "started_at": "2026-12-17T19:03:20.202000+00:00",
+        "completed_at": "2026-12-17T19:05:47.197000+00:00",
+        "duration_seconds": 147,
+        "output": "/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md) に保存し、実ファイルとmtimeを確認しました。\n\nDrive CSV 11件とSQLiteの照合は差異なし（A=11、O=6、C=49）、DB整合性も `ok` です。本日推定残高は **1,212,659円**。9口座は本日分の残高データがなく、最終取得値を含む推定です。また、SagitariusMicroに決済結果未取得が7件あり、損益未反映の注記をレポートとDiscordに記載しました。Discordへの完了報告は `longcat` 名義で送信済みです。",
         "inferred_failure": false
       }
     },
