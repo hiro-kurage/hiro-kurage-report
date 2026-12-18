@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:00:20.907714+00:00",
+  "updated_at": "2026-12-18T23:15:19.238886+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797634800000,
+      "next_run": 1797649200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T19:03:22.166000+00:00",
-        "completed_at": "2026-12-18T19:05:26.518000+00:00",
-        "duration_seconds": 124,
-        "output": "[2026-12-19 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19 マーケットウォッチ.md>)のfrontmatter直後に、04:05 JST時点の調査結果を追記しました。判定は**重要な変化なし**で、前回の短期判断を維持しています。元の本文とLing-fin署名を確認し、指定文面をDiscordへ送信しました。\n\nWiki参照: `_wiki/specs/fx-market-watch.md`",
+        "started_at": "2026-12-18T23:03:22.399000+00:00",
+        "completed_at": "2026-12-18T23:05:41.994000+00:00",
+        "duration_seconds": 140,
+        "output": "08:04 JST時点の調査結果を[当日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20マーケットウォッチ.md)のfrontmatter直後に追記し、保存内容を確認しました。前回から**重要な判断変更はありません**。Discordへ指定の文面をLing-fin名義で送信済みです。\n\nWiki参照: `_wiki/specs/fx-market-watch.md`",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797634800000,
+      "next_run": 1797642000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T21:03:22.396000+00:00",
-        "completed_at": "2026-12-18T21:05:55.567000+00:00",
-        "duration_seconds": 153,
-        "output": "~obsidian/Documents/iclouddriver/2026-12-19 口座別実績.md>)。ファイルの実体・更新時刻・署名を読み戻して確認し、Discordにも `longcat` 名義で完了報告を送信しました。\n\nDriveのCSV 11件はPC内の同期CSVとSHA-256がすべて一致。SQLiteとの照合は **A=11、O=17、C=42、差異0**、`integrity_check` は `ok` でした。本日推定残高は **1,212,737円** です。なお、当日CSVがない9口座は最終取得残高を含み、決済結果未取得の取引が7件ある旨をレポートに記載しています。",
+        "started_at": "2026-12-18T23:03:22.421000+00:00",
+        "completed_at": "2026-12-18T23:05:42.044000+00:00",
+        "duration_seconds": 140,
+        "output": "Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20口座別実績.md) に保存しました。実ファイルを読み戻し、mtime（2026-12-19 08:04:42 JST）と`*longcat*`署名を確認しました。\n\nDrive CSV 11件とSQLiteの照合は差異0件、`integrity_check`は`ok`でした。本日推定残高は**1,212,786円**です。未取得扱いの9口座と、決済結果未取得の7件はレポートに記載しています。Discordへlongcat名義で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
