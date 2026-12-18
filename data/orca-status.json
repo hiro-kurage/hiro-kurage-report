@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:00:20.715066+00:00",
+  "updated_at": "2026-12-18T16:15:19.944538+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1797736200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T13:08:03.180000+00:00",
-        "completed_at": "2026-12-18T13:08:55.308000+00:00",
-        "duration_seconds": 52,
-        "output": "金曜15時入りの時間決済ロジック）。\n- **判断**: TAKE。\n  - 共通の検査はOKでした。\n  - V3の擬似建玉はAUDJPY買いだけで、AUD売りとは向きが逆なので、同じ向きの重なりはありません。\n  - v2が同じサインを建てている分は「2重の相方」なので、重なりには数えていません。\n  - Obsidianの12/18分の資料に、AUD・NZDの指標や要人発言の記載はありませんでした。今夜の予定は「不明」と書いています。\n- **実取引**: XM1619363で約定しました（1.20761、ticket 133398993）。\n\n健全性は正常で、口座のEAも異常なしです。",
+        "started_at": "2026-12-18T16:08:06.076000+00:00",
+        "completed_at": "2026-12-18T16:10:06.451000+00:00",
+        "duration_seconds": 120,
+        "output": "0 JST）は発表済みで、USD/JPYは 161.70（00:05 JST、マーケットウォッチ）でした。H4 SMA10/30 は「下」ですが、それだけでは見送りの理由にしません。\n- **重なり:** 擬似建玉に AUDJPY 買い（JPY売）と USD買い1本があります。ただし別ペアで、v2の同じサインは「2重の相方」なので重なりに数えません。この点は理由にも書きました。\n- **注意点:** TP 162.703 は、ブリーフィング（12/18）にある介入警戒帯 162.5〜163.0 に近い位置です。これも理由に書きました。\n\n今回の判断は1件だけで、WAITやSKIPはありません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1797735600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T13:03:06.503000+00:00",
-        "completed_at": "2026-12-18T13:03:42.798000+00:00",
-        "duration_seconds": 36,
-        "output": "KEにしました。\n- **指標**: AUD/NZDの今日・明日の重要指標は検索で見つかりませんでした。RBNZは12/9に3.00%へ利上げ（次回は2/10）、RBAは12/8に4.85%で据え置き。確認できなかった分は「不明」と記録しています。\n- **日記**: `diary.py` は並行の記録のため日記を作らず、要点だけ記録しました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信済み。\n\n本番側の `records/decisions.csv`・`notes.csv` とObsidianのサイン日記は読んでいません。",
+        "started_at": "2026-12-18T16:03:07.657000+00:00",
+        "completed_at": "2026-12-18T16:03:41.305000+00:00",
+        "duration_seconds": 34,
+        "output": "per CHECK.md.\n- **Checks:** the limit check is OK and there is no USDJPY position already open.\n\nThe check now shows no pending candidates. I sent the Discord notice from `bridge69(haiku)` under the 試運転・haiku heading. I did not write a diary entry, since the parallel run only records the key points.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797684000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T13:03:06.259000+00:00",
-        "completed_at": "2026-12-18T13:04:17.320000+00:00",
-        "duration_seconds": 71,
-        "output": "1、TPはなく、22時間後に時間決済されます。\n- **根拠:**\n  - 上限の検査はOKで、不利な動きは+2pipsでした。\n  - H4 SMA10/30は下、日足は200日線の下で、売りと同じ向きです。\n  - 同じ通貨の偏りもありません。\n- **調べきれなかった点:** AUD/NZD固有の指標は資料になく、「不明」と記録しました。ブリーフィングには日銀会合、ECB、BoEの内容がありました。\n- **記録と通知:** サイン日記を更新し、Discordにも送りました。擬似建玉は3本です。\n\n最初の `check.py` の先頭は「本番の記録」「【実取引】」で、健全性も正常でした。",
+        "started_at": "2026-12-18T16:03:07.337000+00:00",
+        "completed_at": "2026-12-18T16:04:21.427000+00:00",
+        "duration_seconds": 74,
+        "output": ":05 JST）はUSDJPYを短期Bullish（暫定）としていました。H4 SMA10/30は下ですが、日足は20・50・200日線の上です。\n- **リスクとして書いたこと:** TPの162.703は、介入警戒とされる162.50〜163.00円の付近にあります。\n- **日記の `--note`:** 要点は、日銀の利上げ・ミシガン確報・マーケットウォッチの内容です。Fedなどの追加イベントは「不明」と書きました。\n\ncheck.py は先頭にサーバー時刻の2026.12.18 18:03も出していました。TAKEの記録時に「新規禁止の時間帯」や「週末で閉場中」のNGは出ていません。",
         "inferred_failure": false
       }
     },
