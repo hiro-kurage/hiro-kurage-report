@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:00:19.598576+00:00",
+  "updated_at": "2026-12-18T07:15:19.674751+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797577200000,
+      "next_run": 1797591600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T03:03:20.836000+00:00",
-        "completed_at": "2026-12-18T03:06:40.089000+00:00",
-        "duration_seconds": 199,
-        "output": "ary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20マーケットウォッチ.md)のfrontmatter直後に、12:05 JST時点の調査結果を追記しました。[日銀の1.50％への利上げ決定](https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)を重要な変化として記録し、末尾にLing-finと署名しています。保存内容を確認し、指定のDiscord通知も送信しました。\n\nWiki参照ページ：`FX マーケットウォッチ スキル仕様`",
+        "started_at": "2026-12-18T07:03:21.244000+00:00",
+        "completed_at": "2026-12-18T07:05:08.557000+00:00",
+        "duration_seconds": 107,
+        "output": "iro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18 マーケットウォッチ.md>) のfrontmatter直後に、**16:04 JSTの調査結果**を追記しました。ドル円は下方向への警戒を維持し、EUR/USDも方向判断は据え置きです。総裁会見の発言内容は確認できていないため、判断変更は保留と記録しました。既存本文とLing-fin署名を確認済みです。\n\nDiscordへ指定の文面をLing-fin名義で送信しました。Wiki参照ページ: 「FX マーケットウォッチ スキル仕様」。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797577200000,
+      "next_run": 1797584400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T05:03:21.013000+00:00",
-        "completed_at": "2026-12-18T05:05:49.934000+00:00",
-        "duration_seconds": 149,
-        "output": "brary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md) に保存しました。\n\n本日推定残高は **1,212,659円** です。DriveのCSV 11件とSQLiteの照合差異は0件で、`integrity_check` も `ok`。レポートの本文・署名・更新時刻を確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\nなお、当日CSV未取得の口座が9件あり、48時間窓外の未取得決済7件は損益に未反映です。この点もレポートと通知に記載しました。",
+        "started_at": "2026-12-18T07:03:21.248000+00:00",
+        "completed_at": "2026-12-18T07:05:59.381000+00:00",
+        "duration_seconds": 158,
+        "output": "6-12-18%20口座別実績.md) に保存しました。frontmatterと`*longcat*`署名を含む実体を読み戻し、mtimeは16:04:51 JSTでした。\n\nDrive原本11件と同期CSVは全件バイト一致。CSVのA=11、O=9、C=46行をSQLiteと照合し、差異は0件、`integrity_check`は`ok`でした。本日推定残高は**1,212,659円**です。\n\n当日更新がない9口座は最終取得残高を含めています。また、決済結果未取得の取引が7件あり、レポートとDiscord通知に注記しました。Discordへの完了報告は`longcat`名義で送信済みです。",
         "inferred_failure": false
       }
     },
