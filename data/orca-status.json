@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:00:18.786780+00:00",
+  "updated_at": "2026-12-18T04:15:19.840971+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797566400000,
+      "next_run": 1797584400000,
       "last_run": {
-        "status": "skipped_missed",
-        "started_at": "2026-12-17T14:46:19.978000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "status": "completed",
+        "started_at": "2026-12-18T04:00:21.035000+00:00",
+        "completed_at": "2026-12-18T04:02:47.455000+00:00",
+        "duration_seconds": 146,
+        "output": "ので未ARMです。\n- **AUDJPY:** 売りを保有継続します。日銀の利上げは円高方向で、ポジションと同じ向きです。\n- **USDJPY:** 見送りました。H4のSMAは上向きですが、SMC構造は12/17にCHoCH downで対立しています。15:30の植田会見も控えています。\n- **status鮮度:** 全4ペアRUNNINGで、中身は06:00（サーバー時刻）でした。冬時間の+7時間でJST 13:00になり、同期遅れはありません。\n\nTrade日記、trade_log.csv、Discordの通知（送信済み・約定確定・「sonnet:EAチェック完了」）は記録しました。",
         "inferred_failure": false
       }
     },
