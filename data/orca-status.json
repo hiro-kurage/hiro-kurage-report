@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:00:19.694654+00:00",
+  "updated_at": "2026-12-18T11:15:20.848814+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797591600000,
+      "next_run": 1797606000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T07:03:21.244000+00:00",
-        "completed_at": "2026-12-18T07:05:08.557000+00:00",
-        "duration_seconds": 107,
-        "output": "iro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18 マーケットウォッチ.md>) のfrontmatter直後に、**16:04 JSTの調査結果**を追記しました。ドル円は下方向への警戒を維持し、EUR/USDも方向判断は据え置きです。総裁会見の発言内容は確認できていないため、判断変更は保留と記録しました。既存本文とLing-fin署名を確認済みです。\n\nDiscordへ指定の文面をLing-fin名義で送信しました。Wiki参照ページ: 「FX マーケットウォッチ スキル仕様」。",
+        "started_at": "2026-12-18T11:03:21.362000+00:00",
+        "completed_at": "2026-12-18T11:05:40.592000+00:00",
+        "duration_seconds": 139,
+        "output": ">)のfrontmatter直後に、20:05 JSTの調査結果を追記しました。参考気配はUSD/JPY **161.427円**、EUR/USD **1.07204ドル**。両通貨とも方向判断は中立を維持し、重要な判断変更はありません。[日銀の当日為替市況](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261218.pdf)も照合しました。\n\n保存内容とLing-fin署名を確認後、指定の文面をDiscordへ送信しました。Wiki参照:「FX マーケットウォッチ スキル仕様」「LLM Wiki 利用ガイド」。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797591600000,
+      "next_run": 1797598800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T09:03:21.311000+00:00",
-        "completed_at": "2026-12-18T09:05:16.783000+00:00",
-        "duration_seconds": 115,
-        "output": "ts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md)へ保存しました。\n\nDriveのCSV 11件と同期版はすべてバイト単位で一致し、SQLiteとの照合差異は0件、`integrity_check` は `ok` でした。保存後の本文と更新時刻（18:04 JST）も確認しています。\n\n本日推定残高は **1,212,655円** です。レポートには9口座の当日CSV未取得と、SagitariusMicroの未反映取引7件も記載しました。Discordへ指定の完了報告を `longcat` 名義で送信済みです。",
+        "started_at": "2026-12-18T11:03:21.368000+00:00",
+        "completed_at": "2026-12-18T11:06:05.776000+00:00",
+        "duration_seconds": 164,
+        "output": "26-12-18%20口座別実績.md) に保存しました。\n\n- 本日推定残高: **1,212,742円**\n- DriveのCSV 11件は同期版とSHA-256が一致。SQLite照合も **A=11、O=10、C=47、差異0**、`integrity_check` は `ok` でした。\n- 保存ファイルを読み戻し、mtime（20:04:56 JST）と末尾の `*longcat*` を確認しました。\n- 9口座は当日CSVがなく、推定残高には最終取得値を含みます。48時間を超えて未取得の決済が7件あります。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
