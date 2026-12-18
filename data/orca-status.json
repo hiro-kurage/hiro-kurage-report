@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:00:19.931986+00:00",
+  "updated_at": "2026-12-18T03:15:20.548699+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797562800000,
+      "next_run": 1797573600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T00:03:16.711000+00:00",
-        "completed_at": "2026-12-18T00:07:46.391000+00:00",
-        "duration_seconds": 270,
-        "output": "`2026-12-18 マーケットウォッチ.md`\n  - `2026-12-18 ブリーフィング.md`\n  - `2026-12-18 本日の AIニュース.md`\n  - `2026-12-18 Trade日記.md`\n- **新規作成:** 0件。各ファイルはDriveに1件ずつあり、重複はありません。\n- **前日付ファイルの削除:** 0件。Driveフォルダに前日付のファイルはありませんでした。\n- **Vaultになく対象外:** `2026-12-18 マーケットウオッチ.md`、`2026-12-18 本日のAIニュース.md`、`2026-12-18 A Iメモ.md`。",
+        "started_at": "2026-12-18T03:02:20.912000+00:00",
+        "completed_at": "2026-12-18T03:05:50.317000+00:00",
+        "duration_seconds": 209,
+        "output": "マーケットウォッチ.md`、`2026-12-18 ブリーフィング.md`、`2026-12-18 本日の AIニュース.md`、`2026-12-18 Trade日記.md`。Driveから読み戻した内容はVaultと一致し、各ファイル1件ずつです。\n- **新規作成：0件**\n- **前日付ファイルの削除：0件** — Driveに2026-12-17付のファイルはありませんでした。\n- **Vaultになく対象外：** `2026-12-18 マーケットウオッチ.md`、`2026-12-18 本日のAIニュース.md`（空白入り表記を同期）、`2026-12-18 A Iメモ.md`",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797562800000,
+      "next_run": 1797577200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-17T23:03:20.638000+00:00",
-        "completed_at": "2026-12-17T23:05:01.693000+00:00",
-        "duration_seconds": 101,
-        "output": "を維持しました。参考気配は[USD/JPY](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)と[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)で確認しています。Wikiでは「FX マーケットウォッチ スキル仕様」を参照しました。\n\n保存内容を読み戻して確認済みです。指定の文面を表示名「Ling-fin」でDiscordへ送信し、成功応答を確認しました。",
+        "started_at": "2026-12-18T03:03:20.836000+00:00",
+        "completed_at": "2026-12-18T03:06:40.089000+00:00",
+        "duration_seconds": 199,
+        "output": "ary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20マーケットウォッチ.md)のfrontmatter直後に、12:05 JST時点の調査結果を追記しました。[日銀の1.50％への利上げ決定](https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)を重要な変化として記録し、末尾にLing-finと署名しています。保存内容を確認し、指定のDiscord通知も送信しました。\n\nWiki参照ページ：`FX マーケットウォッチ スキル仕様`",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797562800000,
+      "next_run": 1797570000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T01:03:20.795000+00:00",
-        "completed_at": "2026-12-18T01:08:58.552000+00:00",
-        "duration_seconds": 338,
-        "output": "e%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md) に保存しました。本日推定残高は **1,212,659円** です。\n\nDriveのCSV 11件はPC内の同期ファイルと全件一致し、取引情報をSQLiteと照合した結果、対象項目の差はありませんでした。SQLiteの整合性も確認済みです。レポートを読み戻し、署名と更新時刻も確認しました。\n\n9口座は本日更新のCSVがなく、レポートでは最終取得残高を表示しています。指定の完了報告をDiscordへ `longcat` 名義で送信しました。",
+        "started_at": "2026-12-18T03:03:20.843000+00:00",
+        "completed_at": "2026-12-18T03:05:38.742000+00:00",
+        "duration_seconds": 138,
+        "output": "ibrary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-18%20口座別実績.md)に保存しました。\n\nDriveのCSV 11件とSQLiteを照合し、A=11・O=7・C=46行の差異は0件、SQLiteの整合性は `ok` でした。保存後に実体・mtime・frontmatter・署名も確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\n本日推定残高は **1,212,659円** です。当日未取得の9口座は最終取得値を含み、48時間窓外の未反映取引が7件あります。",
         "inferred_failure": false
       }
     },
