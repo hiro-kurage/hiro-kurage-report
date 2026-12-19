@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:00:20.844554+00:00",
+  "updated_at": "2026-12-19T11:15:20.515058+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797678000000,
+      "next_run": 1797692400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T07:03:23.221000+00:00",
-        "completed_at": "2026-12-19T07:05:32.283000+00:00",
-        "duration_seconds": 129,
-        "output": "20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JSTの調査結果を追記し、署名と既存記録を確認しました。**重要な判断変更はありません。** 週末のEUR/USD参考表示には食い違いがあるため、現在の取引可能な価格とは扱っていません。\n\n指定の文面をLing-fin名義でDiscordに送信し、成功を確認しました。Wiki参照ページ: `_wiki/AI_GUIDE.md`、`_wiki/specs/fx-market-watch.md`。",
+        "started_at": "2026-12-19T11:03:19.540000+00:00",
+        "completed_at": "2026-12-19T11:04:35.086000+00:00",
+        "duration_seconds": 76,
+        "output": "[当日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20マーケットウォッチ.md)のfrontmatter直後に、**20:04 JST**の調査結果を追記しました。16:05の判断から重要な変化は確認できず、末尾にLing-finと署名しています。保存内容を読み戻して確認した後、指定の文面をLing-fin名義でDiscordへ送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797678000000,
+      "next_run": 1797685200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T09:03:23.221000+00:00",
-        "completed_at": "2026-12-19T09:05:31.712000+00:00",
-        "duration_seconds": 128,
-        "output": "2-19 口座別実績.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19 口座別実績.md>)\n- 実ファイルを読み戻し、`*longcat*` の署名と更新時刻（18:04 JST）を確認しました。\n- SQLite の `integrity_check` は `ok`。Drive CSV にない9口座は最終取得残高を使用し、決済未反映の取引7件がある旨をレポートに記載しています。\n- Discord へ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-19T11:03:19.550000+00:00",
+        "completed_at": "2026-12-19T11:05:51.541000+00:00",
+        "duration_seconds": 152,
+        "output": "hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20口座別実績.md)へ保存しました。\n\nDrive原本と同期CSVは11件すべて一致し、SQLiteとの照合も差異0、`integrity_check` は `ok` でした。推定残高は **1,212,786円** です。9口座は当日更新がなく最終取得残高を含めており、既存の未取得決済7件もレポートに記載しています。保存後の実体・mtime・署名を確認し、Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
