@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:30:21.087257+00:00",
+  "updated_at": "2026-12-19T22:45:19.678617+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -183,13 +183,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797720000000,
+      "next_run": 1797806400000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-18T22:40:22.547000+00:00",
-        "completed_at": "2026-12-18T22:45:16.656000+00:00",
-        "duration_seconds": 294,
-        "output": "/skills/discord-notify/scripts/send_discord.js \"ブリーフィング...) (ctrl+o to expand)\n\n  2026年12月19日（土）の朝ブリーフィング（FX・マクロ特化）を作成し、ファイル実体確認およびDiscord通知（「ブリーフィン\n  グ資料作成完了」）まで完了しました。\n\n• 保存先パス:\n~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19 ブリーフィング.mdmdUsers/hiro/Libr\n\n\n\n\n\n\n\n\n\n\n\n。",
+        "status": "dispatched",
+        "started_at": "2026-12-19T22:40:24.772000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
