@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:00:19.562490+00:00",
+  "updated_at": "2026-12-19T07:15:19.503402+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797663600000,
+      "next_run": 1797678000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T03:03:22.955000+00:00",
-        "completed_at": "2026-12-19T03:04:51.365000+00:00",
-        "duration_seconds": 88,
-        "output": "FinanceのUSD/JPY](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)と[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)は配信時刻を明記し、現在の約定可能価格とは区別しました。\n\n保存内容と既存記録を確認後、指定の文面を表示名「Ling-fin」でDiscordへ送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-19T07:03:23.221000+00:00",
+        "completed_at": "2026-12-19T07:05:32.283000+00:00",
+        "duration_seconds": 129,
+        "output": "20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JSTの調査結果を追記し、署名と既存記録を確認しました。**重要な判断変更はありません。** 週末のEUR/USD参考表示には食い違いがあるため、現在の取引可能な価格とは扱っていません。\n\n指定の文面をLing-fin名義でDiscordに送信し、成功を確認しました。Wiki参照ページ: `_wiki/AI_GUIDE.md`、`_wiki/specs/fx-market-watch.md`。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797663600000,
+      "next_run": 1797670800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T05:03:23.113000+00:00",
-        "completed_at": "2026-12-19T05:05:48.770000+00:00",
-        "duration_seconds": 146,
-        "output": "dian/Documents/iclouddriver/2026-12-19%20口座別実績.md) に保存しました。\n\n- Drive CSV 11件と同期コピーは全件一致。SQLite照合は68行中68行一致、DB整合性は `ok`。\n- 本日推定残高は **1,212,786円**。9口座は当日CSV未取得の最終残高を含み、48時間窓を超えて未取得の決済が7件あります。\n- 保存ファイルの実体、`*longcat*` 署名、mtime（2026-12-19 14:04:48 JST）を確認しました。\n- Discordへ `longcat` 名義で完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-19T07:03:23.294000+00:00",
+        "completed_at": "2026-12-19T07:06:00.548000+00:00",
+        "duration_seconds": 157,
+        "output": "iCloud~md~obsidian/Documents/iclouddriver/2026-12-19%20口座別実績.md) に保存しました。実体を読み戻して署名を確認し、mtime は **2026-12-19 16:05 JST** でした。\n\nDrive原本11件はローカル同期CSVとすべて一致。CSVのA/O/C計68行とSQLiteの照合差異は0件で、DBの `integrity_check` は `ok` です。本日推定残高は **1,212,786円**。9口座は当日CSV未取得、既存の未反映取引が7件あります。指定の完了報告をDiscordへ送信し、成功応答を確認しました。",
         "inferred_failure": false
       }
     },
