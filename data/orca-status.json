@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:00:20.995503+00:00",
+  "updated_at": "2026-12-19T19:15:20.606284+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797706800000,
+      "next_run": 1797793200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T19:03:22.123000+00:00",
-        "completed_at": "2026-12-18T19:06:29.743000+00:00",
-        "duration_seconds": 188,
-        "output": "-orchestration`<br>・`blog-writing-workflow`：モデル分担を「経緯」に並べ、現在は Sol → Grok → Opus → Sarashina<br>・`sakana-fugu`<br>・`sarashina` |\n| 記録のみ | なし |\n| 削除の扱い | なし |\n| 要判断 | なし。クオンツ取引の解説と五十日の計画では、勧める進め方が違います。どちらが正しいかは決めず、両方のページに注記して並べました。 |\n| ページ総数 | 147 |\n| lint | 0件（リンク切れ・どこからもリンクされていないページ・200行超・タグ・秘密情報） |",
+        "started_at": "2026-12-19T19:03:24.317000+00:00",
+        "completed_at": "2026-12-19T19:08:30.301000+00:00",
+        "duration_seconds": 306,
+        "output": "デモの稼働本数が合いません。12/14 の記録では「65本から7本止めて58本」のはずが、12/19 は55本になっています。どこで3本減ったかはノートに書かれていないので、正否は決めずに両方を併記しました |\n| 記録のみ・要判断 | なし |\n| 削除されたノートの扱い | なし（削除されたノートはありませんでした） |\n| ページ総数 | 149 |\n| lint | 全項目0（broken・few・long・orphan・badtag・secret） |\n| 仕上げ | `--commit` で台帳を更新済み。`--check` は終了コード1（次回取り込む変更が残っていない状態） |",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797706800000,
+      "next_run": 1797721200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T15:03:23.861000+00:00",
-        "completed_at": "2026-12-19T15:04:42.519000+00:00",
-        "duration_seconds": 79,
-        "output": "[12月20日のマーケットウォッチ](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20 マーケットウォッチ.md>)を00:04 JST付で作成し、読み戻して確認しました。前回から判断を変える重要な変化は確認できず、週末の参考値と取引可能な気配の違いを記録しています。Discordにも指定の文面をLing-fin名義で送信できました。\n\nWiki参照: 「FX マーケットウォッチ スキル仕様」",
+        "started_at": "2026-12-19T19:03:24.352000+00:00",
+        "completed_at": "2026-12-19T19:04:56.560000+00:00",
+        "duration_seconds": 92,
+        "output": "12月20日 マーケットウォッチ](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20 マーケットウォッチ.md>)のfrontmatter直後に、04:04 JSTの調査結果を追記しました。前回から判断を変える重要な変化は確認できず、週末の参考値と未確認事項を区別して記録しています。既存の記録とLing-finの署名も確認しました。\n\nDiscordへ指定の文面をLing-fin名義で送信済みです。Wikiの「FX マーケットウォッチ スキル仕様」を参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797706800000,
+      "next_run": 1797714000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T17:03:24.092000+00:00",
-        "completed_at": "2026-12-19T17:06:26.333000+00:00",
-        "duration_seconds": 182,
-        "output": "86円**（JPY 1,174,180円 + USD 241.29ドル × 160円）\n- Drive CSV 11件と SQLite の残高11件・取引46行を照合し、差異はありません。SQLite の整合性検査も `ok` でした。\n- 9口座は本日 CSV 未取得で最終取得残高を含みます。48時間窓を超えた未反映ポジションは7件です。\n- レポートの実体、`*longcat*` 署名、mtime（02:05 JST）を確認しました。\n\nDiscord に完了報告を送信しました。最初の通知で残高が未確定の表記になったため、正しい金額 **1,212,786円** を訂正通知でも送りました。",
+        "started_at": "2026-12-19T19:03:24.356000+00:00",
+        "completed_at": "2026-12-19T19:05:49.854000+00:00",
+        "duration_seconds": 145,
+        "output": "実ファイルを読み戻し、`*longcat*`署名とmtime（2026-12-20 04:04 JST）を確認しました。\n- **注意：9口座のCSVは本日未更新**のため、残高合計には最終取得値が含まれます。また、決済結果を取りこぼした7件の損益は未反映です。\n- Discordへ`longcat`名義で完了報告を送信し、成功を確認しました。\n\n[2026-12-20 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20%20口座別実績.md)",
         "inferred_failure": false
       }
     },
