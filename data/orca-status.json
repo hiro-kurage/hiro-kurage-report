@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:00:21.362691+00:00",
+  "updated_at": "2026-12-19T04:15:20.307497+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797652800000,
+      "next_run": 1797670800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T14:00:21.699000+00:00",
-        "completed_at": "2026-12-18T14:00:57.719000+00:00",
-        "duration_seconds": 36,
-        "output": "- **GOLD SELL（0.01lot）:** 保有継続です。`trail_check`の判定はHOLDで、最大順行は+0.89Rと+1R手前のためトレールは未開始です。\n- **AUDJPY SELL（0.01lot）:** 保有継続です。現値104.553で、SL 104.587まで約3pips、含み損は約-0.9Rです。SLは固定のまま受けます。\n\nEURUSDとGOLDの売りでドル高、AUDJPYの売りで円高に偏っています。日銀会合の結果は確認できていません。\n\nTrade日記には23:00分を追記しました。`trade_log.csv`は、決済も新規もないため変更していません。",
+        "started_at": "2026-12-19T04:00:23.020000+00:00",
+        "completed_at": "2026-12-19T04:02:22.087000+00:00",
+        "duration_seconds": 119,
+        "output": "_processed_id` が更新済み）、土曜で休場のため、ポジションは `status.csv` にまだ残っています。執行は市場再開後になる見込みで、月曜の窓開けで価格が動くリスクがあります。含み益は約 +0.4R です。\n- **他の3ペア:** USDJPY、EURUSD、AUDJPY はポジションなしです。休場中のため新規エントリーは見送りました。H1 ヒストリーの更新で追加されたバーは 0 本でした。\n- **trade_log.csv:** GOLD の行は OPEN のままです。決済が確認でき次第、次回のチェックで更新します。\n- **記録:** Trade日記に追記しました。",
         "inferred_failure": false
       }
     },
