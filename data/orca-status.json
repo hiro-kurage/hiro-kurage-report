@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:15:22.075341+00:00",
+  "updated_at": "2026-12-20T19:30:19.761317+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -206,6 +206,166 @@
         "completed_at": "2026-12-20T14:02:55.306000+00:00",
         "duration_seconds": 4,
         "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "20ca0259-9f2c-4ae2-a7d6-af7bd7854733",
+      "name": "bridge69サイン判断・並行記録(haiku)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-03T00:03:07Z",
+        "completed_at": "2026-12-03T00:03:36Z",
+        "duration_seconds": 29,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "d307296b-8922-4698-8ff4-483f0ed4398f",
+      "name": "bridge69サイン判断・本番(sonnet・実取引)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "40 21 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T13:03:08Z",
+        "completed_at": "2026-12-08T13:04:12Z",
+        "duration_seconds": 64,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "8f703505-6d94-4404-8a1c-7ec28c4fe72c",
+      "name": "Obsidian当日ノートをGoogle Driveへ同期",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "0 */3 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-11T12:00:22Z",
+        "completed_at": "2026-12-11T12:02:07Z",
+        "duration_seconds": 105,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "c71a662f-8bf2-4d2b-b0ed-1a1bdfcc290d",
+      "name": "口座別集計",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "0 */2 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T13:00:26Z",
+        "completed_at": "2026-12-08T13:03:06Z",
+        "duration_seconds": 160,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "18ba6397-fe80-46c0-bb48-7e52803e32e1",
+      "name": "口座別週次成績集計",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "30 9 * * 6",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-05T00:30:08Z",
+        "completed_at": "2026-12-05T00:31:03Z",
+        "duration_seconds": 55,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "7dc30a8c-9f0a-44f2-ab9b-78af1d4bbbca",
+      "name": "ブリッジEAチェック(sonnet)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "30 8 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T14:00:31Z",
+        "completed_at": "2026-12-08T14:02:44Z",
+        "duration_seconds": 133,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "9f5533c0-f5df-46e0-b080-7a7f01acc4b4",
+      "name": "残高推移グラフ更新(sonnet)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "0 23 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T14:00:34Z",
+        "completed_at": "2026-12-08T14:01:13Z",
+        "duration_seconds": 39,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "52f70532-6a7a-4858-9e0c-2770689f6c31",
+      "name": "EA-PO推移グラフ更新(sonnet)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "50 23 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T14:50:13Z",
+        "completed_at": "2026-12-08T14:50:55Z",
+        "duration_seconds": 42,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "697b872e-d70b-4fcb-8183-7bc5573dd7ba",
+      "name": "朝のブリーフィング(hermes/longcat)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "40 7 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-08T22:40:10Z",
+        "completed_at": "2026-12-08T22:48:05Z",
+        "duration_seconds": 475,
+        "output": "",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "68bf8647-9742-4535-8536-66d5071b9ccc",
+      "name": "マーケットウオッチ(hermes/ling-fin)",
+      "provider": "multica",
+      "enabled": false,
+      "schedule": "0 */4 * * *",
+      "next_run": null,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-10T11:00:27Z",
+        "completed_at": "2026-12-10T11:02:56Z",
+        "duration_seconds": 149,
+        "output": "",
         "inferred_failure": false
       }
     },
