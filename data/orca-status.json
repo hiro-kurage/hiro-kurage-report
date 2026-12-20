@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:00:20.392496+00:00",
+  "updated_at": "2026-12-20T23:15:22.014317+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797807600000,
+      "next_run": 1797822000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T19:02:52.489000+00:00",
-        "completed_at": "2026-12-20T19:04:43.529000+00:00",
-        "duration_seconds": 111,
-        "output": "r/2026-12-21%20マーケットウォッチ.md:16)の先頭に、04:04 JST時点の調査結果を追記しました。前回記録になかった[ジェッダのガス施設へのドローン攻撃発表](https://www.arabnews.pk/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3010538)を確認しました。為替の週明け反応は未確認のため、通貨ペアの方向判断は維持しています。\n\n既存本文とLing-fin署名を確認し、指定文面を表示名「Ling-fin」でDiscordに送信しました。Wiki参照: 「FX マーケットウォッチ スキル仕様」。",
+        "started_at": "2026-12-20T23:02:52.806000+00:00",
+        "completed_at": "2026-12-20T23:05:54.286000+00:00",
+        "duration_seconds": 181,
+        "output": "nce.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=5d)は161.700円、[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=5d)は1.06760ドルの参考値でした。前回判断を変える重要な変化は確認できず、実口座で約定可能な価格は未確認です。保存内容を読み戻して確認後、指定のDiscord通知は送信成功しました。\n\nWiki参照: `_wiki/index.md`、`_wiki/AI_GUIDE.md`。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797807600000,
+      "next_run": 1797814800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T21:02:52.655000+00:00",
-        "completed_at": "2026-12-20T21:05:21.047000+00:00",
-        "duration_seconds": 148,
-        "output": "ts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md) — 実体を読み戻して確認。mtimeは2026-12-21 06:04 JST、末尾に`*longcat*`があります。\n- 本日推定残高：**1,212,786円**\n- Drive原本11件と同期CSVは全件バイト一致。CSVのA/O/C行とSQLiteの照合差異は0件、DB整合性は`ok`でした。\n- **CSV未取得9口座**と、**決済結果未取得7件**はレポートに注記しています。\n- Discordへ`longcat`名義で完了報告を送信済みです。",
+        "started_at": "2026-12-20T23:02:52.822000+00:00",
+        "completed_at": "2026-12-20T23:05:06.235000+00:00",
+        "duration_seconds": 133,
+        "output": "/iclouddriver/2026-12-21%20口座別実績.md)へ保存しました。\n\n本日推定残高は **1,212,786円**（USDを160円/$で換算）です。Drive原本と同期CSVは11件すべて一致し、SQLiteとのA/O/C照合も差異0件、DB整合性は `ok` でした。保存後にファイル本文とmtime（2026-12-21 08:04 JST）も確認しています。\n\nCSV未取得口座が9件あり、その残高は最終取得値です。SQLiteには決済結果の取りこぼしが7件あります。これらの注意点を含め、指定の内容でDiscordへ `longcat` 名義の完了報告を送信しました。",
         "inferred_failure": false
       }
     },
