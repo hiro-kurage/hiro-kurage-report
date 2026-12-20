@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:30:21.621156+00:00",
+  "updated_at": "2026-12-20T12:45:21.878276+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -39,13 +39,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797770400000,
+      "next_run": 1797856800000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-19T12:42:23.743000+00:00",
-        "completed_at": "2026-12-19T12:42:33.091000+00:00",
-        "duration_seconds": 9,
-        "output": "今回は週末で市場が閉まっていたため、サインの判断も記録もしていません。\n\n- `check.py` の先頭に「本番の記録」と「【実取引】」が出ていることを確認しました。\n- 出力は「週末で閉場中」でした。CHECK.md の手順どおり、日記だけ更新しました（`--note` なし）。\n- 日記は `2026-12-19 サイン日記.md` に書き込まれました。\n- 判断も注文もしていないので、Discordには何も送っていません。",
+        "status": "dispatch_failed",
+        "started_at": "2026-12-20T12:42:50.782000+00:00",
+        "completed_at": "2026-12-20T12:42:55.681000+00:00",
+        "duration_seconds": 5,
+        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
         "inferred_failure": false
       }
     },
