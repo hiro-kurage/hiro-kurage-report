@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:00:21.391435+00:00",
+  "updated_at": "2026-12-20T03:15:21.832211+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -7,13 +7,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797736200000,
+      "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-18T19:08:06.310000+00:00",
-        "completed_at": "2026-12-18T19:08:24.989000+00:00",
-        "duration_seconds": 19,
-        "output": "建玉にAUD買（AUDJPY BUY 73008、建値104.029、現在104.552）があり、同じ通貨の同じ向きで重なるためです。AUDNZD SELL（75005）も保有中なので、逆向きの同時保有にもなります。\n- **v2との関係:** v2が同じサインを建てている件は「2重の相方」として、重なりに数えていません。\n- **確認できなかったこと:** 指標・要人発言は調べられなかったので「不明」と書きました。\n- **再判断:** AUD買が決済されていればTAKEの想定でした。\n\nXM1619363は最大3本でV3の建玉がすでに3本なので、TAKEにしても発注はされない見込みでした。",
+        "started_at": "2026-12-20T03:10:25.229000+00:00",
+        "completed_at": "2026-12-20T03:10:31.989000+00:00",
+        "duration_seconds": 7,
+        "output": "週末で市場が閉まっているため、判断も記録もせず、Discordにも送っていません。\n\n`check3.py` が12/20（日）12:10 JST時点で「週末で閉場中」と出しました。CHECK_V3.mdの手順1に従い、ここで終了しています。",
         "inferred_failure": false
       }
     },
@@ -23,13 +23,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797735600000,
+      "next_run": 1798340400000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-18T19:03:04.766000+00:00",
-        "completed_at": "2026-12-18T19:03:36.789000+00:00",
-        "duration_seconds": 32,
-        "output": "根拠:** H4 SMA10/30は上向き、24時間で+1pips。RSI14は71でやや高め。RBNZは12/9に25bp利上げ（OCR 3.00%）、RBAは4.85%で据え置きのため、金利差はNZD寄りで買いには逆風。AUD・NZDの今日明日の重要指標と発表時刻は検索でも確認できず「不明」と記録しました。上限0.03の範囲内なので見送る理由はないと判断しました。\n\n付け加えると、`diary.py` は並行の記録では日記を作らないので、`--note` の内容は `records/` に要点として残るだけです。Discordは `bridge69(haiku)` の差出人で送っています。",
+        "status": "skipped_precheck",
+        "started_at": "2026-12-20T03:00:25.318000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797735600000,
+      "next_run": 1797746400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T00:02:25.065000+00:00",
-        "completed_at": "2026-12-20T00:03:32.885000+00:00",
-        "duration_seconds": 68,
-        "output": "既存の自動化が依頼内容と一致しており、有効なため新規作成や変更はしていません。\n\n- 間隔：3時間ごと（`0 */3 * * *`）、Asia/Tokyo\n- 対象Vault、Driveフォルダ、対象ファイル名、前日分の削除条件：指定どおり\n- Vaultは読み取り専用、Discord通知とMulticaの更新なし\n- 自動化ID：`87681762-9509-4c0d-8c56-ba3a6edb8d05`\n\n直近のrunは `dispatched` で、完了結果はまだ記録されていません。直前のrunは完了しています。",
+        "started_at": "2026-12-20T03:02:25.277000+00:00",
+        "completed_at": "2026-12-20T03:05:27.935000+00:00",
+        "duration_seconds": 183,
+        "output": "マーケットウォッチ.md`、`2026-12-20 ブリーフィング.md`、`2026-12-20 本日の AIニュース.md`、`2026-12-20 Trade日記.md`\n- 新規作成：0件\n- 前日付ファイルの削除：0件\n- Vaultになかった対象：`2026-12-20 マーケットウオッチ.md`、`2026-12-20 本日のAIニュース.md`、`2026-12-20 A Iメモ.md`\n\nDrive上の5件はVault原本と内容が一致し、フォルダ内に前日付ファイルが残っていないことを確認しました。Orcaの今回のrun表示はまだ `dispatched`（結果記録待ち）です。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797735600000,
+      "next_run": 1797750000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-19T23:03:24.947000+00:00",
-        "completed_at": "2026-12-19T23:04:46.571000+00:00",
-        "duration_seconds": 82,
-        "output": "[本日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20%20マーケットウォッチ.md)のfrontmatter直後に、08:04 JSTの調査結果を追記しました。04:04の記録から判断を変える重要な変化は確認できず、週末のため約定可能価格は未確認です。末尾の「Ling-fin」署名と保存内容を確認し、指定のDiscord通知も送信しました。\n\n参照したWikiページ: `_wiki/specs/fx-market-watch`",
+        "started_at": "2026-12-20T03:03:25.142000+00:00",
+        "completed_at": "2026-12-20T03:05:15.059000+00:00",
+        "duration_seconds": 110,
+        "output": "2:04 JST**の調査結果を追記しました。USD/JPY・EUR/USDの短期判断は据え置きです。[ホルムズ周辺の船舶攻撃拡大に関する報道](https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/)も確認し、週明けの市場反応は未確認と記しました。\n\n署名と既存記録の保持を確認し、指定文面を**Ling-fin名義でDiscordへ送信済み**です。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797735600000,
+      "next_run": 1797742800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T01:02:25.041000+00:00",
-        "completed_at": "2026-12-20T01:03:46.337000+00:00",
-        "duration_seconds": 81,
-        "output": "md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20%20口座別実績.md)\n\n本日推定残高は **1,212,786円** です。保存後にファイル本文とmtimeを確認し、SQLiteの整合性チェックは `ok` でした。Discordへ `longcat` 名義で完了報告を送信済みです。\n\nDrive CSVが当日更新されたのは2口座で、残る9口座は最終取得値を表示しています。SQLiteには未照合取引が7件あり、関連する損益は未反映の可能性があります。",
+        "started_at": "2026-12-20T03:02:25.284000+00:00",
+        "completed_at": "2026-12-20T03:05:05.457000+00:00",
+        "duration_seconds": 160,
+        "output": "ouddriver/2026-12-20%20口座別実績.md) に保存しました。\n\n- Drive CSV 11件と同期ファイルは全件一致。A=11、O=15、C=30行をSQLiteと照合し、差異なし。`integrity_check: ok`\n- 本日推定残高は **1,212,786円**。\n- 9口座は本日CSV未取得のため、最終取得残高を合算しています。既存の未照合決済7件もレポートに記載しました。\n- 保存したファイルを読み戻し、frontmatter・`*longcat*`署名・mtimeを確認しました。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
