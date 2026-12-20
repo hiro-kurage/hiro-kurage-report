@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:00:20.258957+00:00",
+  "updated_at": "2026-12-20T09:15:19.009216+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797757200000,
+      "next_run": 1797768000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T06:02:25.714000+00:00",
-        "completed_at": "2026-12-20T06:03:44.024000+00:00",
-        "duration_seconds": 78,
-        "output": "すでに要件どおりの自動化が有効です。Asia/Tokyoで3時間ごと、実行先は `/Users/hiro/Orca` のローカル環境です。設定は変更せず、重複登録もしていません。\n\n**2026-12-20 JST の状況:** 第70回実行は `dispatched` で、結果はまだ記録されていません。同期ファイル名や件数、前日分の削除件数は、完了結果を確認できるまで未確認です。",
+        "started_at": "2026-12-20T09:02:25.817000+00:00",
+        "completed_at": "2026-12-20T09:04:23.880000+00:00",
+        "duration_seconds": 118,
+        "output": "2-20 マーケットウォッチ.md`、`2026-12-20 ブリーフィング.md`、`2026-12-20 本日の AIニュース.md`、`2026-12-20 Trade日記.md`\n- 新規作成：0件。Drive上の5件はそれぞれ1件で、Vault原本とMD5が一致しました。\n- 前日付ファイルの削除：0件。DailyNotesフォルダに前日付ファイルは残っていません。\n- Vaultになく対象外：`2026-12-20 マーケットウオッチ.md`、`2026-12-20 本日のAIニュース.md`、`2026-12-20 A Iメモ.md`\n\nVault側のファイルは読み取りのみです。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797757200000,
+      "next_run": 1797775200000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-20T04:00:25.428000+00:00",
-        "completed_at": "2026-12-20T04:00:55.781000+00:00",
-        "duration_seconds": 30,
-        "output": "（peak 3627.42）で、トレール水準は3645.18、現在値3657.47（+0.42R）です。\n  - 18:00に送信済みのCLOSE指示(id=1797678007)は休場のため未執行です。月曜オープンで執行される見込みなので、再送していません。\n  - 月曜の最初のチェックで執行状況を確認し、未執行なら再判定します。\n- **他3ペア（USDJPY・EURUSD・AUDJPY）:** ポジションなしです。\n- **記録:** 2026-12-20 Trade日記に13:00の追記をしました。`trade_log.csv` は新規エントリー・決済の変化がないため更新していません。",
+        "status": "dispatch_failed",
+        "started_at": "2026-12-20T09:00:25.986000+00:00",
+        "completed_at": "2026-12-20T09:00:31.206000+00:00",
+        "duration_seconds": 5,
+        "output": "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n❯\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← for agents",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797757200000,
+      "next_run": 1797764400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T07:02:25.855000+00:00",
-        "completed_at": "2026-12-20T07:02:36.747000+00:00",
-        "duration_seconds": 11,
-        "output": "s://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/\nusage to purchase more credits or try again at 5:02 PM.\n› Ask Codex to do anything\n  GPT-6-Luna high · ~/Documents/cloude/AccountReport · 目的 口座別EA別に残高、収益を集計する。 Googleドライブに\n  accountreportのフォルダのなかにあるファ…\n  ← for agents · ? for shortcuts",
+        "started_at": "2026-12-20T09:02:25.824000+00:00",
+        "completed_at": "2026-12-20T09:04:48.896000+00:00",
+        "duration_seconds": 143,
+        "output": "212,786円**\n- 保存先: [2026-12-20 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20%20口座別実績.md)\n- Drive CSV 11件とSQLiteの照合: **差異0**（A=11、O=15、C=29）、`integrity_check=ok`\n- 保存後の実体・mtimeを確認済み（18:03:53 JST）\n- 注記: 9口座は当日CSV未取得のため最終取得残高を含み、決済結果未取得の7件は損益未反映です。",
         "inferred_failure": false
       }
     },
