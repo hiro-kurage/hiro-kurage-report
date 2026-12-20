@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:00:23.286351+00:00",
+  "updated_at": "2026-12-20T18:15:20.590687+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797789600000,
+      "next_run": 1797800400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T15:04:03.389000+00:00",
-        "completed_at": "2026-12-20T15:04:57.522000+00:00",
-        "duration_seconds": 54,
-        "output": "既存のOrca自動化を確認しました。すでに有効で、指定のVault・DailyNotesフォルダ・対象ファイル・削除条件が登録されています。Asia/Tokyoで3時間ごと（`0 */3 * * *`）にローカル実行される設定です。重複登録はしていません。",
+        "started_at": "2026-12-20T18:02:52.326000+00:00",
+        "completed_at": "2026-12-20T18:02:58.101000+00:00",
+        "duration_seconds": 6,
+        "output": "e limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/\nusage to purchase more credits or try again at 3:30 AM.\n› Ask Codex to do anything\n  GPT-6-Luna high · ~/Orca · 3時間ごとに、Asia/Tokyoの当日の日付を使ってObsidian VaultからGoogle Driveへ同期す…\n  ← for agents · ? for shortcuts",
         "inferred_failure": false
       }
     },
