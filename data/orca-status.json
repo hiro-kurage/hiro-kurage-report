@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:30:19.792943+00:00",
+  "updated_at": "2026-12-20T22:45:19.503805+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -183,13 +183,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797806400000,
+      "next_run": 1797892800000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-19T22:40:24.772000+00:00",
-        "completed_at": "2026-12-19T22:46:32.840000+00:00",
-        "duration_seconds": 368,
-        "output": "リーフィング.md)\n● Ran (node /Users/hiro/.claude/skills/discord-notify/scripts/send_discord.js \"ブリーフィング...) (ctrl+o to expand)\n\n  2026年12月20日（日）分の朝ブリーフィング（FX・市場特化）を作成・検証し、Discord通知まで完了しました。\n\n  • 保存先: ~~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-20 ブリーフィング.md\n\n\n\n\n\n\n\n\n\n\n信済み。",
+        "status": "dispatched",
+        "started_at": "2026-12-20T22:40:52.767000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
