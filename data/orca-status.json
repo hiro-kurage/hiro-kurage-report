@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:30:19.331666+00:00",
+  "updated_at": "2026-12-20T23:45:19.968743+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -103,13 +103,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797809400000,
+      "next_run": 1797895800000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-19T23:33:24.940000+00:00",
-        "completed_at": "2026-12-19T23:33:50.840000+00:00",
-        "duration_seconds": 26,
-        "output": "行は+1.03Rで、現在値3657.47（+0.42R）がトレール水準3645.18を割っています。昨日18:00に送ったCLOSE指示（id=1797678007）は休場のため未執行で、ポジションはまだ残っています。指示は再送せず、月曜オープン後のチェックで執行を確認し、未執行なら再送します。\n- **他の3ペア:** ポジションはありません。\n- **日記:** `2026-12-20 Trade日記.md` を新規作成して追記しました。日記のfrontmatterは先頭に書いてあります。\n\n`trade_log.csv` は更新していません。新規エントリーも決済の検知もなかったためです。",
+        "status": "dispatch_failed",
+        "started_at": "2026-12-20T23:33:52.916000+00:00",
+        "completed_at": "2026-12-20T23:33:56.601000+00:00",
+        "duration_seconds": 4,
+        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
         "inferred_failure": false
       }
     },
