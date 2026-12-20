@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:45:20.409935+00:00",
+  "updated_at": "2026-12-20T15:00:28.223333+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -55,13 +55,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797778200000,
+      "next_run": 1797864600000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-19T14:53:23.798000+00:00",
-        "completed_at": "2026-12-19T14:53:46.420000+00:00",
-        "duration_seconds": 23,
-        "output": "ミットの内容から補完しました。補完できたのは56件中21件です。\n- **名前が空のEA:** 残り35件は、前回コミットでも名前が null でした。SagitariusMicro（1619363）の25件と、口座900382850の10件です。EA一覧にもこれらのマジックNoは載っていないので、名前は入っていません。名前を付けるなら、EA一覧への追記が必要です。\n- **プッシュ:** コミット `970325b5` を `main` にプッシュしました。\n\n確認URL: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html",
+        "status": "dispatch_failed",
+        "started_at": "2026-12-20T14:53:51.192000+00:00",
+        "completed_at": "2026-12-20T14:53:56.241000+00:00",
+        "duration_seconds": 5,
+        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
         "inferred_failure": false
       }
     },
