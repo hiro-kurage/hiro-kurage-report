@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:00:22.501568+00:00",
+  "updated_at": "2026-12-20T14:15:22.299839+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797775200000,
+      "next_run": 1797825600000,
       "last_run": {
         "status": "dispatch_failed",
-        "started_at": "2026-12-20T09:00:25.986000+00:00",
-        "completed_at": "2026-12-20T09:00:31.206000+00:00",
-        "duration_seconds": 5,
-        "output": "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n❯\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← for agents",
+        "started_at": "2026-12-20T14:00:51.005000+00:00",
+        "completed_at": "2026-12-20T14:00:57.036000+00:00",
+        "duration_seconds": 6,
+        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
         "inferred_failure": false
       }
     },
@@ -199,13 +199,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797775200000,
+      "next_run": 1797861600000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-19T14:02:23.832000+00:00",
-        "completed_at": "2026-12-19T14:02:36.541000+00:00",
-        "duration_seconds": 13,
-        "output": "円）\n- **対象口座:** 11口座。そのうち7口座はVPS停止中で、グラフ下に「停止中」と表示されます。停止中の口座は、最終取得値のまま合計に含まれています。\n\n注意点が1つあります。VPS以外でデータが古い口座が2つあります。GWJPNstandardとRKTNstandardで、どちらも最終データが12/02です。この2口座の残高も最終取得値のまま合計に入っています。\n\n月初から-5.27%になっています。12/3に約6.8万円（1,282,595円→1,214,857円）減った影響が大きく、この日の減少は上の2口座のデータが止まった時期と重なります。減少の原因までは確認していません。",
+        "status": "dispatch_failed",
+        "started_at": "2026-12-20T14:02:51.016000+00:00",
+        "completed_at": "2026-12-20T14:02:55.306000+00:00",
+        "duration_seconds": 4,
+        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
         "inferred_failure": false
       }
     },
