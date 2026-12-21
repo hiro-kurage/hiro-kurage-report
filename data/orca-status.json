@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:00:21.712669+00:00",
+  "updated_at": "2026-12-21T23:15:20.550605+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797894000000,
+      "next_run": 1797908400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T19:02:55.346000+00:00",
-        "completed_at": "2026-12-21T19:05:04.133000+00:00",
-        "duration_seconds": 129,
-        "output": "ps://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)と[欧州委員会の消費者信頼感速報](https://economy-finance.ec.europa.eu/document/download/e5a73381-87b3-463f-8502-11a8c2f67171_en?filename=Flash_consumer_2026_12_en.pdf)です。Wikiでは「FX マーケットウォッチ スキル仕様」を参照しました。指定の文面・表示名によるDiscord通知も送信成功を確認しました。",
+        "started_at": "2026-12-21T23:02:55.789000+00:00",
+        "completed_at": "2026-12-21T23:04:38.997000+00:00",
+        "duration_seconds": 103,
+        "output": "chart/USDJPY=X?interval=1m&range=1d)はUSD/JPYが161.684円、[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)が1.07050ドル。前回判断を変える材料は確認できず、**NO MATERIAL CHANGE**と記録しています。\n\n既存の記録とLing-finの署名を読み戻して確認し、指定のDiscord通知も送信しました。Wikiの参照ページは `_wiki/specs/fx-market-watch.md` です。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797894000000,
+      "next_run": 1797901200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T21:02:55.459000+00:00",
-        "completed_at": "2026-12-21T21:05:25.851000+00:00",
-        "duration_seconds": 150,
-        "output": "/Documents/iclouddriver/2026-12-22%20口座別実績.md) に保存しました。\n\n- 本日推定残高: **1,213,235円**\n- Drive原本と同期CSV: 11件すべてSHA-256一致\n- SQLite照合: A=11、O=17、C=37、差異0、`integrity_check=ok`\n- 保存後の読み戻しと更新時刻を確認（2026-12-22 06:04 JST）\n- 注意: 本日CSV未取得の口座が9口座あり、最終取得残高を合計に含めています。決済結果の未取得は7件です。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-21T23:02:55.855000+00:00",
+        "completed_at": "2026-12-21T23:05:02.302000+00:00",
+        "duration_seconds": 126,
+        "output": "ents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22 口座別実績.md>)に保存しました。\n\nDrive原本11件は同期CSVとすべて一致し、CSVとSQLiteの照合も差異0（A=11、O=17、C=37）、integrity checkは `ok` でした。保存ファイルの内容とmtimeも確認済みです。\n\n本日推定残高は **1,213,235円**。9口座は本日CSV未取得で最終取得残高を使用し、missing取引7件は損益未反映としてレポートに記載しました。Discordへ `longcat` 名義で完了報告を送信済みです。",
         "inferred_failure": false
       }
     },
