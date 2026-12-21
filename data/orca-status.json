@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:00:23.653203+00:00",
+  "updated_at": "2026-12-21T03:15:21.086100+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T01:08:06.246000+00:00",
-        "completed_at": "2026-12-21T01:08:27.635000+00:00",
-        "duration_seconds": 21,
-        "output": "録し、Discordにも送信済みです。\n\n- **健全性とEA:** 異常なし。口座は XM1619363 のみで、モードは on、EAも正常でした。\n- **見送りの理由:** 擬似建玉にAUD買い(73008 AUDJPY 買い)とNZD売りがすでにあり、同じ通貨の同じ向きが重なります。v2の同じサインは「2重の相方」なので重なりには数えていません。\n- **補足:** 10:15 JSTに中国LPRがあり、豪ドルに響く可能性があります。H4のRSI14は69でした。\n- **再判断の条件:** AUD買い・NZD売りの建玉が外れれば、TAKEにしていました。\n- **実取引:** なし。",
+        "started_at": "2026-12-21T03:08:06.107000+00:00",
+        "completed_at": "2026-12-21T03:08:26.173000+00:00",
+        "duration_seconds": 20,
+        "output": "AKEする条件:** 73008が決済されて重なりが消えたら、TAKEにします。\n- **v2との関係:** v2が同じサインを建てていますが、「2重の相方」なので重なりには数えていません。\n- **補足の事実:** H4 SMA10/30は上で、RSI14は77です。\n- **指標の確認:** Obsidianのブリーフィングとマーケットウォッチを読みましたが、AUD・AUDJPY固有の指標は見当たりませんでした。豪州の指標は不明と記録しています。\n- **健全性・口座:** 異常なしです。XM1619363のEAは正常でした。\n- **発注:** TAKEがなかったため、発注はありません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T01:03:08.710000+00:00",
-        "completed_at": "2026-12-21T01:03:36.758000+00:00",
-        "duration_seconds": 28,
-        "output": "（豪RBA議事要旨は12/22 09:30で約23時間後、NZの指標はブリーフィングの予定表に見当たりません）。上限は問題なし、2026年のPFは1.36です。\n- **注意点**: 同じロジックの建玉が1本あり（5回分割の2本目）、AUD買いも重なります。分割の設計どおりとして許容しました。\n- **記録**: `decide.py` でTAKE（0.03、1.20683）を記録し、`diary.py` で要点を記録しました（並行の記録なので日記ファイルは作りません）。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。",
+        "started_at": "2026-12-21T03:03:10.853000+00:00",
+        "completed_at": "2026-12-21T03:03:40.729000+00:00",
+        "duration_seconds": 30,
+        "output": "on oil at the 08:00 JST open is still unconfirmed in those notes, and I did not search for it.\n- **Diary:** diary.py did not write a diary for the parallel run. It saved the market note only, as the CHECK.md procedure specifies.\n- **Discord:** sent as `bridge69(haiku)` with the heading 【試運転・haiku】.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797856800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T01:03:08.405000+00:00",
-        "completed_at": "2026-12-21T01:04:25.073000+00:00",
-        "duration_seconds": 77,
-        "output": "です。\n- 上限の検査は OK でした。\n- AUD・NZD の重要指標は、直近2時間にありません。次は RBA 議事要旨で、12/22 09:30 JST です。\n- H4 SMA10/30 は上向きです。日足は終値が20日線・50日線・200日線の下にありますが、見送りの理由にはしませんでした。\n- ロジックの建値からの不利な動きは +1pips でした。\n- AUD 買いが2本に増えますが、上限の内側です。\n\nAUD・NZD に絞った当日の指標や発言は、確認できませんでした。日記にも「不明」と書いています。\n\n日記は更新し、Discord にも送信しました。擬似建玉は 5本になりました。",
+        "started_at": "2026-12-21T03:03:10.470000+00:00",
+        "completed_at": "2026-12-21T03:04:35.361000+00:00",
+        "duration_seconds": 85,
+        "output": "SI14は77です。日足は20・50・200日線の下で、不利な動きは+6pips（SL幅の6%）です。上限の検査はOKで、2026年のPFは1.56です。日足が逆向きでも、順張りロジックなので見送りの理由にしませんでした。\n- **指標・ニュース:** 中国LPRは10:15に発表済みです。AUDの次の材料はRBA議事要旨（12/22 09:30）で、2時間以上先です。\n- **AUD買いの重なり:** AUD買いは既に3本ありました。ただ、AUDJPY買い73008はTPまで約1.5pipsで、まもなく決済される見込みです。\n\nサイン日記は更新しました。Discordにも結果を送っています。",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797822000000,
+      "next_run": 1797832800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T00:02:52.933000+00:00",
-        "completed_at": "2026-12-21T00:04:03.661000+00:00",
-        "duration_seconds": 71,
-        "output": "確認しました。既存の自動化が依頼どおり有効です。\n\n- 3時間ごと（`0 */3 * * *`）、Asia/Tokyo\n- ローカルOrcaで実行\n- Vaultの読み取り専用、Drive側の同名更新・重複防止・前日分削除、結果を最終返答に記録する設定\n\n既存設定をそのまま使うため、重複作成や変更はしていません。今回の確認では同期自体は実行していません。",
+        "started_at": "2026-12-21T03:02:53.154000+00:00",
+        "completed_at": "2026-12-21T03:06:36.615000+00:00",
+        "duration_seconds": 223,
+        "output": "- 更新: `2026-12-21.md`、`2026-12-21 マーケットウォッチ.md`、`2026-12-21 ブリーフィング.md`、`2026-12-21 本日の AIニュース.md`、`2026-12-21 Trade日記.md`（計5件）\n- 前日付ファイルの削除: 0件（フォルダ内に残存なし）\n- Vaultになかった対象: `2026-12-21 A Iメモ.md`\n- 重複: なし\n\n3時間ごとのAsia/Tokyo設定は既に有効なため、重複登録していません。確認時点では直近runの状態表示は `dispatched` でしたが、Driveの同期内容は個別に照合済みです。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797822000000,
+      "next_run": 1797836400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T23:02:52.806000+00:00",
-        "completed_at": "2026-12-20T23:05:54.286000+00:00",
-        "duration_seconds": 181,
-        "output": "nce.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=5d)は161.700円、[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=5d)は1.06760ドルの参考値でした。前回判断を変える重要な変化は確認できず、実口座で約定可能な価格は未確認です。保存内容を読み戻して確認後、指定のDiscord通知は送信成功しました。\n\nWiki参照: `_wiki/index.md`、`_wiki/AI_GUIDE.md`。",
+        "started_at": "2026-12-21T03:02:53.225000+00:00",
+        "completed_at": "2026-12-21T03:05:48.225000+00:00",
+        "duration_seconds": 175,
+        "output": "21 マーケットウォッチ.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20マーケットウォッチ.md) のfrontmatter直後に、12:05 JST時点の調査結果をLing-finの署名付きで追記しました。USD/JPY・EUR/USDとも前回の方向判断を維持し、取得できた相場と未確認の約定条件を区別して記録しています。既存本文の保持を確認し、指定のDiscord通知も送信しました。\n\nWiki参照: 「FX マーケットウォッチ スキル仕様」。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797822000000,
+      "next_run": 1797829200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T01:02:53.070000+00:00",
-        "completed_at": "2026-12-21T01:04:26.875000+00:00",
-        "duration_seconds": 94,
-        "output": "ry/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md) を読み戻し、mtimeと署名を確認しました。\n- DriveのCSV 11件を現行データとして取り込み、同期コピーとの内容一致を確認しました。SQLiteの整合性チェックは `ok` です。\n- 本日推定残高は **1,212,648円**。9口座は本日のCSV未取得で最終残高を表示しています。48時間窓外の `missing` 取引が7件あります。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-21T03:02:53.243000+00:00",
+        "completed_at": "2026-12-21T03:05:41.526000+00:00",
+        "duration_seconds": 168,
+        "output": "した。\n\n- 本日推定残高：**1,212,658円**\n- Drive原本と同期CSV：11件すべて一致。CSVとSQLiteの照合差異0件、SQLite整合性 `ok`\n- 当日CSV未取得：9口座。推定残高には各口座の最終取得値を含みます\n- 決済未取得：SagitariusMicroで7件\n\n保存先：[2026-12-21 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)。保存後に実体と更新時刻を確認済みです。",
         "inferred_failure": false
       }
     },
