@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:00:22.653596+00:00",
+  "updated_at": "2026-12-21T11:15:20.481784+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797850800000,
+      "next_run": 1797865200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T07:02:53.654000+00:00",
-        "completed_at": "2026-12-21T07:04:53.714000+00:00",
-        "duration_seconds": 120,
-        "output": "[本日のマーケットウォッチ](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21 マーケットウォッチ.md>)の先頭に、16:04 JST時点の調査結果を追記しました。前回判断から**重要な変化は確認されず**、Ling-finの署名を入れています。指定文面のDiscord通知も送信済みです。\n\n参照したWikiページ: `_wiki/specs/fx-market-watch`",
+        "started_at": "2026-12-21T11:02:54.237000+00:00",
+        "completed_at": "2026-12-21T11:05:13.456000+00:00",
+        "duration_seconds": 139,
+        "output": "0:04 JST**の調査結果を追記し、保存内容を確認しました。\n\n[参考気配](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)ではドル円161.508円、[ユーロドル](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)1.07070ドル。短期的にドル安へ動きましたが、前回の方向判断は維持しました。\n\n指定の文面を表示名「Ling-fin」でDiscordに送信済みです。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797850800000,
+      "next_run": 1797858000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T09:02:54.045000+00:00",
-        "completed_at": "2026-12-21T09:05:53.707000+00:00",
-        "duration_seconds": 180,
-        "output": ")に保存しました。\n\n- Drive原本11件とPC内同期CSVは全件SHA-256一致。CSVとSQLiteの照合は **差異0**、SQLite整合性は`ok`でした。\n- 本日推定残高は **1,213,522円**。レポート末尾の`*longcat*`、frontmatter、保存実体を確認しました（mtime: 2026-12-21 18:04:54 JST）。\n- 9口座は本日のCSV未取得のため、残高合計には最終取得値を含みます。決済結果の未取得ポジション7件もレポートに記載しています。\n- Discordへ`longcat`名義で完了報告を送信しました。成功応答を確認済みです。",
+        "started_at": "2026-12-21T11:02:54.261000+00:00",
+        "completed_at": "2026-12-21T11:05:07.046000+00:00",
+        "duration_seconds": 133,
+        "output": "ments/iclouddriver/2026-12-21%20口座別実績.md)へ保存しました。\n\nDrive原本と同期CSVは11件すべて一致し、A=11、O=18、C=33行をSQLiteと照合して差異0件、DB整合性は`ok`でした。保存後にファイルの実体、署名、mtimeも確認済みです。\n\n本日推定残高は**1,213,522円**です。内訳はJPY 1,174,916円とUSD 241.29ドル（160円換算）。当日CSV未取得の9口座は最終取得残高を含み、48時間窓外の未反映取引が7件あります。これらの注意点を含め、Discordへ`longcat`名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
