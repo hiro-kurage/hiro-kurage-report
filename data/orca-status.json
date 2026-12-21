@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:00:21.682565+00:00",
+  "updated_at": "2026-12-21T06:15:19.825488+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T05:08:06.300000+00:00",
-        "completed_at": "2026-12-21T05:10:37.440000+00:00",
-        "duration_seconds": 151,
-        "output": "GBPJPY買い（77001）のTAKE記録がまだ終わっていません。`decide3.py` が120秒を超えてバックグラウンドで動いている状態で、今は出力を待っています。口座ごとの「実取引:」の行が出たら、それをそのままDiscordに送ります。",
+        "started_at": "2026-12-21T06:08:07.083000+00:00",
+        "completed_at": "2026-12-21T06:08:23.101000+00:00",
+        "duration_seconds": 16,
+        "output": "、同じ銘柄・同じ向きの重なりはSKIPの理由になります。\n- **v2の分:** v2が同じサインを建てている分は重なりに数えていません。重なりと判断したのは、V3内の別ロジック71001です。\n- **相場:** H4 SMA10/30は下、RSI14は45、日足は20・50・200日線の上、ATR14は14pipsです。\n- **指標:** 重要指標は確認しておらず、記録には「不明」と書きました。\n- **再判断の条件:** 71001が決済されて重なりが解消すれば、TAKEにしていました。\n- **健全性:** 異常はなく、口座XM1619363のEAも正常でした。\n\n発注はありません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T05:03:11.208000+00:00",
-        "completed_at": "2026-12-21T05:03:50.343000+00:00",
-        "duration_seconds": 39,
-        "output": "行の記録なので「実取引」の行は出ていません。`diary.py` は並行の記録のため日記は作られず、要点だけ記録されました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信済みです。\n\n手順上の注意が1点あります。CHECK.mdでは本番側の `records/decisions.csv`・`records/notes.csv` と「サイン日記」を読まないことになっていますが、確認のためサイン日記の冒頭を一度読んでしまいました。判断には使っていません（相場の情報はブリーフィングとマーケットウォッチ、Webの検索から得ています）。",
+        "started_at": "2026-12-21T06:03:13.615000+00:00",
+        "completed_at": "2026-12-21T06:03:51.489000+00:00",
+        "duration_seconds": 38,
+        "output": "itten for the parallel record, so `diary.py` only logged the summary. I posted to Discord as `bridge69(haiku)` with the header 【試運転・haiku】.\n\nI read today's Obsidian briefing and market watch notes for the market context. I did not read the production decision records or today's サイン日記, as instructed.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797856800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T05:03:10.750000+00:00",
-        "completed_at": "2026-12-21T05:04:17.353000+00:00",
-        "duration_seconds": 67,
-        "output": "EA も正常でした。\n- **TAKEの理由**: GBPJPY に2時間以内の重要指標はありません。英Q3 GDP確定値は12/22 16:00 JST、日銀1.50%の適用開始は既知の材料です。上限の検査はOKで、サインからの不利な動きは0pipsでした。\n- **懸念点**: H4・日足は下向きで買いとは逆でした。JPY売りの建玉は USDJPY と AUDJPY の2本あり、今回で3本目になります。USDJPY が162円に近づくと介入警戒も出ます。いずれも見送りの理由にはしていません。\n- **記録と通知**: サイン日記を更新し、Discord にも送りました。擬似建玉は7本です。",
+        "started_at": "2026-12-21T06:03:13.115000+00:00",
+        "completed_at": "2026-12-21T06:04:05.044000+00:00",
+        "duration_seconds": 52,
+        "output": "k.py` の先頭は「本番の記録」と「【実取引】」でした。健全性は正常です。\n- **判断の根拠:**\n  - 上限の検査はOKでした。\n  - 米日とも2時間以内の重要指標はありません。次は12/23 22:30の米PCEとGDP確定値です。\n  - 日足は20日線・50日線・200日線の上です。H4のSMA10/30は下で、RSI14は45です。\n  - 162円に近づくと介入警戒が出ますが、SLが40pipsなので許容しました。\n- **記録:** サイン日記（Obsidian）を更新しました。\n- **Discord:** 判断内容を送信済みです。\n\n未判断の候補はこの1件だけでした。",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797832800000,
+      "next_run": 1797843600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T03:02:53.154000+00:00",
-        "completed_at": "2026-12-21T03:06:36.615000+00:00",
-        "duration_seconds": 223,
-        "output": "- 更新: `2026-12-21.md`、`2026-12-21 マーケットウォッチ.md`、`2026-12-21 ブリーフィング.md`、`2026-12-21 本日の AIニュース.md`、`2026-12-21 Trade日記.md`（計5件）\n- 前日付ファイルの削除: 0件（フォルダ内に残存なし）\n- Vaultになかった対象: `2026-12-21 A Iメモ.md`\n- 重複: なし\n\n3時間ごとのAsia/Tokyo設定は既に有効なため、重複登録していません。確認時点では直近runの状態表示は `dispatched` でしたが、Driveの同期内容は個別に照合済みです。",
+        "started_at": "2026-12-21T06:02:53.571000+00:00",
+        "completed_at": "2026-12-21T06:03:55.585000+00:00",
+        "duration_seconds": 62,
+        "output": "定期同期はすでに設定済みでした。新しい自動化は作成していません。\n\n- 有効、Orcaローカル実行、Asia/Tokyo、3時間ごと（`0 */3 * * *`）\n- 指定されたVault・Driveフォルダ・対象ファイル・削除条件も登録済み\n- 次回予定は **2026-12-21 18:00 JST**\n- 直近の実行は `dispatched` で、完了結果はまだ確認できません",
         "inferred_failure": false
       }
     },
