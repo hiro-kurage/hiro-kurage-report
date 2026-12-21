@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:30:20.172233+00:00",
+  "updated_at": "2026-12-21T22:45:20.197507+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -183,13 +183,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797892800000,
+      "next_run": 1797979200000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-20T22:40:52.767000+00:00",
-        "completed_at": "2026-12-20T22:46:27.592000+00:00",
-        "duration_seconds": 335,
-        "output": "2円接近での為替介入警戒が続く。\n  - 12月20日にイラン革命防衛隊がホルムズ海峡でのタンカー2隻の機雷爆発・炎上（週末計4隻以上）を発表。08:00 JSTの原油先物オープンでの急騰・上窓に最大警戒。\n  - EUR/USDは **1.0676**（21日07:42 JST現在値）と上値が重く、米10年債利回り **4.98%**（18日終値）と欧州エネルギー高が重石。\n  - クリスマス短縮週の本日10:15 JSTに中国PBOC LPR、24:00 JSTにユーロ圏消費者信頼感速報値、週最大の山場として23日米11月PCE・Q3 GDP確定値、24日東京CPI・植田総裁講演が控える。",
+        "status": "dispatched",
+        "started_at": "2026-12-21T22:40:55.532000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
