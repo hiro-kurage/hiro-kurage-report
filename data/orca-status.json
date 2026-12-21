@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:00:22.878141+00:00",
+  "updated_at": "2026-12-21T21:15:21.753989+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797886800000,
+      "next_run": 1797897600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T18:02:55.021000+00:00",
-        "completed_at": "2026-12-21T18:07:45.490000+00:00",
-        "duration_seconds": 290,
-        "output": "veフォルダを全件確認し、該当なし）\n- **Vaultになく対象外：7表記** — `Daily Notes/2026-12-22.md`、`2026-12-22 マーケットウオッチ.md`、`2026-12-22 ブリーフィング.md`、`2026-12-22 本日のAIニュース.md`、`2026-12-22 本日の AIニュース.md`、`2026-12-22 Trade日記.md`、`2026-12-22 A Iメモ.md`\n\nOrcaのrun 83は確認時点で `dispatched` のままで、run自体の完了は未確認です。上記はDriveの更新結果と読み戻しで確認した内容です。",
+        "started_at": "2026-12-21T21:02:55.443000+00:00",
+        "completed_at": "2026-12-21T21:04:31.366000+00:00",
+        "duration_seconds": 96,
+        "output": "- 前日付ファイルの削除：0件\n- Vaultになく対象外：7表記 — `Daily Notes/2026-12-22.md`、`2026-12-22 マーケットウオッチ.md`、`2026-12-22 ブリーフィング.md`、`2026-12-22 本日のAIニュース.md`、`2026-12-22 本日の AIニュース.md`、`2026-12-22 Trade日記.md`、`2026-12-22 A Iメモ.md`\n\n更新後のフォルダ一覧では同名ファイルは1件でした。定期実行の最新runは確認時点で `dispatched` でしたが、上記の更新結果とDrive一覧は別途確認済みです。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797886800000,
+      "next_run": 1797894000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T19:02:55.367000+00:00",
-        "completed_at": "2026-12-21T19:05:02.759000+00:00",
-        "duration_seconds": 127,
-        "output": "口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22%20口座別実績.md)\n\nDrive原本11件とSQLiteの照合差異は0件（A=11、O=17、C=37）、DB整合性は`ok`です。保存後にファイルを読み戻し、mtimeも確認しました。Discordへ`longcat`名義で完了報告を送信済みです。\n\n本日推定残高は**1,213,235円**です。9口座は本日CSV未取得のため最終取得残高を含み、決済損益が未反映の取引が7件あります。",
+        "started_at": "2026-12-21T21:02:55.459000+00:00",
+        "completed_at": "2026-12-21T21:05:25.851000+00:00",
+        "duration_seconds": 150,
+        "output": "/Documents/iclouddriver/2026-12-22%20口座別実績.md) に保存しました。\n\n- 本日推定残高: **1,213,235円**\n- Drive原本と同期CSV: 11件すべてSHA-256一致\n- SQLite照合: A=11、O=17、C=37、差異0、`integrity_check=ok`\n- 保存後の読み戻しと更新時刻を確認（2026-12-22 06:04 JST）\n- 注意: 本日CSV未取得の口座が9口座あり、最終取得残高を合計に含めています。決済結果の未取得は7件です。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
