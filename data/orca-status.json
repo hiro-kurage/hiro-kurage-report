@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:00:22.785452+00:00",
+  "updated_at": "2026-12-21T04:15:19.916391+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T03:08:06.107000+00:00",
-        "completed_at": "2026-12-21T03:08:26.173000+00:00",
-        "duration_seconds": 20,
-        "output": "AKEする条件:** 73008が決済されて重なりが消えたら、TAKEにします。\n- **v2との関係:** v2が同じサインを建てていますが、「2重の相方」なので重なりには数えていません。\n- **補足の事実:** H4 SMA10/30は上で、RSI14は77です。\n- **指標の確認:** Obsidianのブリーフィングとマーケットウォッチを読みましたが、AUD・AUDJPY固有の指標は見当たりませんでした。豪州の指標は不明と記録しています。\n- **健全性・口座:** 異常なしです。XM1619363のEAは正常でした。\n- **発注:** TAKEがなかったため、発注はありません。",
+        "started_at": "2026-12-21T04:08:05.614000+00:00",
+        "completed_at": "2026-12-21T04:08:26.760000+00:00",
+        "duration_seconds": 21,
+        "output": "rdに送りました。\n\n- **理由:** 擬似建玉にAUD買3・NZD売2がすでにあり、同じ通貨の同じ向きの重なりになります。H4 SMA10/30=上、RSI14=70でした。\n- **確認できなかったこと:** 今日と明日の指標・要人発言は確認できず、記録には「不明」と書きました。\n- **判断の根拠:** 同じロジックの前回（75003-B-2026122102）も、同じ重なりを理由に今日10:08にSKIPしています。\n- **健全性:** 異常なし、EAも正常でした。\n- **TAKE:** なく、発注もありません。\n\nAUD買い／NZD売りの建玉が減れば、TAKEの対象になります。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T03:03:10.853000+00:00",
-        "completed_at": "2026-12-21T03:03:40.729000+00:00",
-        "duration_seconds": 30,
-        "output": "on oil at the 08:00 JST open is still unconfirmed in those notes, and I did not search for it.\n- **Diary:** diary.py did not write a diary for the parallel run. It saved the market note only, as the CHECK.md procedure specifies.\n- **Discord:** sent as `bridge69(haiku)` with the heading 【試運転・haiku】.",
+        "started_at": "2026-12-21T04:03:10.585000+00:00",
+        "completed_at": "2026-12-21T04:03:39.411000+00:00",
+        "duration_seconds": 29,
+        "output": "t.\n- **Diary:** `diary.py` did not write a diary, as expected for the parallel record. The market notes were recorded in the decision.\n- **Sources:** I read today's briefing and market watch notes in Obsidian. I did not read the production decisions, notes or サイン日記, to keep the judgment independent.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797856800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T03:03:10.470000+00:00",
-        "completed_at": "2026-12-21T03:04:35.361000+00:00",
-        "duration_seconds": 85,
-        "output": "SI14は77です。日足は20・50・200日線の下で、不利な動きは+6pips（SL幅の6%）です。上限の検査はOKで、2026年のPFは1.56です。日足が逆向きでも、順張りロジックなので見送りの理由にしませんでした。\n- **指標・ニュース:** 中国LPRは10:15に発表済みです。AUDの次の材料はRBA議事要旨（12/22 09:30）で、2時間以上先です。\n- **AUD買いの重なり:** AUD買いは既に3本ありました。ただ、AUDJPY買い73008はTPまで約1.5pipsで、まもなく決済される見込みです。\n\nサイン日記は更新しました。Discordにも結果を送っています。",
+        "started_at": "2026-12-21T04:03:10.088000+00:00",
+        "completed_at": "2026-12-21T04:04:16.423000+00:00",
+        "duration_seconds": 66,
+        "output": "】」が出ていたので、手順どおり進めました。\n- **判断の根拠:**\n  - 上限の検査は OK でした。\n  - H4 SMA10/30 は上で、RSI14 は 70 でした。日足は 20日線・50日線・200日線のどれも下です。\n  - AUD と NZD の重要指標は、直近 2時間以内にありません。次は RBA 議事要旨で、12/22 09:30 JST です。\n  - このロジックは 5分割で入る設計で、今回は 3本目です。AUD買いは既存 3本ありますが、上限の範囲内でした。\n- **記録と通知:** サイン日記を更新し、Discord に送信しました。擬似建玉は 6本になりました。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797825600000,
+      "next_run": 1797843600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T01:03:31.967000+00:00",
-        "completed_at": "2026-12-21T01:10:56.024000+00:00",
-        "duration_seconds": 444,
-        "output": "記録:** `status.csv` の鮮度は問題ありませんでした。ヒストリー更新も実施しました。日記（`2026-12-21 Trade日記.md`）には記録済みです。`trade_log.csv` は、GOLDがまだ保有中のため OPEN のままです。\n- **Discord:** 「sonnet:EAチェック完了（要確認: GOLD CLOSE指示が3回送信しても未処理…）」を送りました。\n- **次回:** 次回13:00のチェックで、`last_processed_id` が更新されたかを確認します。未処理ならそこで再判定して再送します。MT4側でEAの状態を見てもらえると早いです。",
+        "started_at": "2026-12-21T04:00:53.524000+00:00",
+        "completed_at": "2026-12-21T04:01:50.177000+00:00",
+        "duration_seconds": 57,
+        "output": "。\n- **見送りの理由:**\n  - **EURUSD:** H4 の売り、構造の BOS 下、オーダーブックは売り方向で揃っていました。ただ直前の利確水準のすぐ下まで売り込まれていて、戻りがなく追いかけ売りになります。クリスマス週で薄商いなのと、23日のPCEもあり見送りました。\n  - **USDJPY:** 日足が上向きで、H4 の売りと食い違います。\n  - **AUDJPY:** H4 の SMA が上向きに転じ、売り根拠が崩れました。\n- **記録:** Trade日記と `trade_log.csv` に記録し、Discord に「sonnet:EAチェック完了」を送りました。",
         "inferred_failure": false
       }
     },
