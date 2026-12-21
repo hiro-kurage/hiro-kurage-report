@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:00:23.665048+00:00",
+  "updated_at": "2026-12-21T15:15:21.296700+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797865200000,
+      "next_run": 1797876000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T12:02:54.415000+00:00",
-        "completed_at": "2026-12-21T12:06:47.105000+00:00",
-        "duration_seconds": 233,
-        "output": "た。\n  - `Daily Notes/2026-12-21.md`\n  - `2026-12-21 マーケットウォッチ.md`\n  - `2026-12-21 ブリーフィング.md`\n  - `2026-12-21 本日の AIニュース.md`\n  - `2026-12-21 Trade日記.md`\n- **新規作成：0件**\n- **前日付ファイルの削除：0件**（Driveフォルダに該当ファイルなし）\n- **Vaultになく同期対象外：** `2026-12-21 マーケットウオッチ.md`、`2026-12-21 本日のAIニュース.md`、`2026-12-21 A Iメモ.md`",
+        "started_at": "2026-12-21T15:02:54.631000+00:00",
+        "completed_at": "2026-12-21T15:04:49.314000+00:00",
+        "duration_seconds": 115,
+        "output": "/3 * * *`）。今日の実行はまだ `dispatched` で、完了は確認できていません。\n\n2026-12-22時点の確認結果：\n\n- Vaultにあった同期対象：0件。更新0件、新規作成0件\n- DriveのDailyNotesフォルダ：確認時点で空。前日付ファイルの削除0件\n- Vaultになく対象外：対象8表記すべて  \n  `Daily Notes/2026-12-22.md`、マーケットウォッチ・マーケットウオッチ、ブリーフィング、本日のAIニュース・本日の AIニュース、Trade日記、A Iメモ\n\n定期runの完了後に同期結果が変わっていないかは、まだ検証できていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797865200000,
+      "next_run": 1797879600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T11:02:54.237000+00:00",
-        "completed_at": "2026-12-21T11:05:13.456000+00:00",
-        "duration_seconds": 139,
-        "output": "0:04 JST**の調査結果を追記し、保存内容を確認しました。\n\n[参考気配](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)ではドル円161.508円、[ユーロドル](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)1.07070ドル。短期的にドル安へ動きましたが、前回の方向判断は維持しました。\n\n指定の文面を表示名「Ling-fin」でDiscordに送信済みです。",
+        "started_at": "2026-12-21T15:02:54.670000+00:00",
+        "completed_at": "2026-12-21T15:05:00.301000+00:00",
+        "duration_seconds": 126,
+        "output": "[2026-12-22 マーケットウォッチ.md](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22 マーケットウォッチ.md>)を作成し、00:04 JST時点の調査結果を記録しました。前回から方向判断を変える重要な変化は確認できず、判断は暫定維持です。保存内容とLing-fin署名を確認し、指定の文面をDiscordへ送信しました。\n\nWiki参照：`FX マーケットウォッチ スキル仕様`",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797865200000,
+      "next_run": 1797872400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T13:02:54.453000+00:00",
-        "completed_at": "2026-12-21T13:05:04.157000+00:00",
-        "duration_seconds": 130,
-        "output": "Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)\n\nDriveから取得したCSV 11件を使って取り込み、SQLiteの整合性は `ok` でした。保存したファイルを読み戻し、mtimeも確認しています。本日推定残高は **1,213,141円** です。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。レポートには、**9口座が本日CSV未取得**で最終取得残高を使っていること、**決済結果未反映の取引が7件**あることを記載しています。",
+        "started_at": "2026-12-21T15:02:54.732000+00:00",
+        "completed_at": "2026-12-21T15:05:08.664000+00:00",
+        "duration_seconds": 134,
+        "output": "d~obsidian/Documents/iclouddriver/2026-12-22%20口座別実績.md)に保存しました。mtimeはJST 00:04:01、署名 `*longcat*` とfrontmatterも確認済みです。\n\n- 本日推定残高: **1,213,235円**\n- Drive CSV 11件とPC側ファイルは全件一致。SQLite照合はA 11件・O 16件・C 37件で差異0、integrity_checkは`ok`\n- 口座10件は本日未更新の最終取得値を使用。未取得決済7件もレポートに記載\n- Discordへ `longcat` 名義で完了通知を送信しました",
         "inferred_failure": false
       }
     },
