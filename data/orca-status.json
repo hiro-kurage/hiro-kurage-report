@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:00:20.587963+00:00",
+  "updated_at": "2026-12-21T01:15:21.961710+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T03:10:25.229000+00:00",
-        "completed_at": "2026-12-20T03:10:31.989000+00:00",
-        "duration_seconds": 7,
-        "output": "週末で市場が閉まっているため、判断も記録もせず、Discordにも送っていません。\n\n`check3.py` が12/20（日）12:10 JST時点で「週末で閉場中」と出しました。CHECK_V3.mdの手順1に従い、ここで終了しています。",
+        "started_at": "2026-12-21T01:08:06.246000+00:00",
+        "completed_at": "2026-12-21T01:08:27.635000+00:00",
+        "duration_seconds": 21,
+        "output": "録し、Discordにも送信済みです。\n\n- **健全性とEA:** 異常なし。口座は XM1619363 のみで、モードは on、EAも正常でした。\n- **見送りの理由:** 擬似建玉にAUD買い(73008 AUDJPY 買い)とNZD売りがすでにあり、同じ通貨の同じ向きが重なります。v2の同じサインは「2重の相方」なので重なりには数えていません。\n- **補足:** 10:15 JSTに中国LPRがあり、豪ドルに響く可能性があります。H4のRSI14は69でした。\n- **再判断の条件:** AUD買い・NZD売りの建玉が外れれば、TAKEにしていました。\n- **実取引:** なし。",
         "inferred_failure": false
       }
     },
@@ -25,11 +25,11 @@
       "schedule": "",
       "next_run": 1798340400000,
       "last_run": {
-        "status": "skipped_precheck",
-        "started_at": "2026-12-20T03:00:25.318000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "status": "completed",
+        "started_at": "2026-12-21T01:03:08.710000+00:00",
+        "completed_at": "2026-12-21T01:03:36.758000+00:00",
+        "duration_seconds": 28,
+        "output": "（豪RBA議事要旨は12/22 09:30で約23時間後、NZの指標はブリーフィングの予定表に見当たりません）。上限は問題なし、2026年のPFは1.36です。\n- **注意点**: 同じロジックの建玉が1本あり（5回分割の2本目）、AUD買いも重なります。分割の設計どおりとして許容しました。\n- **記録**: `decide.py` でTAKE（0.03、1.20683）を記録し、`diary.py` で要点を記録しました（並行の記録なので日記ファイルは作りません）。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。",
         "inferred_failure": false
       }
     },
@@ -41,11 +41,11 @@
       "schedule": "",
       "next_run": 1797856800000,
       "last_run": {
-        "status": "dispatch_failed",
-        "started_at": "2026-12-20T12:42:50.782000+00:00",
-        "completed_at": "2026-12-20T12:42:55.681000+00:00",
-        "duration_seconds": 5,
-        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
+        "status": "completed",
+        "started_at": "2026-12-21T01:03:08.405000+00:00",
+        "completed_at": "2026-12-21T01:04:25.073000+00:00",
+        "duration_seconds": 77,
+        "output": "です。\n- 上限の検査は OK でした。\n- AUD・NZD の重要指標は、直近2時間にありません。次は RBA 議事要旨で、12/22 09:30 JST です。\n- H4 SMA10/30 は上向きです。日足は終値が20日線・50日線・200日線の下にありますが、見送りの理由にはしませんでした。\n- ロジックの建値からの不利な動きは +1pips でした。\n- AUD 買いが2本に増えますが、上限の内側です。\n\nAUD・NZD に絞った当日の指標や発言は、確認できませんでした。日記にも「不明」と書いています。\n\n日記は更新し、Discord にも送信しました。擬似建玉は 5本になりました。",
         "inferred_failure": false
       }
     },
@@ -121,11 +121,11 @@
       "schedule": "",
       "next_run": 1797825600000,
       "last_run": {
-        "status": "dispatch_failed",
-        "started_at": "2026-12-20T14:00:51.005000+00:00",
-        "completed_at": "2026-12-20T14:00:57.036000+00:00",
-        "duration_seconds": 6,
-        "output": "▔▔▔▔\n  Login\n  Your login expired. Sign in again to continue.\n  Select login method:\n  ❯ 1. Claude account with subscription · Individual, Team, or Enterprise\n    2. Anthropic Console account · API usage billing\n    3. 3rd-party platform · Bedrock, Microsoft Foundry, Google Vertex AI\n  esc to cancel",
+        "status": "completed",
+        "started_at": "2026-12-21T01:03:31.967000+00:00",
+        "completed_at": "2026-12-21T01:10:56.024000+00:00",
+        "duration_seconds": 444,
+        "output": "記録:** `status.csv` の鮮度は問題ありませんでした。ヒストリー更新も実施しました。日記（`2026-12-21 Trade日記.md`）には記録済みです。`trade_log.csv` は、GOLDがまだ保有中のため OPEN のままです。\n- **Discord:** 「sonnet:EAチェック完了（要確認: GOLD CLOSE指示が3回送信しても未処理…）」を送りました。\n- **次回:** 次回13:00のチェックで、`last_processed_id` が更新されたかを確認します。未処理ならそこで再判定して再送します。MT4側でEAの状態を見てもらえると早いです。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797814800000,
+      "next_run": 1797822000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-20T23:02:52.822000+00:00",
-        "completed_at": "2026-12-20T23:05:06.235000+00:00",
-        "duration_seconds": 133,
-        "output": "/iclouddriver/2026-12-21%20口座別実績.md)へ保存しました。\n\n本日推定残高は **1,212,786円**（USDを160円/$で換算）です。Drive原本と同期CSVは11件すべて一致し、SQLiteとのA/O/C照合も差異0件、DB整合性は `ok` でした。保存後にファイル本文とmtime（2026-12-21 08:04 JST）も確認しています。\n\nCSV未取得口座が9件あり、その残高は最終取得値です。SQLiteには決済結果の取りこぼしが7件あります。これらの注意点を含め、指定の内容でDiscordへ `longcat` 名義の完了報告を送信しました。",
+        "started_at": "2026-12-21T01:02:53.070000+00:00",
+        "completed_at": "2026-12-21T01:04:26.875000+00:00",
+        "duration_seconds": 94,
+        "output": "ry/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md) を読み戻し、mtimeと署名を確認しました。\n- DriveのCSV 11件を現行データとして取り込み、同期コピーとの内容一致を確認しました。SQLiteの整合性チェックは `ok` です。\n- 本日推定残高は **1,212,648円**。9口座は本日のCSV未取得で最終残高を表示しています。48時間窓外の `missing` 取引が7件あります。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
