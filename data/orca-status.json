@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:00:20.735128+00:00",
+  "updated_at": "2026-12-21T09:15:19.517481+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797843600000,
+      "next_run": 1797854400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T06:02:53.571000+00:00",
-        "completed_at": "2026-12-21T06:03:55.585000+00:00",
-        "duration_seconds": 62,
-        "output": "定期同期はすでに設定済みでした。新しい自動化は作成していません。\n\n- 有効、Orcaローカル実行、Asia/Tokyo、3時間ごと（`0 */3 * * *`）\n- 指定されたVault・Driveフォルダ・対象ファイル・削除条件も登録済み\n- 次回予定は **2026-12-21 18:00 JST**\n- 直近の実行は `dispatched` で、完了結果はまだ確認できません",
+        "started_at": "2026-12-21T09:02:54.038000+00:00",
+        "completed_at": "2026-12-21T09:05:17.426000+00:00",
+        "duration_seconds": 143,
+        "output": "イルと内容が一致していました。更新 **0件**、新規作成 **0件**。\n  - `Daily Notes/2026-12-21.md`\n  - `2026-12-21 マーケットウォッチ.md`\n  - `2026-12-21 ブリーフィング.md`\n  - `2026-12-21 本日の AIニュース.md`\n  - `2026-12-21 Trade日記.md`\n- Drive内の前日付ファイル削除：**0件**\n- Vaultに無く対象外：`2026-12-21 マーケットウオッチ.md`、`2026-12-21 本日のAIニュース.md`、`2026-12-21 A Iメモ.md`",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797843600000,
+      "next_run": 1797861600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T04:00:53.524000+00:00",
-        "completed_at": "2026-12-21T04:01:50.177000+00:00",
-        "duration_seconds": 57,
-        "output": "。\n- **見送りの理由:**\n  - **EURUSD:** H4 の売り、構造の BOS 下、オーダーブックは売り方向で揃っていました。ただ直前の利確水準のすぐ下まで売り込まれていて、戻りがなく追いかけ売りになります。クリスマス週で薄商いなのと、23日のPCEもあり見送りました。\n  - **USDJPY:** 日足が上向きで、H4 の売りと食い違います。\n  - **AUDJPY:** H4 の SMA が上向きに転じ、売り根拠が崩れました。\n- **記録:** Trade日記と `trade_log.csv` に記録し、Discord に「sonnet:EAチェック完了」を送りました。",
+        "started_at": "2026-12-21T09:00:54.055000+00:00",
+        "completed_at": "2026-12-21T09:08:47.004000+00:00",
+        "duration_seconds": 473,
+        "output": "ns.csv`には最後の指示（1797851174）が残っています。遅れて約定する可能性があるため、23:00のチェックで必ずポジションを確認します。\n- **見送り:** 他3ペアのうち、USDJPYは日足と逆行、AUDJPYはH4が上向きに反転、GOLDは今朝決済したばかりのため、見送りました。\n- **記録とDiscord:** 日記とtrade_logには、未約定・断念として`UNKNOWN`で記録しました。Discordには「エントリー失敗」と「sonnet:EAチェック完了」を送りました。\n\nstatus.csvの鮮度は問題ありませんでした（サーバー11:00＝JST18:00）。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797843600000,
+      "next_run": 1797850800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T07:02:53.678000+00:00",
-        "completed_at": "2026-12-21T07:06:05.424000+00:00",
-        "duration_seconds": 192,
-        "output": "ary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)\n- 本日推定残高: **1,213,522円**\n- Drive原本11件と同期ファイルは全件一致。CSVとSQLiteの照合差異は0件、`integrity_check` は `ok` でした。\n- 本日CSVがない9口座は最終取得残高を合計に含めています。決済結果未取得は7件あり、レポートに記載しました。\n- VaultのWiki記載ルールに従い、レポート内の口座番号は省いています。Discord送信は成功しました。",
+        "started_at": "2026-12-21T09:02:54.045000+00:00",
+        "completed_at": "2026-12-21T09:05:53.707000+00:00",
+        "duration_seconds": 180,
+        "output": ")に保存しました。\n\n- Drive原本11件とPC内同期CSVは全件SHA-256一致。CSVとSQLiteの照合は **差異0**、SQLite整合性は`ok`でした。\n- 本日推定残高は **1,213,522円**。レポート末尾の`*longcat*`、frontmatter、保存実体を確認しました（mtime: 2026-12-21 18:04:54 JST）。\n- 9口座は本日のCSV未取得のため、残高合計には最終取得値を含みます。決済結果の未取得ポジション7件もレポートに記載しています。\n- Discordへ`longcat`名義で完了報告を送信しました。成功応答を確認済みです。",
         "inferred_failure": false
       }
     },
