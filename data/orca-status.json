@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:00:22.245863+00:00",
+  "updated_at": "2026-12-21T05:15:19.792215+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T04:08:05.614000+00:00",
-        "completed_at": "2026-12-21T04:08:26.760000+00:00",
-        "duration_seconds": 21,
-        "output": "rdに送りました。\n\n- **理由:** 擬似建玉にAUD買3・NZD売2がすでにあり、同じ通貨の同じ向きの重なりになります。H4 SMA10/30=上、RSI14=70でした。\n- **確認できなかったこと:** 今日と明日の指標・要人発言は確認できず、記録には「不明」と書きました。\n- **判断の根拠:** 同じロジックの前回（75003-B-2026122102）も、同じ重なりを理由に今日10:08にSKIPしています。\n- **健全性:** 異常なし、EAも正常でした。\n- **TAKE:** なく、発注もありません。\n\nAUD買い／NZD売りの建玉が減れば、TAKEの対象になります。",
+        "started_at": "2026-12-21T05:08:06.300000+00:00",
+        "completed_at": "2026-12-21T05:10:37.440000+00:00",
+        "duration_seconds": 151,
+        "output": "GBPJPY買い（77001）のTAKE記録がまだ終わっていません。`decide3.py` が120秒を超えてバックグラウンドで動いている状態で、今は出力を待っています。口座ごとの「実取引:」の行が出たら、それをそのままDiscordに送ります。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T04:03:10.585000+00:00",
-        "completed_at": "2026-12-21T04:03:39.411000+00:00",
-        "duration_seconds": 29,
-        "output": "t.\n- **Diary:** `diary.py` did not write a diary, as expected for the parallel record. The market notes were recorded in the decision.\n- **Sources:** I read today's briefing and market watch notes in Obsidian. I did not read the production decisions, notes or サイン日記, to keep the judgment independent.",
+        "started_at": "2026-12-21T05:03:11.208000+00:00",
+        "completed_at": "2026-12-21T05:03:50.343000+00:00",
+        "duration_seconds": 39,
+        "output": "行の記録なので「実取引」の行は出ていません。`diary.py` は並行の記録のため日記は作られず、要点だけ記録されました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信済みです。\n\n手順上の注意が1点あります。CHECK.mdでは本番側の `records/decisions.csv`・`records/notes.csv` と「サイン日記」を読まないことになっていますが、確認のためサイン日記の冒頭を一度読んでしまいました。判断には使っていません（相場の情報はブリーフィングとマーケットウォッチ、Webの検索から得ています）。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797856800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T04:03:10.088000+00:00",
-        "completed_at": "2026-12-21T04:04:16.423000+00:00",
-        "duration_seconds": 66,
-        "output": "】」が出ていたので、手順どおり進めました。\n- **判断の根拠:**\n  - 上限の検査は OK でした。\n  - H4 SMA10/30 は上で、RSI14 は 70 でした。日足は 20日線・50日線・200日線のどれも下です。\n  - AUD と NZD の重要指標は、直近 2時間以内にありません。次は RBA 議事要旨で、12/22 09:30 JST です。\n  - このロジックは 5分割で入る設計で、今回は 3本目です。AUD買いは既存 3本ありますが、上限の範囲内でした。\n- **記録と通知:** サイン日記を更新し、Discord に送信しました。擬似建玉は 6本になりました。",
+        "started_at": "2026-12-21T05:03:10.750000+00:00",
+        "completed_at": "2026-12-21T05:04:17.353000+00:00",
+        "duration_seconds": 67,
+        "output": "EA も正常でした。\n- **TAKEの理由**: GBPJPY に2時間以内の重要指標はありません。英Q3 GDP確定値は12/22 16:00 JST、日銀1.50%の適用開始は既知の材料です。上限の検査はOKで、サインからの不利な動きは0pipsでした。\n- **懸念点**: H4・日足は下向きで買いとは逆でした。JPY売りの建玉は USDJPY と AUDJPY の2本あり、今回で3本目になります。USDJPY が162円に近づくと介入警戒も出ます。いずれも見送りの理由にはしていません。\n- **記録と通知**: サイン日記を更新し、Discord にも送りました。擬似建玉は7本です。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797829200000,
+      "next_run": 1797836400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T03:02:53.243000+00:00",
-        "completed_at": "2026-12-21T03:05:41.526000+00:00",
-        "duration_seconds": 168,
-        "output": "した。\n\n- 本日推定残高：**1,212,658円**\n- Drive原本と同期CSV：11件すべて一致。CSVとSQLiteの照合差異0件、SQLite整合性 `ok`\n- 当日CSV未取得：9口座。推定残高には各口座の最終取得値を含みます\n- 決済未取得：SagitariusMicroで7件\n\n保存先：[2026-12-21 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)。保存後に実体と更新時刻を確認済みです。",
+        "started_at": "2026-12-21T05:02:53.645000+00:00",
+        "completed_at": "2026-12-21T05:04:58.136000+00:00",
+        "duration_seconds": 124,
+        "output": "d~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)\n- 本日推定残高: **1,213,522円**\n- Drive原本とローカル同期CSVは11口座すべて一致。CSVのA/O/C行もSQLiteと照合し、**差異0件**、`integrity_check=ok`でした。\n- 9口座は当日CSV未取得のため最終取得残高を表示しています。1619363口座には未取得の決済結果が7件あります。\n- レポート本文・mtime・`*longcat*`署名を確認済み。Discordは「✅ Discordへ送信しました。」を確認しました。",
         "inferred_failure": false
       }
     },
