@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:00:20.872794+00:00",
+  "updated_at": "2026-12-21T07:15:20.275325+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T06:08:07.083000+00:00",
-        "completed_at": "2026-12-21T06:08:23.101000+00:00",
-        "duration_seconds": 16,
-        "output": "、同じ銘柄・同じ向きの重なりはSKIPの理由になります。\n- **v2の分:** v2が同じサインを建てている分は重なりに数えていません。重なりと判断したのは、V3内の別ロジック71001です。\n- **相場:** H4 SMA10/30は下、RSI14は45、日足は20・50・200日線の上、ATR14は14pipsです。\n- **指標:** 重要指標は確認しておらず、記録には「不明」と書きました。\n- **再判断の条件:** 71001が決済されて重なりが解消すれば、TAKEにしていました。\n- **健全性:** 異常はなく、口座XM1619363のEAも正常でした。\n\n発注はありません。",
+        "started_at": "2026-12-21T07:08:05.938000+00:00",
+        "completed_at": "2026-12-21T07:08:28.685000+00:00",
+        "duration_seconds": 23,
+        "output": "きにAUD買4・NZD売3がすでにあり、同じ向きが重なります。v2の同じサインは2重の相方なので、重なりには数えていません。AUD買い・NZD売りの建玉が減ればTAKEした、と理由に書きました。\n- **77003 GBPJPY 買い:** SKIPにしました。77001 GBPJPY BUYを保有中で、同じ銘柄・同じ向きが重なります。JPY売りも4本あります。H4 SMA10/30は下、日足は20・50・200日線の下で、ロジックの建値より17pips不利でした。GBPJPY買いが決済されればTAKEした、と書きました。\n\n重要指標や要人発言は調べていないので、理由には「不明」と書きました。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T06:03:13.615000+00:00",
-        "completed_at": "2026-12-21T06:03:51.489000+00:00",
-        "duration_seconds": 38,
-        "output": "itten for the parallel record, so `diary.py` only logged the summary. I posted to Discord as `bridge69(haiku)` with the header 【試運転・haiku】.\n\nI read today's Obsidian briefing and market watch notes for the market context. I did not read the production decision records or today's サイン日記, as instructed.",
+        "started_at": "2026-12-21T07:03:09.981000+00:00",
+        "completed_at": "2026-12-21T07:03:49.516000+00:00",
+        "duration_seconds": 40,
+        "output": "D・NZDの指標はなし。H4は上向き（RSI 71）、日足は20・50・200日線の下。建値より+5pipsで入るため不利な分は小さい。同ロジックの4本目で、5回に分けて入る設計どおり。AUD買いが4本に重なる点は、分割エントリーなので想定内と判断。\n- **不明な点:** AUD/NZDの当日ニュースは検索で確認できなかったため「不明」として記録しました。\n- **フォワード:** 11/24時点の3件 -84.10pipsは件数が少なく、判断材料としては弱いと扱いました。\n\ncheck.pyの健全性は正常でした。日記（`diary.py`）は並行の記録のため作らず、要点だけ記録しています。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1797856800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T06:03:13.115000+00:00",
-        "completed_at": "2026-12-21T06:04:05.044000+00:00",
-        "duration_seconds": 52,
-        "output": "k.py` の先頭は「本番の記録」と「【実取引】」でした。健全性は正常です。\n- **判断の根拠:**\n  - 上限の検査はOKでした。\n  - 米日とも2時間以内の重要指標はありません。次は12/23 22:30の米PCEとGDP確定値です。\n  - 日足は20日線・50日線・200日線の上です。H4のSMA10/30は下で、RSI14は45です。\n  - 162円に近づくと介入警戒が出ますが、SLが40pipsなので許容しました。\n- **記録:** サイン日記（Obsidian）を更新しました。\n- **Discord:** 判断内容を送信済みです。\n\n未判断の候補はこの1件だけでした。",
+        "started_at": "2026-12-21T07:03:09.536000+00:00",
+        "completed_at": "2026-12-21T07:04:07.528000+00:00",
+        "duration_seconds": 58,
+        "output": "「不明」と記録しました。H4 SMA10/30 は上、RSI14 は71です。AUD 買いは同じロジックですでに3本あるため偏りはありますが、5回分割エントリーが設計なので見送りにはしませんでした。2026年の PF は 1.36 です。\n- **約定**: 0.03 ロットで、約定 1.20838、ticket 133416273 です。\n- **日記とDiscord**: サイン日記を更新し、Discord に送信しました。\n\nDiscordとObsidianの日記の擬似建玉は「9本」と書いてありますが、この数は私が足し算したものです。`check.py` を再実行して確かめてはいません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797836400000,
+      "next_run": 1797850800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T03:02:53.225000+00:00",
-        "completed_at": "2026-12-21T03:05:48.225000+00:00",
-        "duration_seconds": 175,
-        "output": "21 マーケットウォッチ.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20マーケットウォッチ.md) のfrontmatter直後に、12:05 JST時点の調査結果をLing-finの署名付きで追記しました。USD/JPY・EUR/USDとも前回の方向判断を維持し、取得できた相場と未確認の約定条件を区別して記録しています。既存本文の保持を確認し、指定のDiscord通知も送信しました。\n\nWiki参照: 「FX マーケットウォッチ スキル仕様」。",
+        "started_at": "2026-12-21T07:02:53.654000+00:00",
+        "completed_at": "2026-12-21T07:04:53.714000+00:00",
+        "duration_seconds": 120,
+        "output": "[本日のマーケットウォッチ](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21 マーケットウォッチ.md>)の先頭に、16:04 JST時点の調査結果を追記しました。前回判断から**重要な変化は確認されず**、Ling-finの署名を入れています。指定文面のDiscord通知も送信済みです。\n\n参照したWikiページ: `_wiki/specs/fx-market-watch`",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797836400000,
+      "next_run": 1797843600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T05:02:53.645000+00:00",
-        "completed_at": "2026-12-21T05:04:58.136000+00:00",
-        "duration_seconds": 124,
-        "output": "d~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)\n- 本日推定残高: **1,213,522円**\n- Drive原本とローカル同期CSVは11口座すべて一致。CSVのA/O/C行もSQLiteと照合し、**差異0件**、`integrity_check=ok`でした。\n- 9口座は当日CSV未取得のため最終取得残高を表示しています。1619363口座には未取得の決済結果が7件あります。\n- レポート本文・mtime・`*longcat*`署名を確認済み。Discordは「✅ Discordへ送信しました。」を確認しました。",
+        "started_at": "2026-12-21T07:02:53.678000+00:00",
+        "completed_at": "2026-12-21T07:06:05.424000+00:00",
+        "duration_seconds": 192,
+        "output": "ary/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-21%20口座別実績.md)\n- 本日推定残高: **1,213,522円**\n- Drive原本11件と同期ファイルは全件一致。CSVとSQLiteの照合差異は0件、`integrity_check` は `ok` でした。\n- 本日CSVがない9口座は最終取得残高を合計に含めています。決済結果未取得は7件あり、レポートに記載しました。\n- VaultのWiki記載ルールに従い、レポート内の口座番号は省いています。Discord送信は成功しました。",
         "inferred_failure": false
       }
     },
