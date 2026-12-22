@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:00:22.392543+00:00",
+  "updated_at": "2026-12-22T17:15:23.445426+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797958800000,
+      "next_run": 1797966000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T15:03:19.870000+00:00",
-        "completed_at": "2026-12-22T15:06:07.293000+00:00",
-        "duration_seconds": 167,
-        "output": "iver/2026-12-23%20口座別実績.md)。実体を読み戻し、更新時刻と`*longcat*`署名を確認済みです。\n\n本日推定残高は**1,212,376円**です。Drive CSV 11件のSHA-256はPC同期版と一致し、CSVとSQLiteの照合も差異0（残高11行・未決済22行・決済44行）、`integrity_check`は`ok`でした。\n\n10口座は12月23日分の残高CSVが未取得のため、最終取得値で集計されています。SagitariusMicroには決済未取得の既存警告が7件あります。これらの状況も添えてDiscordへ完了報告を送り、送信成功を確認しました。",
+        "started_at": "2026-12-22T17:03:19.934000+00:00",
+        "completed_at": "2026-12-22T17:06:14.444000+00:00",
+        "duration_seconds": 175,
+        "output": "~md~obsidian/Documents/iclouddriver/2026-12-23 口座別実績.md>)。保存後にファイルを読み戻し、mtime・frontmatter・署名を確認しています。\n\n- 本日推定残高: **1,212,406円**\n- Drive原本と同期CSV: 11件すべて一致\n- SQLite照合: A 11件・O 18件・C 48件、差分0。`integrity_check=ok`\n- Discordへ `longcat` 名義で完了報告を送信済み\n\nレポートには、本日更新CSVがない9口座の最終取得残高と、48時間窓外で未反映のポジション7件を記載しています。",
         "inferred_failure": false
       }
     },
