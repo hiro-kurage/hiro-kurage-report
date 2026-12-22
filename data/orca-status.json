@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:00:22.279693+00:00",
+  "updated_at": "2026-12-22T09:15:23.245807+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797930000000,
+      "next_run": 1797940800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T06:02:56.495000+00:00",
-        "completed_at": "2026-12-22T06:05:00.452000+00:00",
-        "duration_seconds": 124,
-        "output": "、`2026-12-22 マーケットウォッチ.md`、`2026-12-22 ブリーフィング.md`、`2026-12-22 本日の AIニュース.md`、`2026-12-22 Trade日記.md`\n- 前日付ファイルの削除0件\n- Vaultになく対象外：`2026-12-22 マーケットウオッチ.md`、`2026-12-22 本日のAIニュース.md`、`2026-12-22 A Iメモ.md`\n\n15:00 JSTの実行は現在 `dispatched` で、完了結果はまだ確認できていません。Vaultは読み取り専用で、Multicaのissue/status更新や通知は行いません。",
+        "started_at": "2026-12-22T09:02:56.657000+00:00",
+        "completed_at": "2026-12-22T09:05:11.443000+00:00",
+        "duration_seconds": 135,
+        "output": "、`2026-12-22 Trade日記.md`\n- **前日付ファイルの削除：0件**。DailyNotesフォルダに前日付のファイルはありませんでした。\n- **Vaultになく対象外：3件**  \n  `2026-12-22 マーケットウオッチ.md`、`2026-12-22 本日のAIニュース.md`、`2026-12-22 A Iメモ.md`\n- 5件はVault原本とのMD5一致を確認し、Drive内に同名重複がないことを確認しました。\n- Orcaの3時間ごとの自動化は有効です。18:00の実行記録はまだ `dispatched` ですが、Drive上の現在の内容は照合済みです。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797930000000,
+      "next_run": 1797948000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T04:00:56.076000+00:00",
-        "completed_at": "2026-12-22T04:01:22.496000+00:00",
-        "duration_seconds": 26,
-        "output": "有がないので、トレールの確認は不要です。\n- **AUDJPY:** H4 RSIが84.8で買い追いできないため見送りました。\n- **オーダーブック:** 最新のスナップショット（05:30）が6時間を超えていたため採用していません。\n- **要確認:** データ蓄積のみの7ペアは、ヒストリーが+0本のままです。08:30のチェックから続いており、EAが動いていない可能性があります。\n- **日記:** `2026-12-22 Trade日記.md` に追記しました。\n- **trade_log:** 新規エントリーも決済もなかったため、更新していません。\n\n次回チェックは18:00です。",
+        "started_at": "2026-12-22T09:00:56.673000+00:00",
+        "completed_at": "2026-12-22T09:01:31.602000+00:00",
+        "duration_seconds": 35,
+        "output": "売りはしません。保有がないので、トレール判定は不要です。\n  - AUDJPY: H4はSMA上向きですが、RSIが74.5で買い追いはできません。SMC構造はdownです。\n- **オーダーブック:** 05:30のスナップは約12.5時間前で、6時間を超えているため採用していません。\n- **今後の注意:** 12/23 22:30に米PCE、12/24に植田総裁の講演があります。年末の薄商いで、EURUSDはSL手前までの戻りに警戒が必要です。\n\nTrade日記に18:00分を追記しました。trade_logは、保有中の行（`result_type=OPEN`）のままで変更はありません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797930000000,
+      "next_run": 1797937200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T07:02:56.610000+00:00",
-        "completed_at": "2026-12-22T07:05:11.747000+00:00",
-        "duration_seconds": 135,
-        "output": "bsidian/Documents/iclouddriver/2026-12-22 口座別実績.md>)に保存しました。\n\nDrive原本11件を入力に使い、CSVとSQLiteの照合差異は0件、DB整合性は`ok`でした。CSV件数はA=11、O=16、C=41です。本日推定残高は**1,212,546円**。レポートには本日のCSV未取得9口座と、決済結果未反映7件を記載しています。保存ファイルを読み戻し、mtime（2026-12-22 16:04 JST）と末尾の`*longcat*`を確認しました。\n\nDiscordへ`longcat`名義で完了報告を送信し、送信成功を確認しました。",
+        "started_at": "2026-12-22T09:02:56.669000+00:00",
+        "completed_at": "2026-12-22T09:05:34.127000+00:00",
+        "duration_seconds": 157,
+        "output": "26-12-22 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22%20口座別実績.md)  \n本日推定残高は **1,212,546円** です。\n\nDrive原本11件と同期CSVは全件SHA-256一致。CSVのA/O/C計68行はSQLiteと差異0で、`integrity_check`は`ok`でした。保存後にファイル本文・署名・mtimeも確認済みです。レポートには、当日CSV未取得の9口座と既存の取りこぼし7件を記載しています。",
         "inferred_failure": false
       }
     },
