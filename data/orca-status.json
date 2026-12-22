@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:00:22.040414+00:00",
+  "updated_at": "2026-12-22T11:15:21.073159+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797937200000,
+      "next_run": 1797951600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T07:02:56.545000+00:00",
-        "completed_at": "2026-12-22T07:05:47.392000+00:00",
-        "duration_seconds": 171,
-        "output": "n/Documents/iclouddriver/2026-12-22%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JST時点の調査結果を追記しました。日銀の[基調物価指標](https://www.boj.or.jp/en/research/research_data/cpi/index.htm)は上昇しましたが、確認した参考気配では注視水準を割れた状態が続かず、為替の方向判断は据え置きました。既存本文とLing-fin署名を確認済みです。Discord通知も指定の名義・文面で送信できました。\n\n参照したWikiページ: 「FX マーケットウォッチ スキル仕様」",
+        "started_at": "2026-12-22T11:02:56.918000+00:00",
+        "completed_at": "2026-12-22T11:05:18.377000+00:00",
+        "duration_seconds": 141,
+        "output": "ian/Documents/iclouddriver/2026-12-22%20マーケットウォッチ.md)の先頭に、20:04 JST時点の調査結果を追記しました。ドル円とユーロドルは注視水準を一時越えましたが、その後戻ったため、方向判断は据え置きです。[日銀の為替市況](https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf)も照合しました。\n\n既存記録と署名を確認済みです。Discordには指定の文面を「Ling-fin」名義で送信できました。Wiki参照:「FX マーケットウォッチ スキル仕様」。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797937200000,
+      "next_run": 1797944400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T09:02:56.669000+00:00",
-        "completed_at": "2026-12-22T09:05:34.127000+00:00",
-        "duration_seconds": 157,
-        "output": "26-12-22 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22%20口座別実績.md)  \n本日推定残高は **1,212,546円** です。\n\nDrive原本11件と同期CSVは全件SHA-256一致。CSVのA/O/C計68行はSQLiteと差異0で、`integrity_check`は`ok`でした。保存後にファイル本文・署名・mtimeも確認済みです。レポートには、当日CSV未取得の9口座と既存の取りこぼし7件を記載しています。",
+        "started_at": "2026-12-22T11:02:56.976000+00:00",
+        "completed_at": "2026-12-22T11:05:30.164000+00:00",
+        "duration_seconds": 153,
+        "output": "iro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22%20口座別実績.md)\n- 本日推定残高: **1,212,504円**\n- DriveのCSV 11件とSQLiteのA/O/C行を照合し、相違は0件。DB整合性は `ok` でした。\n- 保存ファイルの実体・mtime・`*longcat*` 署名を確認済み。Discordにも完了報告を送信しました。\n- 注意: 9口座は本日CSV未取得のため最終取得残高で計上。1619363口座には決済結果未反映の既存取引が7件あります。",
         "inferred_failure": false
       }
     },
