@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:00:18.375796+00:00",
+  "updated_at": "2026-12-22T23:15:17.772722+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797980400000,
+      "next_run": 1797994800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T19:03:20.340000+00:00",
-        "completed_at": "2026-12-22T19:06:07.276000+00:00",
-        "duration_seconds": 167,
-        "output": "louddriver/2026-12-23 マーケットウォッチ.md>) のfrontmatter直後に、04:05 JST時点の調査結果をLing-fin署名付きで追記しました。前回未確認だった[米消費者信頼感指数は92.2](https://www.conference-board.org/topics/consumer-confidence/)と確認しましたが、USD/JPY・EUR/USDの短期判断は据え置きです。既存記録を含めて読み戻し確認済みです。\n\nDiscordへ指定文面を「Ling-fin」名義で送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-22T23:03:20.726000+00:00",
+        "completed_at": "2026-12-22T23:05:29.251000+00:00",
+        "duration_seconds": 129,
+        "output": "[2026-12-23 マーケットウォッチ.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20マーケットウォッチ.md)の先頭に、08:05 JST時点の調査結果を追記しました。USD/JPY・EUR/USDとも前回の方向判断を据え置き、**重要な変化なし**と記録しています。保存内容を確認し、指定の文面・表示名でDiscordへの送信も完了しました。\n\nWiki参照:「FX マーケットウォッチ スキル仕様」",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797980400000,
+      "next_run": 1797987600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T21:03:20.557000+00:00",
-        "completed_at": "2026-12-22T21:06:05.134000+00:00",
-        "duration_seconds": 165,
-        "output": "oud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)\n- 本日推定残高: **1,212,406円**\n- Drive CSV 11口座分を取り込み、A/O/Cの77行をSQLiteと照合して差異0件、`integrity_check` は `ok` でした。レポート実体・mtime・`*longcat*` 署名も確認済みです。\n- 11口座中9口座は本日のCSV未取得のため、残高合計には最終取得値を含みます。既存の未取得決済7件もレポートに記載しています。\n- Discordは `longcat` 名義で送信成功しました。",
+        "started_at": "2026-12-22T23:03:20.736000+00:00",
+        "completed_at": "2026-12-22T23:05:57.654000+00:00",
+        "duration_seconds": 157,
+        "output": "uments/iclouddriver/2026-12-23%20口座別実績.md)。保存後に実体を読み戻し、mtimeも確認しました（08:04:54 JST）。\n\nDrive原本11件を取り込み、CSVとSQLiteの照合差異は0件でした（A=11、O=18、C=48）。`integrity_check` は `ok` です。本日推定残高は **1,212,406円**。9口座は本日CSV未取得のため最終取得残高を含み、既存の未取得決済警告は7件です。Drive同期版の2ファイルは原本より古い更新日時・含み損益でした。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。",
         "inferred_failure": false
       }
     },
