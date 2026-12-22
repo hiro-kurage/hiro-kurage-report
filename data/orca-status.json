@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:00:20.834496+00:00",
+  "updated_at": "2026-12-22T01:15:20.461325+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -73,11 +73,11 @@
       "schedule": "",
       "next_run": 1797966000000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-21T19:02:55.242000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-22T01:02:57.828000+00:00",
+        "duration_seconds": 21603,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 5 sessions                                            ─ ~/.hermes/wiki-tools\n ❯ Try \"/help\" for commands",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797901200000,
+      "next_run": 1797908400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-21T23:02:55.855000+00:00",
-        "completed_at": "2026-12-21T23:05:02.302000+00:00",
-        "duration_seconds": 126,
-        "output": "ents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-22 口座別実績.md>)に保存しました。\n\nDrive原本11件は同期CSVとすべて一致し、CSVとSQLiteの照合も差異0（A=11、O=17、C=37）、integrity checkは `ok` でした。保存ファイルの内容とmtimeも確認済みです。\n\n本日推定残高は **1,213,235円**。9口座は本日CSV未取得で最終取得残高を使用し、missing取引7件は損益未反映としてレポートに記載しました。Discordへ `longcat` 名義で完了報告を送信済みです。",
+        "started_at": "2026-12-22T01:02:55.825000+00:00",
+        "completed_at": "2026-12-22T01:04:58.323000+00:00",
+        "duration_seconds": 122,
+        "output": "12-22%20口座別実績.md)\n\n- 本日推定残高：**1,213,235円**（USD 241.29ドルを160円換算）\n- Drive CSV 11件と同期CSVは全件一致。SQLiteとの照合差異は **0件**（A=11 / O=17 / C=37）、DB整合性は `ok`\n- 保存ファイルは読み戻し済み。末尾の `*longcat*` とmtime（10:04 JST）を確認\n- Discordへ `longcat` 名義で完了報告を送信しました\n\n本日CSVが更新されたのは2口座で、推定残高には古い最終残高の9口座分も含まれます。未取得の決済結果7件は損益に反映されていません。",
         "inferred_failure": false
       }
     },
