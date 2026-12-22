@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:00:23.467200+00:00",
+  "updated_at": "2026-12-22T19:15:18.005141+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797966000000,
+      "next_run": 1798052400000,
       "last_run": {
-        "status": "dispatch_failed",
-        "started_at": "2026-12-21T19:02:55.242000+00:00",
-        "completed_at": "2026-12-22T01:02:57.828000+00:00",
-        "duration_seconds": 21603,
-        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 5 sessions                                            ─ ~/.hermes/wiki-tools\n ❯ Try \"/help\" for commands",
+        "status": "dispatched",
+        "started_at": "2026-12-22T19:03:20.243000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797966000000,
+      "next_run": 1797980400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T15:03:19.806000+00:00",
-        "completed_at": "2026-12-22T15:05:45.347000+00:00",
-        "duration_seconds": 146,
-        "output": "トウォッチ](</Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23 マーケットウォッチ.md>)を作成し、00:05 JSTの調査結果をfrontmatter直後に記録しました。USD/JPY・EUR/USDとも前回の方向判断は据え置きです。米消費者信頼感指数の12月分は確認できず、「未確認」と明記しました。\n\n保存内容とLing-finの署名を読み戻して確認し、指定文面をDiscordへ送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-22T19:03:20.340000+00:00",
+        "completed_at": "2026-12-22T19:06:07.276000+00:00",
+        "duration_seconds": 167,
+        "output": "louddriver/2026-12-23 マーケットウォッチ.md>) のfrontmatter直後に、04:05 JST時点の調査結果をLing-fin署名付きで追記しました。前回未確認だった[米消費者信頼感指数は92.2](https://www.conference-board.org/topics/consumer-confidence/)と確認しましたが、USD/JPY・EUR/USDの短期判断は据え置きです。既存記録を含めて読み戻し確認済みです。\n\nDiscordへ指定文面を「Ling-fin」名義で送信しました。Wikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797966000000,
+      "next_run": 1797973200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T17:03:19.934000+00:00",
-        "completed_at": "2026-12-22T17:06:14.444000+00:00",
-        "duration_seconds": 175,
-        "output": "~md~obsidian/Documents/iclouddriver/2026-12-23 口座別実績.md>)。保存後にファイルを読み戻し、mtime・frontmatter・署名を確認しています。\n\n- 本日推定残高: **1,212,406円**\n- Drive原本と同期CSV: 11件すべて一致\n- SQLite照合: A 11件・O 18件・C 48件、差分0。`integrity_check=ok`\n- Discordへ `longcat` 名義で完了報告を送信済み\n\nレポートには、本日更新CSVがない9口座の最終取得残高と、48時間窓外で未反映のポジション7件を記載しています。",
+        "started_at": "2026-12-22T19:03:20.344000+00:00",
+        "completed_at": "2026-12-22T19:05:48.530000+00:00",
+        "duration_seconds": 148,
+        "output": "s/iclouddriver/2026-12-23%20口座別実績.md) に保存しました。mtimeとファイル実体、frontmatter、末尾の `*longcat*` を確認済みです。\n\nDriveの11ファイルは同期CSVとすべて一致し、SQLite照合はA 11件・O 18件・C 48件で差異0、`integrity_check=ok` でした。本日推定残高は **1,212,406円** です。9口座は本日分のCSV未取得で最終取得値を含み、DBには決済結果未取得の取引が7件残っています。\n\n指定のDiscord完了報告を `longcat` 名義で送信し、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
