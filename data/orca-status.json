@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:00:25.137434+00:00",
+  "updated_at": "2026-12-22T07:15:22.163672+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797922800000,
+      "next_run": 1797937200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T03:02:56.098000+00:00",
-        "completed_at": "2026-12-22T03:04:51.308000+00:00",
-        "duration_seconds": 115,
-        "output": "tps://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)は161.744円、[EUR/USD](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)は1.06910ドルの参考気配でした。前回から小幅なドル高ですが、**方向判断は据え置き**です。Discordへ指定文面をLing-fin名義で送信し、成功を確認しました。\n\nWikiは「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-22T07:02:56.545000+00:00",
+        "completed_at": "2026-12-22T07:05:47.392000+00:00",
+        "duration_seconds": 171,
+        "output": "n/Documents/iclouddriver/2026-12-22%20マーケットウォッチ.md)のfrontmatter直後に、16:05 JST時点の調査結果を追記しました。日銀の[基調物価指標](https://www.boj.or.jp/en/research/research_data/cpi/index.htm)は上昇しましたが、確認した参考気配では注視水準を割れた状態が続かず、為替の方向判断は据え置きました。既存本文とLing-fin署名を確認済みです。Discord通知も指定の名義・文面で送信できました。\n\n参照したWikiページ: 「FX マーケットウォッチ スキル仕様」",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797922800000,
+      "next_run": 1797930000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T05:02:56.267000+00:00",
-        "completed_at": "2026-12-22T05:05:27.109000+00:00",
-        "duration_seconds": 151,
-        "output": "/Documents/iclouddriver/2026-12-22%20口座別実績.md)\n- 本日推定残高: **1,213,284円**\n- Drive CSV 11件をSQLiteへ取り込み、A/O/C **11/18/38行**を照合。差異0件、SQLite整合性チェックは`ok`。\n- 保存実体、frontmatter、`*longcat*`署名を確認しました。mtimeは14:04 JSTです。\n- 当日CSV更新は11口座中2口座で、残高9口座分は最終取得値を含みます。決済未取得7件もレポートに記載しました。\n- Discordへ`longcat`名義で完了報告を送信しました。",
+        "started_at": "2026-12-22T07:02:56.610000+00:00",
+        "completed_at": "2026-12-22T07:05:11.747000+00:00",
+        "duration_seconds": 135,
+        "output": "bsidian/Documents/iclouddriver/2026-12-22 口座別実績.md>)に保存しました。\n\nDrive原本11件を入力に使い、CSVとSQLiteの照合差異は0件、DB整合性は`ok`でした。CSV件数はA=11、O=16、C=41です。本日推定残高は**1,212,546円**。レポートには本日のCSV未取得9口座と、決済結果未反映7件を記載しています。保存ファイルを読み戻し、mtime（2026-12-22 16:04 JST）と末尾の`*longcat*`を確認しました。\n\nDiscordへ`longcat`名義で完了報告を送信し、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
