@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:00:25.123215+00:00",
+  "updated_at": "2026-12-23T11:15:23.579124+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T08:08:07.329000+00:00",
-        "completed_at": "2026-12-23T08:08:30.077000+00:00",
-        "duration_seconds": 23,
-        "output": "DNZD 売り)の1件だけでした。\n- **判断:** SKIP です。V3の擬似建玉にすでに同じAUDNZD売り(75003-S-2026122303)があり、現在 -24pips です。同じ銘柄・同じ向きの重なりに当たるため、見送りました。v2との2重の相方による重なりではありません。\n- **理由に書いたこと:** H4 SMA10/30 は上、日足は20/50/200日線の下です。AUDNZDの指標や要人発言は、ObsidianのマーケットウォッチにAUD・NZDの記載がなく不明のままです。先の建玉が決済されて重なりが解消すれば、TAKEにしていたと添えました。\n\n発注はしていません。",
+        "started_at": "2026-12-23T11:08:08.409000+00:00",
+        "completed_at": "2026-12-23T11:08:25.992000+00:00",
+        "duration_seconds": 18,
+        "output": "性とEAは正常で、共通の検査もOKでした。\n- **判断:** SKIPにしました。擬似建玉に同じAUDNZD売り（75003-S-2026122303、建値1.20717）がすでにあり、現在は-22pipsです。通貨の向きもAUD売3・NZD買3と偏っています。判断の基準にある「同じ通貨の同じ向きが重なっている」に当たります。v2が建てた同じkeyは2重の相方なので、重なりには数えていません。\n- **指標の調査:** 重要指標や要人発言は今回調べておらず、理由には「不明」と書きました。\n- **TAKEに変わる条件:** 同じ向きの建玉が決済されて重なりが解消すれば、TAKEしていました。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T08:03:13.075000+00:00",
-        "completed_at": "2026-12-23T08:03:57.671000+00:00",
-        "duration_seconds": 45,
-        "output": "passed.\n  - AUD sells are already at 2. This is the third entry of the logic's five-way split, so I took it as planned.\n- **Diary:** Not written, as expected for the parallel record. The market note was saved through `diary.py`.\n- **Discord:** Sent as `bridge69(haiku)` with the 【試運転・haiku】 heading.",
+        "started_at": "2026-12-23T11:03:21.375000+00:00",
+        "completed_at": "2026-12-23T11:03:49.918000+00:00",
+        "duration_seconds": 29,
+        "output": "同じロジックの売りが既に3本建っており、AUD売り・NZD買いが重なります。CHECK.mdでは見送りの理由にできる場面ですが、既定がTAKEなので今回はTAKEにしました。\n- **記録の誤り**: TAKEの理由文に「AUDNZD SELL 75003の23:00発」と書きましたが、既存の3本は12/23 03時・06時・09時発が正しいです。記録のCSVは手で直せないため、そのままにしています。\n- **日記**: 並行の記録なので日記は作られず、要点のみ記録しました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信しました。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798029600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T08:03:12.187000+00:00",
-        "completed_at": "2026-12-23T08:04:25.381000+00:00",
-        "duration_seconds": 73,
-        "output": "3460589、0.03lot）。\n\n- **事前確認:** `check.py` の先頭は「本番の記録」と「【実取引】」で、健全性は正常でした。\n- **TAKEの理由:** 上限の検査はOKで、サイン直後の不利は2pipsでした。同じロジックの3本目で、AUD売2・NZD買2の偏りはありますが上限内なので、見送りませんでした。\n- **不明な点:** 12/23の豪・NZの重要指標は、WebSearchで確認できませんでした。Obsidianに12/23のブリーフィングもなかったため、記録には「不明」と書いています。\n- **記録:** サイン日記を更新し、Discordにも送信済みです。",
+        "started_at": "2026-12-23T11:03:19.999000+00:00",
+        "completed_at": "2026-12-23T11:04:13.645000+00:00",
+        "duration_seconds": 54,
+        "output": "本番の記録」「【実取引】」で、健全性は正常でした。\n- **対象:** 75003（一目TK）の4本目です。このロジックは5回に分けて入る設計です。ロットは0.03、SLは1.21891、TPは1.19891です。\n- **理由:** 上限の検査はOKでした。米PCE・GDPの発表は22:30 JSTで、AUD/NZD固有の指標は不明です。H4 SMA10/30は上、日足は各線の下、RSI14は62です。AUD売りが重なっていますが、分割エントリーの範囲内と判断しました。\n- **記録:** `diary.py` でサイン日記を更新しました。Discordにも判断と実取引の結果を送信済みです。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798023600000,
+      "next_run": 1798038000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T07:03:21.538000+00:00",
-        "completed_at": "2026-12-23T07:05:41.052000+00:00",
-        "duration_seconds": 140,
-        "output": "円](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)、[EUR/USDが1.06840ドル](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)。EUR/USDは一時1.0680ドルを下回りましたが、方向判断は据え置きです。\n\n既存記録とLing-finの署名を確認し、指定のDiscord通知も送信しました。Wikiの「FX マーケットウォッチ スキル仕様」を参照しました。",
+        "started_at": "2026-12-23T11:03:22.041000+00:00",
+        "completed_at": "2026-12-23T11:05:48.883000+00:00",
+        "duration_seconds": 147,
+        "output": "iCloud~md~obsidian/Documents/iclouddriver/2026-12-23 マーケットウォッチ.md>)のfrontmatter直後に追記し、既存本文とLing-fin署名を確認しました。USD/JPY・EUR/USDとも前回の方向判断を維持し、**重要な変化なし**と記録しています。米PCE・GDPは[BEAの予定](https://www.bea.gov/news/schedule/full)では22:30 JST発表予定です。\n\n指定の文面をLing-fin名義でDiscordへ送信できました。Wiki「FX マーケットウォッチ スキル仕様」も参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798023600000,
+      "next_run": 1798030800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T09:03:22.015000+00:00",
-        "completed_at": "2026-12-23T09:06:01.250000+00:00",
-        "duration_seconds": 159,
-        "output": "ian/Documents/iclouddriver/2026-12-23%20口座別実績.md) を生成し、実体・署名・mtimeを確認しました。mtimeは2026-12-23 18:05 JSTです。\n\nDriveのCSV 11件は同期ファイルとすべてバイト一致。A行11件、O行20件、C行46件をSQLiteと照合し差異0、`integrity_check` は `ok` でした。本日推定残高は **1,211,890円**。当日CSV未取得の9口座は最終取得残高を含み、48時間窓を超えた未反映決済が7件あります。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-23T11:03:22.047000+00:00",
+        "completed_at": "2026-12-23T11:05:56.768000+00:00",
+        "duration_seconds": 155,
+        "output": "teの照合: **差異0件**。SQLite整合性チェックも `ok`\n- レポート実体・署名・更新時刻を確認済み（12月23日 20:04 JST）\n- Discordへ `longcat` 名義で完了報告を送信済み\n\nDrive上で本日データを取得できたのは2口座で、残る9口座は古い残高を表示しています。レポート内にも注意書きを付けました。\n\n[2026-12-23 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)",
         "inferred_failure": false
       }
     },
