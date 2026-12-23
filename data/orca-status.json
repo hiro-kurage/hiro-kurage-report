@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:00:24.230410+00:00",
+  "updated_at": "2026-12-23T05:15:22.575988+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T02:08:04.548000+00:00",
-        "completed_at": "2026-12-23T02:13:00.950000+00:00",
-        "duration_seconds": 296,
-        "output": "26122303（AUDNZD売り、建値1.20717、SL 1.21698、TP 1.19698）\n- **TAKEの根拠:**\n  - 擬似建玉にAUD売り・NZD買い方向の重なりはありませんでした。AUD買1本は逆向きです。\n  - v2の同じサインは「2重の相方」なので、重なりに数えていません。\n  - 共通の検査はOKで、サイン後0.1時間・不利-2pipsでした。\n  - AUD/NZDの重要指標・要人発言は、ブリーフィングとマーケットウォッチに記載がありませんでした。直接の関係は不明と書いています。\n\n記録コマンドが120秒を超えて背景実行になりましたが、最後は正常終了しました。",
+        "started_at": "2026-12-23T05:08:07.536000+00:00",
+        "completed_at": "2026-12-23T05:08:29.795000+00:00",
+        "duration_seconds": 22,
+        "output": "3-S-2026122303、-25pips)がすでにあり、同じ銘柄・同じ向きで重なっています。この重なりが解消すればTAKEにします。\n- **GBPJPY 売り(77006-S-2026122306)**: SKIPにしました。GBPUSD売り(78003-S-2026122203、-8pips)とGBP売りが重なっています。GBP売りの建玉が決済されればTAKEにします。\n\n今回は重なりだけで見送ったため、重要指標や要人発言は調べておらず、記録とDiscordには「不明」と書きました。健全性は正常で、口座XM1619363のEAも正常でした。\n\nTAKEがなかったので、発注はありません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T02:03:10.093000+00:00",
-        "completed_at": "2026-12-23T02:03:55.756000+00:00",
-        "duration_seconds": 46,
-        "output": "断材料にしていません。\n\n**調べた範囲と不明な点**\n- Obsidianの当日ブリーフィングとマーケットウォッチは、ドル円とユーロドルが中心で、AUD・NZDはほとんど扱っていません。今夜22:30 JSTの米PCEなどが主な材料です。\n- AUD・NZDの確定した指標時刻は、標準と拡張のWeb検索の両方で見つかりませんでした。そのため「2時間以内の発表は確認できず」と記録しています。ここは**不明**です。\n- 日記は並行の記録のため作られず、要点だけが記録されています。\n\nDiscordには「【試運転・haiku】」の見出しと差出人 `bridge69(haiku)` で送信しました。",
+        "started_at": "2026-12-23T05:03:12.823000+00:00",
+        "completed_at": "2026-12-23T05:03:58.240000+00:00",
+        "duration_seconds": 45,
+        "output": "s away, so no WAIT was needed. The web searches found no confirmed GBP, AUD or NZD releases or speeches for today. I recorded that as \"不明\" (unknown) rather than guessing.\n- **Diary:** `diary.py` did not write a diary in parallel mode, as CHECK.md describes. The market note went into the record only.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798029600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T02:03:09.679000+00:00",
-        "completed_at": "2026-12-23T02:04:14.645000+00:00",
-        "duration_seconds": 65,
-        "output": "idian の 12/23 ブリーフィングに、AUD・NZD 固有の指標や中銀発言の記載はなく、これは「不明」と記録しました。今夜 22:30 JST の米指標（PCE・GDP など）は AUDNZD への影響が小さいと見ています。\n- **相場の値**: H4 SMA10/30 は上、RSI14 は 51、日足は 20・50・200 日線の下でした。サイン後の不利は 2pips でした。\n- **日記とDiscord**: サイン日記を更新しました。Discord への通知も送信済みです。\n\n未判断の候補はこの1件だけで、WAIT や SKIP はありません。擬似建玉は 7 本になりました。",
+        "started_at": "2026-12-23T05:03:11.978000+00:00",
+        "completed_at": "2026-12-23T05:05:08.628000+00:00",
+        "duration_seconds": 117,
+        "output": "、5回に分けて入る設計どおりです。\n- **GBPJPY 売り(77006):** 0.03ロット、約定206.265、ticket 133457614。H4のSMA10/30は下、日足は全線の下で整合しています。PFは2026年が1.43でした。\n\n今夜22:30 JSTに米PCE、Q3 GDP確報、耐久財受注、失業保険が出ます。現在は14:03で8時間以上先なので、WAITにはしませんでした。AUD/NZD固有の指標は調べきれず、「不明」と記録しました。\n\n既存のGBPJPY買い(77001)は別ロジックで、SLまで約5pipsです。今回の売りは逆向きなので、JPY売りの偏りは和らぎます。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798002000000,
+      "next_run": 1798009200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T03:03:21.356000+00:00",
-        "completed_at": "2026-12-23T03:06:06.937000+00:00",
-        "duration_seconds": 166,
-        "output": "を確認しました。\n\n- 保存先: [2026-12-23 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)\n- 本日推定残高: **1,212,400円**\n- Drive CSV 11件をSQLiteと照合: 差異0、`integrity_check: ok`\n- Discordへ`longcat`名義で完了報告を送信済み\n\nレポートには、9口座の本日CSV未取得と最終取得残高の使用、未取得決済7件も記載しています。",
+        "started_at": "2026-12-23T05:03:21.243000+00:00",
+        "completed_at": "2026-12-23T05:05:45.165000+00:00",
+        "duration_seconds": 144,
+        "output": "間窓を超えて未取得の決済が**7件**あり、レポートに注記しています。\n- 保存後にファイル本文とmtimeを確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\n[2026-12-23 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)  \n[history.sqlite3](/Users/hiro/Documents/cloude/AccountReport/history.sqlite3)",
         "inferred_failure": false
       }
     },
