@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:00:18.596530+00:00",
+  "updated_at": "2026-12-23T01:15:17.582789+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -73,11 +73,11 @@
       "schedule": "",
       "next_run": 1798052400000,
       "last_run": {
-        "status": "dispatched",
+        "status": "dispatch_failed",
         "started_at": "2026-12-22T19:03:20.243000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "completed_at": "2026-12-23T01:03:34.391000+00:00",
+        "duration_seconds": 21614,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 6 sessions                                            ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1797987600000,
+      "next_run": 1797994800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-22T23:03:20.736000+00:00",
-        "completed_at": "2026-12-22T23:05:57.654000+00:00",
-        "duration_seconds": 157,
-        "output": "uments/iclouddriver/2026-12-23%20口座別実績.md)。保存後に実体を読み戻し、mtimeも確認しました（08:04:54 JST）。\n\nDrive原本11件を取り込み、CSVとSQLiteの照合差異は0件でした（A=11、O=18、C=48）。`integrity_check` は `ok` です。本日推定残高は **1,212,406円**。9口座は本日CSV未取得のため最終取得残高を含み、既存の未取得決済警告は7件です。Drive同期版の2ファイルは原本より古い更新日時・含み損益でした。\n\nDiscordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-23T01:03:21.182000+00:00",
+        "completed_at": "2026-12-23T01:05:29.183000+00:00",
+        "duration_seconds": 128,
+        "output": "(/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md) に保存しました。\n\n本日推定残高は **1,212,406円** です。Driveと同期CSVは11件すべて一致し、SQLiteとの照合も差異0、整合性チェックは`ok`でした。9口座は当日CSV未取得のため、レポートには最終取得残高を含めている旨を記載しています。保存後のファイル実体と更新時刻も確認済みです。\n\nDiscordへlongcat名で完了報告を送り、送信成功を確認しました。",
         "inferred_failure": false
       }
     },
