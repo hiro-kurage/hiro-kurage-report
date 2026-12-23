@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:00:17.514965+00:00",
+  "updated_at": "2026-12-23T23:15:17.266663+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798066800000,
+      "next_run": 1798081200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T19:03:20.105000+00:00",
-        "completed_at": "2026-12-23T19:04:30.180000+00:00",
-        "duration_seconds": 70,
-        "output": "[本日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20マーケットウォッチ.md)の先頭に、04:04 JST時点の調査結果を追記しました。前回から**判断を変える重要な変化は確認できず**、USD/JPYは強気、EUR/USDは弱気の暫定判断を維持しています。保存内容を読み戻して確認し、指定のDiscord通知も送信しました。",
+        "started_at": "2026-12-23T23:03:20.529000+00:00",
+        "completed_at": "2026-12-23T23:04:25.124000+00:00",
+        "duration_seconds": 65,
+        "output": "[本日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20マーケットウォッチ.md)のfrontmatter直後に、08:04 JST時点の調査結果を追記しました。USD/JPYとEUR/USDの方向判断は前回から維持し、Ling-finの署名と既存記録を確認済みです。Discordにも指定の文面をLing-fin名義で送信しました。\n\n知識ベースでは `_wiki/specs/fx-market-watch.md` を参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798066800000,
+      "next_run": 1798074000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T21:03:20.176000+00:00",
-        "completed_at": "2026-12-23T21:04:05.370000+00:00",
-        "duration_seconds": 45,
-        "output": "ocuments/iclouddriver/2026-12-24%20口座別実績.md)\n- 本日推定残高: **1,211,148円**\n- SQLiteの整合性チェックは `ok`。Driveの11口座CSVについて、CSV内の未決済・決済データがSQLiteに反映されていることを確認しました。\n- 口座残高の当日CSVがあるのは2口座で、残り9口座は最終取得値を合計に含めています。レポートに未取得の口座名を記載しました。\n- 保存後にファイル実体とmtimeを確認し、末尾の `*longcat*` も確認しました。\n- Discordへ `longcat` 名義で完了報告を送信しました。",
+        "started_at": "2026-12-23T23:03:20.532000+00:00",
+        "completed_at": "2026-12-23T23:04:13.093000+00:00",
+        "duration_seconds": 53,
+        "output": "す。\n\n- 本日推定残高: **1,211,194円**（JPY 1,172,588円 + USD 241.29 × 160円）\n- 保存先: [2026-12-24 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20口座別実績.md)\n- Discord: longcat名義で完了報告を送信。最初の通知額に誤りがあったため、正しい金額を続けて訂正送信しました。\n\n一部口座は本日データ未取得で、レポートには最終取得残高が表示されています。",
         "inferred_failure": false
       }
     },
