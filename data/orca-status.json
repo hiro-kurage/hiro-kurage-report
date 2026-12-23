@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:00:24.708032+00:00",
+  "updated_at": "2026-12-23T07:15:25.386387+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T05:03:12.823000+00:00",
-        "completed_at": "2026-12-23T05:03:58.240000+00:00",
-        "duration_seconds": 45,
-        "output": "s away, so no WAIT was needed. The web searches found no confirmed GBP, AUD or NZD releases or speeches for today. I recorded that as \"不明\" (unknown) rather than guessing.\n- **Diary:** `diary.py` did not write a diary in parallel mode, as CHECK.md describes. The market note went into the record only.",
+        "started_at": "2026-12-23T07:03:20.536000+00:00",
+        "completed_at": "2026-12-23T07:03:59.176000+00:00",
+        "duration_seconds": 39,
+        "output": "さい点は理由に書きました。\n- **日記**: 並行の記録なので日記ファイルは作らず、要点だけ記録しました（Obsidianのブリーフィングと12/23のマーケットウォッチを出典に、指標の時刻を書いています）。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。\n\n判断の理由で一点だけ、解釈を入れています。CHECK.mdの「同じ通貨の同じ向きが重なっている」をSKIPの理由として、JPY売の重なりを厳密にどう扱うかは迷いました。小ロットであることを理由にTAKEとしましたが、この解釈が厳しすぎると感じたら教えてください。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798029600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T05:03:11.978000+00:00",
-        "completed_at": "2026-12-23T05:05:08.628000+00:00",
-        "duration_seconds": 117,
-        "output": "、5回に分けて入る設計どおりです。\n- **GBPJPY 売り(77006):** 0.03ロット、約定206.265、ticket 133457614。H4のSMA10/30は下、日足は全線の下で整合しています。PFは2026年が1.43でした。\n\n今夜22:30 JSTに米PCE、Q3 GDP確報、耐久財受注、失業保険が出ます。現在は14:03で8時間以上先なので、WAITにはしませんでした。AUD/NZD固有の指標は調べきれず、「不明」と記録しました。\n\n既存のGBPJPY買い(77001)は別ロジックで、SLまで約5pipsです。今回の売りは逆向きなので、JPY売りの偏りは和らぎます。",
+        "started_at": "2026-12-23T07:03:19.770000+00:00",
+        "completed_at": "2026-12-23T07:03:48.654000+00:00",
+        "duration_seconds": 29,
+        "output": ":**\n  - 円売りがすでに3本あり、これが4本目になります。\n  - H4 の SMA10/30 は下向きで、日足は終値が20日・50日・200日線の下にあり、買いとは逆向きです。\n  - 今夜22:30 JST に米PCE・GDP確報が出ます。ただし約6.5時間先なので、待機（WAIT）には使えませんでした。\n  - 円売りが減る、またはH4が上向けばTAKEにしていました。\n- **日記・通知:** `diary.py` でサイン日記を更新し、Discordに判断を送りました。\n\n難しい判断ではなく、既定はTAKEです。円売りの重なりとH4・日足の逆向きを合わせて、見送りに寄せました。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798009200000,
+      "next_run": 1798023600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T03:03:21.351000+00:00",
-        "completed_at": "2026-12-23T03:05:16.961000+00:00",
-        "duration_seconds": 116,
-        "output": "ts/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23 マーケットウォッチ.md>)のfrontmatter直後に12:05 JSTの記録を追記し、既存本文と署名を確認しました。\n\n[日銀の10月会合議事要旨](https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf)の公表を反映しましたが、確認できた参考気配は前回の注視水準内で、**方向判断は据え置き**です。Wikiの「FX マーケットウォッチ スキル仕様」も参照しました。指定のDiscord通知は送信済みです。",
+        "started_at": "2026-12-23T07:03:21.538000+00:00",
+        "completed_at": "2026-12-23T07:05:41.052000+00:00",
+        "duration_seconds": 140,
+        "output": "円](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)、[EUR/USDが1.06840ドル](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)。EUR/USDは一時1.0680ドルを下回りましたが、方向判断は据え置きです。\n\n既存記録とLing-finの署名を確認し、指定のDiscord通知も送信しました。Wikiの「FX マーケットウォッチ スキル仕様」を参照しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798009200000,
+      "next_run": 1798016400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T05:03:21.243000+00:00",
-        "completed_at": "2026-12-23T05:05:45.165000+00:00",
-        "duration_seconds": 144,
-        "output": "間窓を超えて未取得の決済が**7件**あり、レポートに注記しています。\n- 保存後にファイル本文とmtimeを確認し、Discordへ `longcat` 名義で完了報告を送信しました。\n\n[2026-12-23 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)  \n[history.sqlite3](/Users/hiro/Documents/cloude/AccountReport/history.sqlite3)",
+        "started_at": "2026-12-23T07:03:21.554000+00:00",
+        "completed_at": "2026-12-23T07:05:48.669000+00:00",
+        "duration_seconds": 147,
+        "output": "md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)\n- 本日推定残高: **1,211,890円**\n- Drive CSV 11件とPC同期版は全件バイト一致。SQLite照合は A=11、O=17、C=46、差異0、`integrity_check=ok`\n- レポートの実体とmtimeを読み戻し、`*longcat*` 署名を確認済み\n- 11口座のうち9口座は本日CSV未取得のため、推定残高には最終取得残高を含みます。別途、決済結果未取得の取引が7件あります\n- Discordは `longcat` 名義で送信成功しました",
         "inferred_failure": false
       }
     },
