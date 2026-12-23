@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:00:17.781292+00:00",
+  "updated_at": "2026-12-23T17:15:17.832444+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798045200000,
+      "next_run": 1798052400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T15:03:17.816000+00:00",
-        "completed_at": "2026-12-23T15:04:37.308000+00:00",
-        "duration_seconds": 79,
-        "output": "ro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20口座別実績.md)\n- Drive原本と同期CSV: 11件すべて一致。CSVとSQLiteの照合差異: 0件（A=11、O=17、C=46）\n- SQLite整合性: `ok`。既存のmissing取引は7件\n- 保存したファイルの実体・mtime・署名を確認済み\n- Discordへ `longcat` 名義で完了報告を送信しました\n\n当日CSVが確認できたのはOandaのみで、推定残高には他口座の最終取得残高を含みます。",
+        "started_at": "2026-12-23T17:03:20.007000+00:00",
+        "completed_at": "2026-12-23T17:04:32.511000+00:00",
+        "duration_seconds": 73,
+        "output": "hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20口座別実績.md)\n- 本日推定残高: **1,211,207円**\n- Drive CSV 11件・取引行65件とSQLiteの照合差異: **0件**\n- 保存ファイルの実体を読み戻して確認。mtimeは **2026-12-24 02:03:40 JST** です。\n\nDrive上で本日更新されていたのは2口座分で、残り9口座のCSVは古い状態でした。レポートには各口座の最終取得残高を載せ、その鮮度を記載しています。",
         "inferred_failure": false
       }
     },
