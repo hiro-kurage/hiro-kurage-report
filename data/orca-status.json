@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:00:26.344703+00:00",
+  "updated_at": "2026-12-23T08:15:23.867800+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T05:08:07.536000+00:00",
-        "completed_at": "2026-12-23T05:08:29.795000+00:00",
-        "duration_seconds": 22,
-        "output": "3-S-2026122303、-25pips)がすでにあり、同じ銘柄・同じ向きで重なっています。この重なりが解消すればTAKEにします。\n- **GBPJPY 売り(77006-S-2026122306)**: SKIPにしました。GBPUSD売り(78003-S-2026122203、-8pips)とGBP売りが重なっています。GBP売りの建玉が決済されればTAKEにします。\n\n今回は重なりだけで見送ったため、重要指標や要人発言は調べておらず、記録とDiscordには「不明」と書きました。健全性は正常で、口座XM1619363のEAも正常でした。\n\nTAKEがなかったので、発注はありません。",
+        "started_at": "2026-12-23T08:08:07.329000+00:00",
+        "completed_at": "2026-12-23T08:08:30.077000+00:00",
+        "duration_seconds": 23,
+        "output": "DNZD 売り)の1件だけでした。\n- **判断:** SKIP です。V3の擬似建玉にすでに同じAUDNZD売り(75003-S-2026122303)があり、現在 -24pips です。同じ銘柄・同じ向きの重なりに当たるため、見送りました。v2との2重の相方による重なりではありません。\n- **理由に書いたこと:** H4 SMA10/30 は上、日足は20/50/200日線の下です。AUDNZDの指標や要人発言は、ObsidianのマーケットウォッチにAUD・NZDの記載がなく不明のままです。先の建玉が決済されて重なりが解消すれば、TAKEにしていたと添えました。\n\n発注はしていません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T07:03:20.536000+00:00",
-        "completed_at": "2026-12-23T07:03:59.176000+00:00",
-        "duration_seconds": 39,
-        "output": "さい点は理由に書きました。\n- **日記**: 並行の記録なので日記ファイルは作らず、要点だけ記録しました（Obsidianのブリーフィングと12/23のマーケットウォッチを出典に、指標の時刻を書いています）。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。\n\n判断の理由で一点だけ、解釈を入れています。CHECK.mdの「同じ通貨の同じ向きが重なっている」をSKIPの理由として、JPY売の重なりを厳密にどう扱うかは迷いました。小ロットであることを理由にTAKEとしましたが、この解釈が厳しすぎると感じたら教えてください。",
+        "started_at": "2026-12-23T08:03:13.075000+00:00",
+        "completed_at": "2026-12-23T08:03:57.671000+00:00",
+        "duration_seconds": 45,
+        "output": "passed.\n  - AUD sells are already at 2. This is the third entry of the logic's five-way split, so I took it as planned.\n- **Diary:** Not written, as expected for the parallel record. The market note was saved through `diary.py`.\n- **Discord:** Sent as `bridge69(haiku)` with the 【試運転・haiku】 heading.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798029600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T07:03:19.770000+00:00",
-        "completed_at": "2026-12-23T07:03:48.654000+00:00",
-        "duration_seconds": 29,
-        "output": ":**\n  - 円売りがすでに3本あり、これが4本目になります。\n  - H4 の SMA10/30 は下向きで、日足は終値が20日・50日・200日線の下にあり、買いとは逆向きです。\n  - 今夜22:30 JST に米PCE・GDP確報が出ます。ただし約6.5時間先なので、待機（WAIT）には使えませんでした。\n  - 円売りが減る、またはH4が上向けばTAKEにしていました。\n- **日記・通知:** `diary.py` でサイン日記を更新し、Discordに判断を送りました。\n\n難しい判断ではなく、既定はTAKEです。円売りの重なりとH4・日足の逆向きを合わせて、見送りに寄せました。",
+        "started_at": "2026-12-23T08:03:12.187000+00:00",
+        "completed_at": "2026-12-23T08:04:25.381000+00:00",
+        "duration_seconds": 73,
+        "output": "3460589、0.03lot）。\n\n- **事前確認:** `check.py` の先頭は「本番の記録」と「【実取引】」で、健全性は正常でした。\n- **TAKEの理由:** 上限の検査はOKで、サイン直後の不利は2pipsでした。同じロジックの3本目で、AUD売2・NZD買2の偏りはありますが上限内なので、見送りませんでした。\n- **不明な点:** 12/23の豪・NZの重要指標は、WebSearchで確認できませんでした。Obsidianに12/23のブリーフィングもなかったため、記録には「不明」と書いています。\n- **記録:** サイン日記を更新し、Discordにも送信済みです。",
         "inferred_failure": false
       }
     },
