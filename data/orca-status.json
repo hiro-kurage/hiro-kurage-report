@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:17.760240+00:00",
+  "updated_at": "2026-12-23T19:15:17.403234+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T11:08:08.409000+00:00",
-        "completed_at": "2026-12-23T11:08:25.992000+00:00",
-        "duration_seconds": 18,
-        "output": "性とEAは正常で、共通の検査もOKでした。\n- **判断:** SKIPにしました。擬似建玉に同じAUDNZD売り（75003-S-2026122303、建値1.20717）がすでにあり、現在は-22pipsです。通貨の向きもAUD売3・NZD買3と偏っています。判断の基準にある「同じ通貨の同じ向きが重なっている」に当たります。v2が建てた同じkeyは2重の相方なので、重なりには数えていません。\n- **指標の調査:** 重要指標や要人発言は今回調べておらず、理由には「不明」と書きました。\n- **TAKEに変わる条件:** 同じ向きの建玉が決済されて重なりが解消すれば、TAKEしていました。",
+        "started_at": "2026-12-23T19:08:06.358000+00:00",
+        "completed_at": "2026-12-23T19:08:26.962000+00:00",
+        "duration_seconds": 21,
+        "output": "TAKE。サイン確定から0.1時間で、不利は+1pipsです。共通の検査はOKでした。V3の擬似建玉(USDJPY買・GBPUSD売)にAUD/NZDの重なりはありません。通貨の向きにある「AUD買1」はV3の建玉に無く、v2側のものです。\n- **相場**: H4 SMA10/30=上、RSI14=51、日足は20・50・200日線の下です。\n- **不明な点**: AUD/NZD固有の指標・要人発言は、Obsidianのマーケットウォッチに記載が無く不明と書きました。\n- **実取引**: 発注されません。XM1619363は年末停止(12/23 21:00予約)が掛かっているためです。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T11:03:21.375000+00:00",
-        "completed_at": "2026-12-23T11:03:49.918000+00:00",
-        "duration_seconds": 29,
-        "output": "同じロジックの売りが既に3本建っており、AUD売り・NZD買いが重なります。CHECK.mdでは見送りの理由にできる場面ですが、既定がTAKEなので今回はTAKEにしました。\n- **記録の誤り**: TAKEの理由文に「AUDNZD SELL 75003の23:00発」と書きましたが、既存の3本は12/23 03時・06時・09時発が正しいです。記録のCSVは手で直せないため、そのままにしています。\n- **日記**: 並行の記録なので日記は作られず、要点のみ記録しました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信しました。",
+        "started_at": "2026-12-23T19:03:07.739000+00:00",
+        "completed_at": "2026-12-23T19:03:44.899000+00:00",
+        "duration_seconds": 37,
+        "output": "4はクリスマス前の薄商いです。\n- **記録**: `decide.py` でTAKE（ロット0.03、約定価格1.20988）を記録し、`diary.py` で要点を記録しました。日記は並行の記録のため作られていません。\n\n**手順違反が1件あります。** 判断の前に、本番側の `Obsidian` の 12/23「サイン日記」を `grep` で一部読んでしまいました（`records/decisions.csv` や `notes.csv` は読んでいません）。判断はその内容に頼らず、今日の情報とWeb検索で行いました。ただ、独立判断の条件からは外れているので、記録として残しておきます。",
         "inferred_failure": false
       }
     },
@@ -41,11 +41,11 @@
       "schedule": "",
       "next_run": 1798116000000,
       "last_run": {
-        "status": "skipped_missed",
-        "started_at": "2026-12-23T13:00:03.323000+00:00",
-        "completed_at": null,
-        "duration_seconds": null,
-        "output": "",
+        "status": "completed",
+        "started_at": "2026-12-23T19:03:07.572000+00:00",
+        "completed_at": "2026-12-23T19:03:21.563000+00:00",
+        "duration_seconds": 14,
+        "output": "- **確認**: `check.py` の先頭に「本番の記録」と「【実取引】」が出ていました。健全性は正常でした。\n- **見送りの理由**: 実取引が年末停止（HALT、12/23 21:00 予約・hiro合意）の最中で、上限の検査が「注文できない」でした。再開予定は 2027/1/4 です。再開後に同条件のサインが出ればTAKEの方針です。\n- **日記**: 12/22、12/23、12/24 の分が更新されました。`--note` には重要指標を調べていないため「不明」と書きました。\n- **Discord**: 判断1件と擬似建玉5本を送りました。\n\n発注は一切していません。",
         "inferred_failure": false
       }
     },
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798052400000,
+      "next_run": 1798138800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T13:03:23.049000+00:00",
-        "completed_at": "2026-12-23T13:07:34.851000+00:00",
-        "duration_seconds": 252,
-        "output": "っていないので、元ノートの文字数の増え方と章立てから追記された部分を探し、ページにない事実だけを足しました。正確な差分までは分かりません。\n- **時刻訂正で数字が変わった仮説：** 五十日・C・D・E は、訂正後の数字を「現在」に、訂正前の数字を「経緯」に残しました。判定はどれも不合格のままです。\n- **締めの確認：** 最後の差分チェックでは、次回に回した6本だけが「追加」として出ます。予定どおりの状態です。\n\n5分足まとめでは、次の方針（値幅の表を設計の前提にする／別の型の仮説を続ける／一度止める）が hiro さんの判断待ちになっています。この点は試行結果のページに書いておきました。",
+        "started_at": "2026-12-23T19:03:20.076000+00:00",
+        "completed_at": "2026-12-23T19:06:33.284000+00:00",
+        "duration_seconds": 193,
+        "output": "ので、正否を決めずに時点順に並べてあります。必要ならご確認ください。\n- **定期ジョブの置き場所:** Wiki には「9/25 に Multica へ移行」とありますが、12/23 の記録では FX のジョブが Orca にあると書かれています。\n- **Corpus2Skill:** 12/23 に「書類」から消したフォルダと、Wiki にある導入先（`~/.claude/c2s/`）が同じものかどうかは分かりません。\n\niCloud の記録には、APIキーかもしれないファイルが iCloud に上がっているとあります（中身は未確認）。キーだった場合は置き場所を変える予定になっています。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798052400000,
+      "next_run": 1798066800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T15:03:17.814000+00:00",
-        "completed_at": "2026-12-23T15:04:39.790000+00:00",
-        "duration_seconds": 82,
-        "output": "ルでした。方向判断は維持し、米指標後のドル優勢を記録しています。[BEA公表資料](https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf)、[発表前の市場予想](https://live.euronext.com/en/financial-news/dollar-sits-near-21-month-high-last-us-inflation-data-year)\n\n保存内容と末尾の「Ling-fin」署名を読み戻して確認し、指定文面をDiscordへ送信しました。Wiki参照ページ: 「FX マーケットウォッチ スキル仕様」。",
+        "started_at": "2026-12-23T19:03:20.105000+00:00",
+        "completed_at": "2026-12-23T19:04:30.180000+00:00",
+        "duration_seconds": 70,
+        "output": "[本日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20マーケットウォッチ.md)の先頭に、04:04 JST時点の調査結果を追記しました。前回から**判断を変える重要な変化は確認できず**、USD/JPYは強気、EUR/USDは弱気の暫定判断を維持しています。保存内容を読み戻して確認し、指定のDiscord通知も送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798052400000,
+      "next_run": 1798059600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T17:03:20.007000+00:00",
-        "completed_at": "2026-12-23T17:04:32.511000+00:00",
-        "duration_seconds": 73,
-        "output": "hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20口座別実績.md)\n- 本日推定残高: **1,211,207円**\n- Drive CSV 11件・取引行65件とSQLiteの照合差異: **0件**\n- 保存ファイルの実体を読み戻して確認。mtimeは **2026-12-24 02:03:40 JST** です。\n\nDrive上で本日更新されていたのは2口座分で、残り9口座のCSVは古い状態でした。レポートには各口座の最終取得残高を載せ、その鮮度を記載しています。",
+        "started_at": "2026-12-23T19:03:20.108000+00:00",
+        "completed_at": "2026-12-23T19:04:22.226000+00:00",
+        "duration_seconds": 62,
+        "output": "integrity_check` は `ok` でした。Discordにも `longcat` 名義で完了報告を送信済みです。\n\nただし、**9口座のCSVが本日未取得**のため、その口座の残高は最終取得値を含みます。また、48時間窓外の `missing` 取引が7件あります。レポートにも未取得口座と古いデータの警告を記載しました。\n\n保存先: [2026-12-24 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20口座別実績.md)",
         "inferred_failure": false
       }
     },
