@@ -1,6 +1,214 @@
 {
-  "updated_at": "2026-12-23T12:45:39.218860+00:00",
+  "updated_at": "2026-12-23T13:00:18.112575+00:00",
   "automations": [
+    {
+      "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
+      "name": "bridge V3サイン判断(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798341000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T11:08:08.409000+00:00",
+        "completed_at": "2026-12-23T11:08:25.992000+00:00",
+        "duration_seconds": 18,
+        "output": "性とEAは正常で、共通の検査もOKでした。\n- **判断:** SKIPにしました。擬似建玉に同じAUDNZD売り（75003-S-2026122303、建値1.20717）がすでにあり、現在は-22pipsです。通貨の向きもAUD売3・NZD買3と偏っています。判断の基準にある「同じ通貨の同じ向きが重なっている」に当たります。v2が建てた同じkeyは2重の相方なので、重なりには数えていません。\n- **指標の調査:** 重要指標や要人発言は今回調べておらず、理由には「不明」と書きました。\n- **TAKEに変わる条件:** 同じ向きの建玉が決済されて重なりが解消すれば、TAKEしていました。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "76e1344b-62fa-4af2-abc4-01316779a64f",
+      "name": "bridge69サイン判断・並行記録(haiku/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798340400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T11:03:21.375000+00:00",
+        "completed_at": "2026-12-23T11:03:49.918000+00:00",
+        "duration_seconds": 29,
+        "output": "同じロジックの売りが既に3本建っており、AUD売り・NZD買いが重なります。CHECK.mdでは見送りの理由にできる場面ですが、既定がTAKEなので今回はTAKEにしました。\n- **記録の誤り**: TAKEの理由文に「AUDNZD SELL 75003の23:00発」と書きましたが、既存の3本は12/23 03時・06時・09時発が正しいです。記録のCSVは手で直せないため、そのままにしています。\n- **日記**: 並行の記録なので日記は作られず、要点のみ記録しました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信しました。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "1f2459be-2b98-4b15-a7bc-5ab41e858bee",
+      "name": "bridge69サイン判断・本番(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798029600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T11:03:19.999000+00:00",
+        "completed_at": "2026-12-23T11:04:13.645000+00:00",
+        "duration_seconds": 54,
+        "output": "本番の記録」「【実取引】」で、健全性は正常でした。\n- **対象:** 75003（一目TK）の4本目です。このロジックは5回に分けて入る設計です。ロットは0.03、SLは1.21891、TPは1.19891です。\n- **理由:** 上限の検査はOKでした。米PCE・GDPの発表は22:30 JSTで、AUD/NZD固有の指標は不明です。H4 SMA10/30は上、日足は各線の下、RSI14は62です。AUD売りが重なっていますが、分割エントリーの範囲内と判断しました。\n- **記録:** `diary.py` でサイン日記を更新しました。Discordにも判断と実取引の結果を送信済みです。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "45eefc8a-b5e5-4dd7-9b4e-74fba602776f",
+      "name": "EA-PO推移グラフ更新(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798037400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-22T14:53:19.773000+00:00",
+        "completed_at": "2026-12-22T14:53:48.544000+00:00",
+        "duration_seconds": 29,
+        "output": "した。そのままプッシュすると名前が消えるので、前回コミットのJSONと `2026-11-06 EA一覧.md` から名前を埋めてからコミットしました。\n- **名前が空のまま:** 41 EA（1619363 口座の 31 個と 900382850 口座の 10 個）は、前回のJSONと EA一覧のどちらにも名前がなく、null のままです。前回も null だったので、今回新しく消えたわけではありません。\n- **新しく加わった EA:** 1619363 口座の 279008 が増えています。\n\nJSONの整形でインデントを一度誤りましたが、前回と同じ形式に直してからコミットしています。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "2c2fc4db-0b6a-4ae8-a3c1-18a135d94034",
+      "name": "LLM Wiki 日次取り込み(Hermes/Opus)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798052400000,
+      "last_run": {
+        "status": "dispatch_failed",
+        "started_at": "2026-12-22T19:03:20.243000+00:00",
+        "completed_at": "2026-12-23T01:03:34.391000+00:00",
+        "duration_seconds": 21614,
+        "output": "│\n ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯\n ─ ready │ opus 5.5 │ 5h 59m │ voice off │ 6 sessions                                            ─ ~/.hermes/wiki-tools\n ❯ Try \"refactor the auth module\"",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "87681762-9509-4c0d-8c56-ba3a6edb8d05",
+      "name": "Obsidian当日ノートをGoogle Driveへ同期(codex/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798038000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T12:02:22.446000+00:00",
+        "completed_at": "2026-12-23T12:02:41.508000+00:00",
+        "duration_seconds": 19,
+        "output": "entials already configured?\n   - Preference for which auth method to use?\n\n4. **For testing:** Would you like me to create and test a synchronization script first before setting up the schedule?\n\nOnce you clarify these points, I can create the sync script and set it up according to your preferences.",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "44b51cc8-73b9-4491-8675-90e528c1357f",
+      "name": "ブリッジEAチェック(sonnet/Orca) 0830",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798068600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-22T23:33:20.849000+00:00",
+        "completed_at": "2026-12-22T23:33:54.717000+00:00",
+        "duration_seconds": 34,
+        "output": "- GOLD: H4は下向きで根拠はそろっています。ただ、PCE前の年末薄商いに約$38のSLを持ち越すリスクがあります。オーダーブックも約8.5時間前で採用できませんでした。\n  - AUDJPY: H4のRSIが78で買い追いできず、日足やSMC構造とも一致しません。\n- **記録:** `2026-12-23 Trade日記.md`を新規作成しました。`trade_log.csv`は、決済も新規約定もなかったため更新していません。\n- **要確認:** データ蓄積のみの7ペアは、今回もヒストリーが+0本のままです。EAが動いていない可能性が続いているので、MT4側の確認をお願いします。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "b1935323-a86d-48fd-81ef-e6bf345974d8",
+      "name": "ブリッジEAチェック(sonnet/Orca) 1300-1800-2300",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798034400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T09:00:22.024000+00:00",
+        "completed_at": "2026-12-23T09:00:49.378000+00:00",
+        "duration_seconds": 27,
+        "output": "JSTの米PCE・GDP前に建値化はせず、初期SLで受けます。\n- **USDJPY:** 見送りです。H4は下向きですが、日足のSMAは全て上で食い違います。\n- **GOLD:** 見送りです。H4は売られ過ぎで、PCE前の年末薄商いでもあります。保有がないので、トレール判定は不要でした。\n- **AUDJPY:** 見送りです。H4のRSIが高く、日足とSMC構造も一致しません。\n- **オーダーブック:** 00:00のスナップで6時間を超えているため不採用です。\n\nTrade日記には18:00分を追記しました。trade_log.csvは、新規約定も決済もないので更新していません。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "d81c6565-e0d3-4160-9e29-f8d3a46c4880",
+      "name": "マーケットウオッチ(codex/ling-fin, gpt-6-sol)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798038000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T11:03:22.041000+00:00",
+        "completed_at": "2026-12-23T11:05:48.883000+00:00",
+        "duration_seconds": 147,
+        "output": "iCloud~md~obsidian/Documents/iclouddriver/2026-12-23 マーケットウォッチ.md>)のfrontmatter直後に追記し、既存本文とLing-fin署名を確認しました。USD/JPY・EUR/USDとも前回の方向判断を維持し、**重要な変化なし**と記録しています。米PCE・GDPは[BEAの予定](https://www.bea.gov/news/schedule/full)では22:30 JST発表予定です。\n\n指定の文面をLing-fin名義でDiscordへ送信できました。Wiki「FX マーケットウォッチ スキル仕様」も参照しました。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "96baf6d0-ac54-412f-9781-691aa74b1096",
+      "name": "口座別週次成績集計(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798245000000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-19T00:33:22.521000+00:00",
+        "completed_at": "2026-12-19T00:33:50.487000+00:00",
+        "duration_seconds": 28,
+        "output": "900382850）は **−885円** でした。\n- ほかの9口座は増減なしです。\n- ベストデーは12/14（月）の +1,079円です。\n- ワーストデーは12/17（木）の −2,169円で、ほぼOandaの −2,030円によるものです。\n\n**データ上の注意**\n- 増減なしの口座の多くは、最終データが10/21か12/02で止まっています。「未更新」の可能性が高く、実際に損益ゼロとは限りません。\n- 週末値は12/18 23:53時点のファイルを使いました。12/19 08:04時点で SagitariusMicro は +44円動いています。これはW52の分として扱いました。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "06201755-31e0-4899-9202-dd585cf0993a",
+      "name": "口座別集計(longcat/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798030800000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-23T11:03:22.047000+00:00",
+        "completed_at": "2026-12-23T11:05:56.768000+00:00",
+        "duration_seconds": 155,
+        "output": "teの照合: **差異0件**。SQLite整合性チェックも `ok`\n- レポート実体・署名・更新時刻を確認済み（12月23日 20:04 JST）\n- Discordへ `longcat` 名義で完了報告を送信済み\n\nDrive上で本日データを取得できたのは2口座で、残る9口座は古い残高を表示しています。レポート内にも注意書きを付けました。\n\n[2026-12-23 口座別実績.md](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23%20口座別実績.md)",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "83dbcc43-bdea-4ede-ab49-4244d48f2b8a",
+      "name": "朝のブリーフィング(antigravity/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798065600000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-22T22:40:20.746000+00:00",
+        "completed_at": "2026-12-22T22:44:41.697000+00:00",
+        "duration_seconds": 261,
+        "output": "sers/hiro/.claude/skills/discord-notify/scripts/send_discord.js \"ブリーフィング...) (ctrl+o to expand)\n\n  2026年12月23日（水）の朝ブリーフィング（FX・マクロ特化版）を作成・保存し、ファイル実体の確認および Discord\n  への完了報告を完了しました。\n\n• 保存先パス: ~/Lib~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-23 ブリーフィング.md\n\n\n\n\n\n\n\n\n\n\n\n\n済み。",
+        "inferred_failure": false
+      }
+    },
+    {
+      "id": "57ec7171-81b0-4388-adb3-4f5f4d6a6335",
+      "name": "残高推移グラフ更新(sonnet/Orca)",
+      "provider": "",
+      "enabled": true,
+      "schedule": "",
+      "next_run": 1798034400000,
+      "last_run": {
+        "status": "completed",
+        "started_at": "2026-12-22T14:02:57.277000+00:00",
+        "completed_at": "2026-12-22T14:03:06.900000+00:00",
+        "duration_seconds": 10,
+        "output": "80% です。\n- 12/2から12/3にかけて残高が約6.8万円（1,282,595円→1,214,857円）下がっています。単月比のマイナスはほぼこの下落によるものです。\n- 全体は11口座で、うち7口座（Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitarius）はVPS停止中です。この7口座は画像に「停止中」と表示されます。\n- GWJPNstandard と RKTNstandard の2口座は、最終データが12/2のままです。VPS停止中の口座ではないので、データ取得が止まっていないか確認してください。",
+        "inferred_failure": false
+      }
+    },
     {
       "id": "20ca0259-9f2c-4ae2-a7d6-af7bd7854733",
       "name": "bridge69サイン判断・並行記録(haiku)",
