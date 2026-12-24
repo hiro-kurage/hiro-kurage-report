@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:00:18.613583+00:00",
+  "updated_at": "2026-12-24T03:15:17.523878+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -83,17 +83,17 @@
     },
     {
       "id": "87681762-9509-4c0d-8c56-ba3a6edb8d05",
-      "name": "Obsidian当日ノートをGoogle Driveへ同期(codex/Orca)",
+      "name": "Obsidian当日ノートをGoogle Driveへ同期(sonnet/Orca)",
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798081200000,
+      "next_run": 1798092000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T00:02:20.553000+00:00",
-        "completed_at": "2026-12-24T00:02:30.985000+00:00",
-        "duration_seconds": 10,
-        "output": "n↔Google Drive同期を、Asia/Tokyo時間で3時間ごとに自動実行するタスクをセットアップする\n2. **単回実行**: 今日の分を手動で同期する\n3. **スクリプト提供**: 後で手動実行できるスクリプトを作成する\n\n特に確認したい点：\n- Google Drive APIの認証設定は既に済んでいますか？\n- Vaultへのアクセス方法（ローカルパスで問題ないか）\n- 同期先のGoogle DriveフォルダIDが確認的に `1XH-T-l9iryzlsqupIeJ9cP3uuO_Yu51` で合っていますか？\n\n指示されたい方針を教えていただければ、すぐに対応いたします。",
+        "started_at": "2026-12-24T03:09:52.638000+00:00",
+        "completed_at": "2026-12-24T03:10:26.716000+00:00",
+        "duration_seconds": 34,
+        "output": "https://drive.google.com/file/d/17sHna5rhpP4hRh6x0_kMgPzS4elqu2Ks/view\n- `2026-12-23 Trade日記.md`: https://drive.google.com/file/d/1OF8oDCY6o9xkUuRnR27MCUje7vKjD0en/view\n\nこの5件は、Drive 上で手動削除するか、別経路(Drive デスクトップ同期など)で消す必要があります。今回新規作成した4ファイルは削除可能です。次回以降、前日分はこのコネクタで消せます。\n\nVault 側のファイルは読み取りのみで、通知は送っていません。",
         "inferred_failure": false
       }
     },
@@ -131,17 +131,17 @@
     },
     {
       "id": "d81c6565-e0d3-4160-9e29-f8d3a46c4880",
-      "name": "マーケットウオッチ(codex/ling-fin, gpt-6-sol)",
+      "name": "マーケットウオッチ(sonnet/ling-fin)",
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798081200000,
+      "next_run": 1798095600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-23T23:03:20.529000+00:00",
-        "completed_at": "2026-12-23T23:04:25.124000+00:00",
-        "duration_seconds": 65,
-        "output": "[本日のマーケットウォッチ](/Users/hiro/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20マーケットウォッチ.md)のfrontmatter直後に、08:04 JST時点の調査結果を追記しました。USD/JPYとEUR/USDの方向判断は前回から維持し、Ling-finの署名と既存記録を確認済みです。Discordにも指定の文面をLing-fin名義で送信しました。\n\n知識ベースでは `_wiki/specs/fx-market-watch.md` を参照しました。",
+        "started_at": "2026-12-24T03:09:52.453000+00:00",
+        "completed_at": "2026-12-24T03:10:32.696000+00:00",
+        "duration_seconds": 40,
+        "output": "値はYahoo Financeの1分足による参考気配で、実際の約定価格ではありません。\n\n追記の末尾に Ling-fin と署名しています。\n\nSources:\n- [Yahoo Finance USDJPY 1分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)\n- [Yahoo Finance EURUSD 1分足](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)",
         "inferred_failure": false
       }
     },
@@ -163,17 +163,17 @@
     },
     {
       "id": "06201755-31e0-4899-9202-dd585cf0993a",
-      "name": "口座別集計(longcat/Orca)",
+      "name": "口座別集計(sonnet/longcat)",
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798081200000,
+      "next_run": 1798088400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T01:03:20.572000+00:00",
-        "completed_at": "2026-12-24T01:04:11.690000+00:00",
-        "duration_seconds": 51,
-        "output": "uments/iCloud~md~obsidian/Documents/iclouddriver/2026-12-24%20口座別実績.md)\n- 本日推定残高: **1,211,194円**\n- Drive CSV 11件を取り込み、3回実行。SQLite `integrity_check` は `ok` でした。\n- **照合差異が残っています。** 11口座中9口座に本日CSVがなく、レポートには最終取得残高を含めています。また、1619363のCSVの未決済行とDBの既存決済状態などに食い違いがありました。\n- Discordへ `longcat` 名義で完了報告と差異を送信済みです。",
+        "started_at": "2026-12-24T03:13:55.347000+00:00",
+        "completed_at": "2026-12-24T03:14:29.744000+00:00",
+        "duration_seconds": 34,
+        "output": "aの2口座だけです。残り9口座は最終取得値のまま集計しています。レポート冒頭にもその旨の警告を入れました。\n\n- GWJPNstandardとRKTNstandardは、12/2が最後です。\n- Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitariusは、10/21が最後です。\n\n該当口座のMT4側（EAやDrive同期）の確認をおすすめします。\n\nレポートのfrontmatterは `from: codex` になっています。これは `account_report.py` が書き込む値で、今回は直していません。",
         "inferred_failure": false
       }
     },
