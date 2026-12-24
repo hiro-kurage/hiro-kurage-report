@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:00:18.415931+00:00",
+  "updated_at": "2026-12-24T23:15:17.135649+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798153200000,
+      "next_run": 1798167600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T19:03:22.035000+00:00",
-        "completed_at": "2026-12-24T19:03:45.740000+00:00",
-        "duration_seconds": 24,
-        "output": "- **EUR/USD:** 再評価水準の 1.0717ドルに一時触れましたが、定着しませんでした。Bearish 見通しの中立化は見送りました。\n- **補助指標:** 米10年債利回りは 5.03% でほぼ横ばいでした。Gold は 3,646ドル（約+0.8%）、Brent は 87.78ドル（約−0.8%）、日経225は 60,615円でした。DXY は取得できませんでした。\n- **材料:** Web検索で、12/25付のFed・日銀・ECBの政策決定や介入に関する新しい報道は見つかりませんでした。レートは Yahoo Finance の参考気配で、実口座の約定価格ではありません。",
+        "started_at": "2026-12-24T23:03:22.201000+00:00",
+        "completed_at": "2026-12-24T23:03:55.331000+00:00",
+        "duration_seconds": 33,
+        "output": "o Finance の値で、実口座の約定価格ではありません。スプレッドとスリッページは未確認です。\n\n追記した節では、以前から続く162円付近の介入警戒が上値を抑える要因として挙げています。\n\nSources:\n- [東京為替：ドル・円は161円47銭付近に上昇、日銀会合控え為替介入にも警戒](https://s.minkabu.jp/news/4683877)\n- [【為替介入】7月30日に1日で過去最大の7.9兆円（OANDA）](https://www.oanda.jp/lab-education/market_news/20261109_fx_intervention_record/)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798153200000,
+      "next_run": 1798160400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T21:03:22.036000+00:00",
-        "completed_at": "2026-12-24T21:03:41.145000+00:00",
+        "started_at": "2026-12-24T23:03:22.207000+00:00",
+        "completed_at": "2026-12-24T23:03:41.001000+00:00",
         "duration_seconds": 19,
-        "output": "eの11個のCSVにある取引チケットは、すべて `history.sqlite3` に入っています。\n- **CSVが古い口座**: 更新されたのは SagitariusMicro と Oanda の2口座だけです。ほかの9口座は、最終データがGWJPNstandard・RKTNstandard で12/2、Gold-V EA・X-MGR・XTRDstandard など7口座で10/21のままです。MT4側のEAやDrive同期の確認をお勧めします。\n\nSagitariusMicro には、決済結果を取りこぼしたポジションが7件あります。48時間の取込窓を超えたため、損益に反映されていません。",
+        "output": "りこぼしたポジション」が7件あります。48時間の窓を超えて未取得のためで、損益には反映されていません。\n\n今日のCSVが更新されていたのは1619363（SagitariusMicro）と900382850（Oanda）だけでした。残りの9口座は最終取得値で集計しているので、前日比は0として扱っています。GWJPNstandardの最終データは12/2で、537時間前です。この点はレポートにも警告として載せ、Discordにも書きました。\n\nレポートの先頭にある `from:` は `codex` になっています。これは `account_report.py` の出力どおりで、直していません。",
         "inferred_failure": false
       }
     },
