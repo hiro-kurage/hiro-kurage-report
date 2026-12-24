@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:00:18.214966+00:00",
+  "updated_at": "2026-12-24T21:15:17.602327+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798146000000,
+      "next_run": 1798156800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T18:02:21.837000+00:00",
-        "completed_at": "2026-12-24T18:02:42.566000+00:00",
-        "duration_seconds": 21,
-        "output": "drive.google.com/file/d/13F1ZSHFSbG511YhcbcdIk1DeFMRweK97/view?usp=drivesdk)\n\n**今後への影響**\n- 今回作成したファイルは、このコネクタに編集・削除の権限があります。次回以降の同名ファイルの更新や、翌日の前日付削除はできる見込みです。\n- ただしこのコネクタには、既存ファイルの中身を直接書き換える機能がありません。そのため、次回の3時間後の同期で今日のファイルに変更があれば、古いファイルをゴミ箱に入れて作り直す形になります。\n\nDiscordなどへの通知は送っていません。Vault側のファイルは読み取りだけです。",
+        "started_at": "2026-12-24T21:02:22.020000+00:00",
+        "completed_at": "2026-12-24T21:02:45.327000+00:00",
+        "duration_seconds": 23,
+        "output": "ッチ.md` | ゴミ箱に移せない |\n| `2026-12-23 ブリーフィング.md` | ゴミ箱に移せない |\n| `2026-12-23 本日の AIニュース.md` | ゴミ箱に移せない |\n| `2026-12-23 Trade日記.md` | ゴミ箱に移せない |\n\nこの5件は、このコネクタ経由で作ったものではないため、Driveが `canTrash: false` を返しました。削除は試していません。必要ならDrive上で手動で削除してください。12/24付のファイルはありませんでした。\n\nDiscordなどへの通知は送っていません。Vault側のファイルは読み取りのみです。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798146000000,
+      "next_run": 1798153200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T19:03:22.036000+00:00",
-        "completed_at": "2026-12-24T19:03:40.330000+00:00",
-        "duration_seconds": 18,
-        "output": "Oanda の変動です。\n- **CSVとDBの照合:** 全11口座で、Drive上のCSVの残高とDBの最新スナップショットが一致しました。やり直しは不要でした。\n\n9口座のCSVが古いままです。103578 と 81053672 は12/2、他7口座は10/21〜11/14から更新されていません。今日更新されたのは 1619363 と Oanda の2口座だけです。\n\n古い9口座は最終取得値のまま合計に含めています。レポート冒頭と Discord にも、この旨を警告として載せました。MT4側のAccountReporter EA か Drive同期が止まっていないか、確認をお勧めします。",
+        "started_at": "2026-12-24T21:03:22.036000+00:00",
+        "completed_at": "2026-12-24T21:03:41.145000+00:00",
+        "duration_seconds": 19,
+        "output": "eの11個のCSVにある取引チケットは、すべて `history.sqlite3` に入っています。\n- **CSVが古い口座**: 更新されたのは SagitariusMicro と Oanda の2口座だけです。ほかの9口座は、最終データがGWJPNstandard・RKTNstandard で12/2、Gold-V EA・X-MGR・XTRDstandard など7口座で10/21のままです。MT4側のEAやDrive同期の確認をお勧めします。\n\nSagitariusMicro には、決済結果を取りこぼしたポジションが7件あります。48時間の取込窓を超えたため、損益に反映されていません。",
         "inferred_failure": false
       }
     },
