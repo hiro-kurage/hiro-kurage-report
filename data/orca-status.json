@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:00:17.852031+00:00",
+  "updated_at": "2026-12-24T06:15:17.996859+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798092000000,
+      "next_run": 1798102800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T03:09:52.638000+00:00",
-        "completed_at": "2026-12-24T03:10:26.716000+00:00",
-        "duration_seconds": 34,
-        "output": "https://drive.google.com/file/d/17sHna5rhpP4hRh6x0_kMgPzS4elqu2Ks/view\n- `2026-12-23 Trade日記.md`: https://drive.google.com/file/d/1OF8oDCY6o9xkUuRnR27MCUje7vKjD0en/view\n\nこの5件は、Drive 上で手動削除するか、別経路(Drive デスクトップ同期など)で消す必要があります。今回新規作成した4ファイルは削除可能です。次回以降、前日分はこのコネクタで消せます。\n\nVault 側のファイルは読み取りのみで、通知は送っていません。",
+        "started_at": "2026-12-24T06:02:21.031000+00:00",
+        "completed_at": "2026-12-24T06:02:52.752000+00:00",
+        "duration_seconds": 32,
+        "output": "、[本日の AIニュース](https://drive.google.com/file/d/17sHna5rhpP4hRh6x0_kMgPzS4elqu2Ks/view)、[ブリーフィング](https://drive.google.com/file/d/1Lr-fMci28RmMYddFYBiqvrqc1BXpLqk2/view)、[2026-12-23.md](https://drive.google.com/file/d/13F1ZSHFSbG511YhcbcdIk1DeFMRweK97/view)\n- Vaultは読み取りのみで、Discord通知とMulticaの更新はしていません。",
         "inferred_failure": false
       }
     },
