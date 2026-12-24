@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:00:18.270817+00:00",
+  "updated_at": "2026-12-24T19:15:18.544084+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -71,13 +71,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798138800000,
+      "next_run": 1798225200000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-23T19:03:20.076000+00:00",
-        "completed_at": "2026-12-23T19:06:33.284000+00:00",
-        "duration_seconds": 193,
-        "output": "ので、正否を決めずに時点順に並べてあります。必要ならご確認ください。\n- **定期ジョブの置き場所:** Wiki には「9/25 に Multica へ移行」とありますが、12/23 の記録では FX のジョブが Orca にあると書かれています。\n- **Corpus2Skill:** 12/23 に「書類」から消したフォルダと、Wiki にある導入先（`~/.claude/c2s/`）が同じものかどうかは分かりません。\n\niCloud の記録には、APIキーかもしれないファイルが iCloud に上がっているとあります（中身は未確認）。キーだった場合は置き場所を変える予定になっています。",
+        "status": "skipped_precheck",
+        "started_at": "2026-12-24T19:03:22.019000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798138800000,
+      "next_run": 1798153200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T15:03:21.751000+00:00",
-        "completed_at": "2026-12-24T15:03:59.005000+00:00",
-        "duration_seconds": 37,
-        "output": "Fed・日銀・ECB の政策決定や介入の新規報道は、検索では見つかりませんでした。最新の記事は12/22分までです。\n\nファイルの場所は、Obsidian の iclouddriver 直下の `2026-12-25 マーケットウォッチ.md` です。\n\nSources:\n- [Market Outlook — December 22, 2026](https://www.mql5.com/en/blogs/post/785888)\n- [Market Outlook — December 21, 2026](https://www.mql5.com/en/blogs/post/785717)",
+        "started_at": "2026-12-24T19:03:22.035000+00:00",
+        "completed_at": "2026-12-24T19:03:45.740000+00:00",
+        "duration_seconds": 24,
+        "output": "- **EUR/USD:** 再評価水準の 1.0717ドルに一時触れましたが、定着しませんでした。Bearish 見通しの中立化は見送りました。\n- **補助指標:** 米10年債利回りは 5.03% でほぼ横ばいでした。Gold は 3,646ドル（約+0.8%）、Brent は 87.78ドル（約−0.8%）、日経225は 60,615円でした。DXY は取得できませんでした。\n- **材料:** Web検索で、12/25付のFed・日銀・ECBの政策決定や介入に関する新しい報道は見つかりませんでした。レートは Yahoo Finance の参考気配で、実口座の約定価格ではありません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798138800000,
+      "next_run": 1798146000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T17:03:21.889000+00:00",
-        "completed_at": "2026-12-24T17:03:47.466000+00:00",
-        "duration_seconds": 26,
-        "output": "ました。相違はなく、1回目で完了しています。\n- **本日のCSV更新**: 更新されていたのは SagitariusMicro と Oanda の2口座だけです。他の9口座は最終取得値で集計しています。\n  - GWJPNstandard と RKTNstandard は 12/2 が最後です。\n  - 残りの7口座は 10/21 が最後です。\n  - 該当口座の EA か Drive 同期を確認してください。\n- **取りこぼし**: SagitariusMicro に、決済結果を 48 時間の窓内で取得できなかったポジションが 7 件あります。これらの損益はレポートに反映されていません。",
+        "started_at": "2026-12-24T19:03:22.036000+00:00",
+        "completed_at": "2026-12-24T19:03:40.330000+00:00",
+        "duration_seconds": 18,
+        "output": "Oanda の変動です。\n- **CSVとDBの照合:** 全11口座で、Drive上のCSVの残高とDBの最新スナップショットが一致しました。やり直しは不要でした。\n\n9口座のCSVが古いままです。103578 と 81053672 は12/2、他7口座は10/21〜11/14から更新されていません。今日更新されたのは 1619363 と Oanda の2口座だけです。\n\n古い9口座は最終取得値のまま合計に含めています。レポート冒頭と Discord にも、この旨を警告として載せました。MT4側のAccountReporter EA か Drive同期が止まっていないか、確認をお勧めします。",
         "inferred_failure": false
       }
     },
