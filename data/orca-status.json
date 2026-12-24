@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:00:17.442961+00:00",
+  "updated_at": "2026-12-24T11:15:18.014501+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T07:08:01.374000+00:00",
-        "completed_at": "2026-12-24T07:08:17.184000+00:00",
-        "duration_seconds": 16,
-        "output": "**判断:** AUDNZD 買い（75003-B-2026122408）は SKIP です。擬似建玉に同じ AUDNZD 買い（75003-B-2026122320、建値1.20987、-7pips）が保有中で、同じ通貨の同じ向きが重なるためです。既存の建玉が決済されて重なりがなくなれば、TAKE していました。\n- **未調査:** 今日と明日の重要指標・要人発言は調べていません。SKIP の理由には「不明」と書きました。\n- **口座の状態:** `check3.py` の健全性は正常です。ただし XM1619363 は年末停止（HALT）中なので、TAKE でも発注されませんでした。",
+        "started_at": "2026-12-24T11:08:05.695000+00:00",
+        "completed_at": "2026-12-24T11:08:28.202000+00:00",
+        "duration_seconds": 23,
+        "output": "4、SL206.164、TP207.564）。\n  - 擬似建玉のUSDJPY買いとはJPY売りが重なります。ただ、GBPは保有中のGBPUSD売りと逆向きなので、通貨別の重なりは限定的と見ました。この点は理由に書いてあります。\n  - 共通の検査はOKでした。不利は+3pipsです。\n  - 植田日銀総裁の講演は開始時刻が未定のため、WAITは使っていません。GBP側の指標は調べられず、理由に「不明」と書きました。\n- **実取引:** 発注はありません。XM1619363は年末停止（12/23 21:00予約）中のため「発注しない」になりました。\n- **その他:** 健全性は正常でした。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T10:03:03.321000+00:00",
-        "completed_at": "2026-12-24T10:03:34.211000+00:00",
-        "duration_seconds": 31,
-        "output": "PFは1.21、〜2025年は1.59です。フォワード8件は-400pipsと不利ですが、判断基準では見送りの理由にしないので、TAKEとしました。\n- **待たなかった理由**: 植田日銀総裁の経団連講演は今日予定ですが、開始時刻が不明なのでWAITは使えません。12/25 08:30 JSTの東京都区部CPIは2時間以上先です。\n- **記録と通知**: `records/` の並行側に記録し、日記の要点を残しました。Discordには差出人 `bridge69(haiku)`、見出し【試運転・haiku】で送信済みです。\n\n使ったモデルIDは `claude-haiku-5-5` です。",
+        "started_at": "2026-12-24T11:03:07.245000+00:00",
+        "completed_at": "2026-12-24T11:03:43.246000+00:00",
+        "duration_seconds": 36,
+        "output": "so it is probably already over.\n  - Christmas-thin liquidity is a risk, but it is not a reason to skip under CHECK.md.\n- **Diary:** `diary.py` does not write a diary for the parallel record, so only the key points were recorded.\n- **Discord:** sent as `bridge69(haiku)` with the heading 【試運転・haiku】.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798116000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T10:03:03.134000+00:00",
-        "completed_at": "2026-12-24T10:03:16.635000+00:00",
-        "duration_seconds": 14,
-        "output": "で、TAKEは注文できません。12/23 21:00 に予約した年末停止が効いています。\n- **相場の値:** H4 SMA10/30は下、RSI14は40、効率比は0.35でした。サイン後の不利な動きは-1pipsです。\n- **調べていないこと:** 重要指標とニュースは未調査で、記録には「不明」と書きました。\n- **日記とDiscord:** サイン日記を更新し、Discordにも送信しました。擬似建玉は4本で、損失見込みは157円です。\n- **再開後:** 2027/1/4 12:00 の再開予定のあとに同じ条件のサインが出れば、TAKEにする方針です。\n\n発注は行っていません。",
+        "started_at": "2026-12-24T11:03:07.047000+00:00",
+        "completed_at": "2026-12-24T11:03:23.130000+00:00",
+        "duration_seconds": 16,
+        "output": "サイン内容:** 建値 206.864 に対し不利な動きは +3pips で、サインの前提は崩れていません。停止が解除されたあとの新しいサインなら TAKE の想定です。\n- **調べた範囲:** 12/24 のブリーフィングとマーケットウォッチは Obsidian に無く、重要指標や要人発言は調べていません。そのため理由とサイン日記には「不明」と書きました。\n- **記録と通知:** `decide.py` の記録と `diary.py` による日記更新（2026-12-24 サイン日記）は完了しました。Discord にも判断を送信しました。擬似建玉は 4 本です。\n\n発注はしていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798110000000,
+      "next_run": 1798124400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T07:03:21.051000+00:00",
-        "completed_at": "2026-12-24T07:03:42.177000+00:00",
-        "duration_seconds": 21,
-        "output": "*見方:** USD/JPY は強気（Bullish）、EUR/USD は弱気（Bearish）のままです。再評価の目安にしている水準（USD/JPY の 162.00円超定着／161.50円割れ、EUR/USD の 1.0663ドル割れ定着／1.0717ドル超への回復）には、どちらも届いていません。\n- **ムードと重要度:** 米インフレ高止まりとクリスマス前の薄商いで、重要度は★4、EA Risk は HIGH を維持しています。\n- **未確認の点:** 植田総裁の経団連講演の内容と市場反応は、検索でも見つからず未確認としました。\n\nYahoo の気配は実口座の約定価格ではありません。",
+        "started_at": "2026-12-24T11:03:21.394000+00:00",
+        "completed_at": "2026-12-24T11:03:46.252000+00:00",
+        "duration_seconds": 25,
+        "output": "0ドルから−0.00030ドルでほぼ横ばいでした。弱気（短期）を維持します。\n- **市場ムード・リスク:** ムードは米インフレ高止まりとクリスマス前の薄商いで、重要度は★4、EA RiskはHIGHのままです。\n\n植田総裁の講演内容や、12/24付の日本語市況記事は、今回の検索でも見つかりませんでした。レートはYahoo Financeの参考気配で、実際の約定価格ではありません。\n\nSources: [OANDA マーケットニュース 12/22](https://www.oanda.jp/lab-education/market_news/mn_1050133_202612221537/)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798110000000,
+      "next_run": 1798117200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T09:03:21.236000+00:00",
-        "completed_at": "2026-12-24T09:03:44.324000+00:00",
+        "started_at": "2026-12-24T11:03:21.396000+00:00",
+        "completed_at": "2026-12-24T11:03:44.325000+00:00",
         "duration_seconds": 23,
-        "output": "の CSV が古いままでした。内訳は次のとおりです。\n  - 12/2 が GWJPNstandard と RKTNstandard。\n  - 10/20〜21 が Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitarius。\n  \n  この9口座は最終取得値を残高と合計に含めて前日比を 0 としており、レポートにも警告を入れてあります。EA 側か Drive の同期を確認してください。\n- **frontmatter**: 既存スクリプトが `from: codex` と書いており、今回はそのままにしています。",
+        "output": "済ポジション数、決済済みの損益です。やり直しは不要でした。\n- **本日未更新の口座:** 11 口座のうち 9 口座は、CSV が本日更新されていません。GWJPNstandard は 12/2 の CSV が最終で、その他の 8 口座の CSV は 11/14 から 12/2 のものです。レポートには、最終取得値で集計し前日比を 0 とした旨の警告を入れてあります。口座の EA かドライブ同期が止まっていないか、確認をおすすめします。\n- **更新できた口座:** 本日更新されたのは SagitariusMicro（1619363）と Oanda（900382850）の 2 口座だけです。",
         "inferred_failure": false
       }
     },
