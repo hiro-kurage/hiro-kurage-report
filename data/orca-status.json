@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:00:28.845163+00:00",
+  "updated_at": "2026-12-24T15:15:33.079570+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798124400000,
+      "next_run": 1798135200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T12:02:21.537000+00:00",
-        "completed_at": "2026-12-24T12:02:44.985000+00:00",
-        "duration_seconds": 23,
-        "output": "経路で作られたファイルです。そのため `canTrash: false` と判定され、削除できませんでした。再試行はしていません。Drive 上で手動削除するか、元の同期手段で消す必要があります。\n\n**Vaultに無く対象外だったファイル**\n- `YYYY-MM-DD 本日のAIニュース.md`（「本日の AIニュース」表記も）\n- `YYYY-MM-DD A Iメモ.md`\n\nVault にあった `口座別実績.md` と `サイン日記.md` は、対象外なので同期していません。\n\nVault 側のファイルは読み取りだけで、変更していません。Discord などへの通知も送っていません。",
+        "started_at": "2026-12-24T15:02:21.750000+00:00",
+        "completed_at": "2026-12-24T15:02:38.982000+00:00",
+        "duration_seconds": 17,
+        "output": "026-12-23分）は、Driveの権限（`canTrash: false`）でこのコネクタから削除できず、フォルダに残っています。このコネクタは、自分が作成したファイルしか変更できないことがあります。\n  - 2026-12-23 マーケットウォッチ.md\n  - 2026-12-23 Trade日記.md\n  - 2026-12-23 本日の AIニュース.md\n  - 2026-12-23 ブリーフィング.md\n  - 2026-12-23.md\n- この5件はDriveで直接削除してください。\n\nVault側は読み取りのみで、Discord通知とMulticaの更新は行っていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798124400000,
+      "next_run": 1798138800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T11:03:21.394000+00:00",
-        "completed_at": "2026-12-24T11:03:46.252000+00:00",
-        "duration_seconds": 25,
-        "output": "0ドルから−0.00030ドルでほぼ横ばいでした。弱気（短期）を維持します。\n- **市場ムード・リスク:** ムードは米インフレ高止まりとクリスマス前の薄商いで、重要度は★4、EA RiskはHIGHのままです。\n\n植田総裁の講演内容や、12/24付の日本語市況記事は、今回の検索でも見つかりませんでした。レートはYahoo Financeの参考気配で、実際の約定価格ではありません。\n\nSources: [OANDA マーケットニュース 12/22](https://www.oanda.jp/lab-education/market_news/mn_1050133_202612221537/)",
+        "started_at": "2026-12-24T15:03:21.751000+00:00",
+        "completed_at": "2026-12-24T15:03:59.005000+00:00",
+        "duration_seconds": 37,
+        "output": "Fed・日銀・ECB の政策決定や介入の新規報道は、検索では見つかりませんでした。最新の記事は12/22分までです。\n\nファイルの場所は、Obsidian の iclouddriver 直下の `2026-12-25 マーケットウォッチ.md` です。\n\nSources:\n- [Market Outlook — December 22, 2026](https://www.mql5.com/en/blogs/post/785888)\n- [Market Outlook — December 21, 2026](https://www.mql5.com/en/blogs/post/785717)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798124400000,
+      "next_run": 1798131600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T13:03:21.605000+00:00",
-        "completed_at": "2026-12-24T13:03:46.381000+00:00",
-        "duration_seconds": 25,
-        "output": "日分のCSVが来ていません。SagitariusMicroとOandaだけが当日分です。他の9口座は最終取得値で表示し、合計にも含めています。最終取得日は、GWJPNstandardとRKTNstandardが12/2、残りの7口座が10/21です。このため推定残高は最新の実残高とずれている可能性があります。\n- **SagitariusMicroの取りこぼし:** 決済結果を取りこぼしたポジションが7件あり、損益に反映されていません。\n- **frontmatter:** 保存したレポートの先頭は `from: codex` のままで、スクリプトが書き出した値です。今回は手を付けていません。",
+        "started_at": "2026-12-24T15:03:21.753000+00:00",
+        "completed_at": "2026-12-24T15:03:47.335000+00:00",
+        "duration_seconds": 26,
+        "output": "次のとおりです。\n  - 103578、81053672: 12/2\n  - 1619363: 12/24\n  - それ以外: 10/21\n- **日付:** 実行が 12/25 の 00:03 だったため、本日の確定損益はすべて0です。12/24分は前日のレポートに入っています。\n- **取りこぼし:** SagitariusMicro に、決済結果を取りこぼしたポジションが7件あります。損益には反映されていません。\n- **メタデータ:** レポート先頭の frontmatter が `from: codex` になっています。これはスクリプト側の既存の書き方なので、今回は変えていません。",
         "inferred_failure": false
       }
     },
