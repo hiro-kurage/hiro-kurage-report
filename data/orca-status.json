@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:00:18.544315+00:00",
+  "updated_at": "2026-12-24T07:15:18.236799+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798341000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T04:08:01.358000+00:00",
-        "completed_at": "2026-12-24T04:08:16.025000+00:00",
-        "duration_seconds": 15,
-        "output": "口座XM1619363は、12/23 21:00に予約した年末停止(HALT)のままです。\n- **候補:** `75003-B-2026122405` AUDNZD買いが1件ありました。\n- **判断:** SKIPです。擬似建玉に同じAUDNZD買い(`75003-B-2026122320`)がすでにあり、同じ通貨の同じ向きが重なっていました。口座が停止中で、TAKEしても発注されない状態でもありました。既存の建玉が決済されていれば、TAKEにしていた理由として記録しました。\n- **指標・要人発言:** 調べていません。理由には「不明」と書きました。重なりだけでSKIPにできたためです。",
+        "started_at": "2026-12-24T07:08:01.374000+00:00",
+        "completed_at": "2026-12-24T07:08:17.184000+00:00",
+        "duration_seconds": 16,
+        "output": "**判断:** AUDNZD 買い（75003-B-2026122408）は SKIP です。擬似建玉に同じ AUDNZD 買い（75003-B-2026122320、建値1.20987、-7pips）が保有中で、同じ通貨の同じ向きが重なるためです。既存の建玉が決済されて重なりがなくなれば、TAKE していました。\n- **未調査:** 今日と明日の重要指標・要人発言は調べていません。SKIP の理由には「不明」と書きました。\n- **口座の状態:** `check3.py` の健全性は正常です。ただし XM1619363 は年末停止（HALT）中なので、TAKE でも発注されませんでした。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798340400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T04:03:08.059000+00:00",
-        "completed_at": "2026-12-24T04:03:40.088000+00:00",
-        "duration_seconds": 32,
-        "output": "12/24 briefing or in a web search. I could not confirm the timing, so I did not use WAIT.\n- **Diary:** `diary.py` did not write a diary for the parallel record, as CHECK.md specifies. The note was recorded only as key points.\n- **Discord:** sent with sender `bridge69(haiku)` and heading 【試運転・haiku】.",
+        "started_at": "2026-12-24T07:03:07.140000+00:00",
+        "completed_at": "2026-12-24T07:03:44.789000+00:00",
+        "duration_seconds": 38,
+        "output": "日足が下向きでも逆張り型なので見送り理由にしていません。2026年PFは1.36。\n- **指標:** 豪州・NZの指標や中銀発言は、ブリーフィングのカレンダーにも検索にも見つからず「不明」と記録しました。12/25は豪州・NZが休場で薄商いが見込まれるため、Discordの本文に注意として書いています。\n- **日記:** 並行の記録なので日記は作られず、要点だけ記録しました。\n- **Discord:** 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信済み。\n\n健全性は正常でした。`check.py` の先頭には「並行の記録: haiku」と出ています。",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798116000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T04:03:07.909000+00:00",
-        "completed_at": "2026-12-24T04:03:22.134000+00:00",
-        "duration_seconds": 14,
-        "output": "AUDNZD買い（75003）を見送りとして記録し、Discordに送りました。\n\n- **理由:** 実取引が年末停止中（HALT。12/23 21:00に予約、hiroと合意済み）で、上限の検査が「注文できない」でした。\n- **事前確認:** `check.py` の先頭は「本番の記録」「【実取引】」で、健全性は正常でした。\n- **日記:** サイン日記は更新済みです。AUDNZDの指標・ニュースは調べておらず、日記には「不明」と書きました。\n- **擬似建玉:** 4本です。\n\n再開後に同じ条件なら、TAKEの対象でした。",
+        "started_at": "2026-12-24T07:03:06.971000+00:00",
+        "completed_at": "2026-12-24T07:03:19.302000+00:00",
+        "duration_seconds": 12,
+        "output": "引】」でした。健全性は正常、v2 EA も正常です。\n- **停止の内容:** 12/23 21:00 に予約した年末停止で、再開は 2027/1/4 12:00 の予定です。\n- **見送りの理由:** SKIP の理由欄には、停止中であることと、AUDNZD の指標・ニュースは調べていないので「不明」と書きました。再開後に同条件（ADX<20 の一目クロス）のサインが出れば、TAKE の対象になります。\n- **日記とDiscord:** サイン日記は更新済みで、Discordにも送信しました。擬似建玉は 4 本です。\n\n発注や `instructions.csv` の作成はしていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798095600000,
+      "next_run": 1798110000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T03:09:52.453000+00:00",
-        "completed_at": "2026-12-24T03:10:32.696000+00:00",
-        "duration_seconds": 40,
-        "output": "値はYahoo Financeの1分足による参考気配で、実際の約定価格ではありません。\n\n追記の末尾に Ling-fin と署名しています。\n\nSources:\n- [Yahoo Finance USDJPY 1分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=1m&range=1d)\n- [Yahoo Finance EURUSD 1分足](https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d)",
+        "started_at": "2026-12-24T07:03:21.051000+00:00",
+        "completed_at": "2026-12-24T07:03:42.177000+00:00",
+        "duration_seconds": 21,
+        "output": "*見方:** USD/JPY は強気（Bullish）、EUR/USD は弱気（Bearish）のままです。再評価の目安にしている水準（USD/JPY の 162.00円超定着／161.50円割れ、EUR/USD の 1.0663ドル割れ定着／1.0717ドル超への回復）には、どちらも届いていません。\n- **ムードと重要度:** 米インフレ高止まりとクリスマス前の薄商いで、重要度は★4、EA Risk は HIGH を維持しています。\n- **未確認の点:** 植田総裁の経団連講演の内容と市場反応は、検索でも見つからず未確認としました。\n\nYahoo の気配は実口座の約定価格ではありません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798095600000,
+      "next_run": 1798102800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T05:03:20.966000+00:00",
-        "completed_at": "2026-12-24T05:03:42.800000+00:00",
-        "duration_seconds": 22,
-        "output": "の照合**: 今日更新された2口座（SagitariusMicro、Oanda）の残高と、未決済・決済済みの件数が一致しました。やり直しは不要でした。\n- **古いCSV**: 他の9口座はGoogleドライブ上のCSVが古いままです。最終更新は10/21〜12/2で、元のEA側の出力が止まっている可能性があります。レポートには各口座の最終値を載せ、合計にも含めています。前日比は0として扱いました。この旨はレポート内の警告とDiscordにも書いてあります。\n- **取りこぼし**: SagitariusMicroに、決済結果を取りこぼしたポジションが7件あります。損益には反映されていません。",
+        "started_at": "2026-12-24T07:03:21.058000+00:00",
+        "completed_at": "2026-12-24T07:03:40.479000+00:00",
+        "duration_seconds": 19,
+        "output": "**未更新の口座:** 本日更新されていたCSVは、1619363と900382850の2口座だけでした。残りの9口座はCSVが古く、最終取得値のまま合計に含めています。レポート冒頭にその旨の警告が出ます。\n- **古さが目立つ口座:** 103578と81053672は12/2以降、他7口座は10/21以降の更新がありません。EAとドライブの同期を確認してください。\n- **frontmatter:** スクリプトが `from: codex` と書き込んでおり、`from: claude` には直していません。\n- **Discord:** 送信は成功し、上の未更新の件も本文に書きました。",
         "inferred_failure": false
       }
     },
