@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:00:17.041554+00:00",
+  "updated_at": "2026-12-24T05:15:18.454152+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798088400000,
+      "next_run": 1798095600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T03:13:55.347000+00:00",
-        "completed_at": "2026-12-24T03:14:29.744000+00:00",
-        "duration_seconds": 34,
-        "output": "aの2口座だけです。残り9口座は最終取得値のまま集計しています。レポート冒頭にもその旨の警告を入れました。\n\n- GWJPNstandardとRKTNstandardは、12/2が最後です。\n- Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitariusは、10/21が最後です。\n\n該当口座のMT4側（EAやDrive同期）の確認をおすすめします。\n\nレポートのfrontmatterは `from: codex` になっています。これは `account_report.py` が書き込む値で、今回は直していません。",
+        "started_at": "2026-12-24T05:03:20.966000+00:00",
+        "completed_at": "2026-12-24T05:03:42.800000+00:00",
+        "duration_seconds": 22,
+        "output": "の照合**: 今日更新された2口座（SagitariusMicro、Oanda）の残高と、未決済・決済済みの件数が一致しました。やり直しは不要でした。\n- **古いCSV**: 他の9口座はGoogleドライブ上のCSVが古いままです。最終更新は10/21〜12/2で、元のEA側の出力が止まっている可能性があります。レポートには各口座の最終値を載せ、合計にも含めています。前日比は0として扱いました。この旨はレポート内の警告とDiscordにも書いてあります。\n- **取りこぼし**: SagitariusMicroに、決済結果を取りこぼしたポジションが7件あります。損益には反映されていません。",
         "inferred_failure": false
       }
     },
