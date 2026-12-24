@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:00:17.467521+00:00",
+  "updated_at": "2026-12-24T09:15:17.405780+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798102800000,
+      "next_run": 1798113600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T06:02:21.031000+00:00",
-        "completed_at": "2026-12-24T06:02:52.752000+00:00",
-        "duration_seconds": 32,
-        "output": "、[本日の AIニュース](https://drive.google.com/file/d/17sHna5rhpP4hRh6x0_kMgPzS4elqu2Ks/view)、[ブリーフィング](https://drive.google.com/file/d/1Lr-fMci28RmMYddFYBiqvrqc1BXpLqk2/view)、[2026-12-23.md](https://drive.google.com/file/d/13F1ZSHFSbG511YhcbcdIk1DeFMRweK97/view)\n- Vaultは読み取りのみで、Discord通知とMulticaの更新はしていません。",
+        "started_at": "2026-12-24T09:02:21.303000+00:00",
+        "completed_at": "2026-12-24T09:02:49.370000+00:00",
+        "duration_seconds": 28,
+        "output": "ッチ.md`\n- `2026-12-23 Trade日記.md`\n- `2026-12-23 本日の AIニュース.md`\n- `2026-12-23 ブリーフィング.md`\n- `2026-12-23.md`\n\nこれらはDrive上でhiroさんが直接削除する必要があります。\n\n**Vaultに無く対象外:** 当日分の「本日のAIニュース」と「A Iメモ」。Vaultには、`口座別実績.md` と `サイン日記.md` もありましたが、対象リスト外なので同期していません。\n\nVault側のファイルは読み取りのみで、変更していません。Discord通知とMulticaの更新も行っていません。",
         "inferred_failure": false
       }
     },
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798102800000,
+      "next_run": 1798120800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T04:00:20.906000+00:00",
-        "completed_at": "2026-12-24T04:00:46.733000+00:00",
-        "duration_seconds": 26,
-        "output": "* H4も日足も下向きですが、年末の薄商いでH4 ATRが大きいため見送りました。保有がないので、トレール判定は対象外です。\n  - **AUDJPY:** H4は上向きですが、H1のRSIが77.5と過熱しています。日足のSMA50・SMA200は下です。\n- **オーダーブック:** マーケットウォッチの記載は12/24 00:00のスナップショットで約13時間前のため、判断には使っていません。\n- **記録:** Trade日記に13:00の項を追記しました。保有・指示に変化がなく、決済検知もないので、`trade_log.csv`は更新していません。\n\n次回は18:00のチェックです。",
+        "started_at": "2026-12-24T09:00:21.318000+00:00",
+        "completed_at": "2026-12-24T09:00:50.837000+00:00",
+        "duration_seconds": 30,
+        "output": "リスマスの薄商いも重なります。\n- **GOLD:** 見送りです。H4は下向きですが、H1のRSIが78の戻り局面で、H4のATRが大きく、薄商いでもあります。\n- **AUDJPY:** 見送りです。H4は上向きですが、日足のSMA50/200は下にあり、根拠がそろいませんでした。\n- **オーダーブック:** マーケットウォッチの記載は12/24 00:00のスナップショットで、約18時間前です。6時間を超えるため使っていません。\n\n日記は `2026-12-24 Trade日記.md` に追記しました。新規エントリーも決済もないので、`trade_log.csv` の更新はありません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798102800000,
+      "next_run": 1798110000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T07:03:21.058000+00:00",
-        "completed_at": "2026-12-24T07:03:40.479000+00:00",
-        "duration_seconds": 19,
-        "output": "**未更新の口座:** 本日更新されていたCSVは、1619363と900382850の2口座だけでした。残りの9口座はCSVが古く、最終取得値のまま合計に含めています。レポート冒頭にその旨の警告が出ます。\n- **古さが目立つ口座:** 103578と81053672は12/2以降、他7口座は10/21以降の更新がありません。EAとドライブの同期を確認してください。\n- **frontmatter:** スクリプトが `from: codex` と書き込んでおり、`from: claude` には直していません。\n- **Discord:** 送信は成功し、上の未更新の件も本文に書きました。",
+        "started_at": "2026-12-24T09:03:21.236000+00:00",
+        "completed_at": "2026-12-24T09:03:44.324000+00:00",
+        "duration_seconds": 23,
+        "output": "の CSV が古いままでした。内訳は次のとおりです。\n  - 12/2 が GWJPNstandard と RKTNstandard。\n  - 10/20〜21 が Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitarius。\n  \n  この9口座は最終取得値を残高と合計に含めて前日比を 0 としており、レポートにも警告を入れてあります。EA 側か Drive の同期を確認してください。\n- **frontmatter**: 既存スクリプトが `from: codex` と書いており、今回はそのままにしています。",
         "inferred_failure": false
       }
     },
