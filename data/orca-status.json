@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:00:17.924209+00:00",
+  "updated_at": "2026-12-24T12:15:20.262293+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798113600000,
+      "next_run": 1798124400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T09:02:21.303000+00:00",
-        "completed_at": "2026-12-24T09:02:49.370000+00:00",
-        "duration_seconds": 28,
-        "output": "ッチ.md`\n- `2026-12-23 Trade日記.md`\n- `2026-12-23 本日の AIニュース.md`\n- `2026-12-23 ブリーフィング.md`\n- `2026-12-23.md`\n\nこれらはDrive上でhiroさんが直接削除する必要があります。\n\n**Vaultに無く対象外:** 当日分の「本日のAIニュース」と「A Iメモ」。Vaultには、`口座別実績.md` と `サイン日記.md` もありましたが、対象リスト外なので同期していません。\n\nVault側のファイルは読み取りのみで、変更していません。Discord通知とMulticaの更新も行っていません。",
+        "started_at": "2026-12-24T12:02:21.537000+00:00",
+        "completed_at": "2026-12-24T12:02:44.985000+00:00",
+        "duration_seconds": 23,
+        "output": "経路で作られたファイルです。そのため `canTrash: false` と判定され、削除できませんでした。再試行はしていません。Drive 上で手動削除するか、元の同期手段で消す必要があります。\n\n**Vaultに無く対象外だったファイル**\n- `YYYY-MM-DD 本日のAIニュース.md`（「本日の AIニュース」表記も）\n- `YYYY-MM-DD A Iメモ.md`\n\nVault にあった `口座別実績.md` と `サイン日記.md` は、対象外なので同期していません。\n\nVault 側のファイルは読み取りだけで、変更していません。Discord などへの通知も送っていません。",
         "inferred_failure": false
       }
     },
