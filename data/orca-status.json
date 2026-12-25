@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:45:18.829731+00:00",
+  "updated_at": "2026-12-25T15:00:22.583689+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -55,13 +55,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798210200000,
+      "next_run": 1798296600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T14:53:21.779000+00:00",
-        "completed_at": "2026-12-24T14:53:46.472000+00:00",
-        "duration_seconds": 25,
-        "output": "11EAです。\n  - どちらも前回公開分で名前が空だったものです。\n  - 2026-11-06 EA一覧.md に載っていないため、補完元がありませんでした。\n  - ダッシュボード上ではマジックNoだけの表示になります。\n- **差分の大きさ**: JSONの差分が約4万行と大きいのは、再整形（indent=1）したためです。内容の変更ではありません。\n\n確認URL: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html\n\nEA一覧に1619363の追加分と900382850を載せてもらえれば、次回から名前を埋められます。",
+        "started_at": "2026-12-25T14:53:23.448000+00:00",
+        "completed_at": "2026-12-25T14:53:44.239000+00:00",
+        "duration_seconds": 21,
+        "output": "ata.json` だけをコミットしました。未追跡の `.DS_Store` は含めていません。\n- **反映先**: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html\n\nEA名が空のままのものが43件あります。内訳は 1619363（SagitariusMicro）が32件、900382850 が11件です。前回のコミットにも `2026-11-06 EA一覧.md` にも載っていないマジックNoなので、補完できませんでした。ダッシュボードではマジックNoだけの表示になります。名前を付けるなら、EA一覧への追記が必要です。",
         "inferred_failure": false
       }
     },
