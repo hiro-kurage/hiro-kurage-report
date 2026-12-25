@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:00:20.677447+00:00",
+  "updated_at": "2026-12-25T17:15:18.348927+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798218000000,
+      "next_run": 1798225200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-25T15:03:23.513000+00:00",
-        "completed_at": "2026-12-25T15:03:46.988000+00:00",
-        "duration_seconds": 23,
-        "output": "ータが10月21日か12月2日のままです。そのため残高は最終取得値で表示し、前日比は0です。合計にもこの古い値が入っています。\n- **要確認の口座:** SagitariusMicro には決済結果を取りこぼしたポジションが7件あり、損益に未反映です。\n- **前文の表記:** レポート冒頭の注記は「10口座未取得」ですが、実際に古いのは9口座です。SagitariusMicro は更新日が今日ではなく昨日のためです。\n- **frontmatter:** スクリプトが `from: codex` と書き出しています。今回は直していません。\n\nMT4のEAとドライブの同期を確認してください。",
+        "started_at": "2026-12-25T17:03:23.602000+00:00",
+        "completed_at": "2026-12-25T17:03:45.829000+00:00",
+        "duration_seconds": 22,
+        "output": "Vのままでした。\n  - GWJPNstandardとRKTNstandardは12/2が最終です。\n  - Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitariusは10/21が最終です。\n  - これらは最終取得値のまま合計に入れているため、推定残高は実際とずれている可能性があります。EA側とDrive同期の確認をお願いします。\n  - この件はレポートの警告欄とDiscordにも書いてあります。\n\nレポートの先頭にある `from: codex` は、スクリプトが出力する値のままです。\n\n*longcat*",
         "inferred_failure": false
       }
     },
