@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:00:17.788430+00:00",
+  "updated_at": "2026-12-25T07:15:17.656931+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798182000000,
+      "next_run": 1798196400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-25T03:03:22.648000+00:00",
-        "completed_at": "2026-12-25T03:03:51.026000+00:00",
-        "duration_seconds": 28,
-        "output": "- **日経225:** 12:00前時点で60,316円、前日比で約0.5%の下落です。\n- **米10年債利回り、DXY、Gold、Brent:** 最終取得が03〜04時台のため、08:05時点から変化は確認できませんでした。\n- **材料:** Fed・日銀・ECBの新たな政策決定や、12/25付の介入に関する新規報道は見つかりませんでした。検索で出た記事は日付不明のものだけでした。\n\n価格はYahoo Financeの参考気配で、実口座の約定価格ではありません。\n\nSources:\n- [みんかぶ 東京為替概況](https://s.minkabu.jp/news/4689232)",
+        "started_at": "2026-12-25T07:03:22.947000+00:00",
+        "completed_at": "2026-12-25T07:03:47.437000+00:00",
+        "duration_seconds": 24,
+        "output": "old、Brent:** 最後に取得できた値が 03:00〜04:00 JST 前後のため、12:05 時点から実質変化なしとして扱いました。\n- **材料:** Fed・日銀・ECB の新たな政策決定や、12/25 付の介入報道は見つかりませんでした。\n- **EA リスク:** クリスマス当日の薄商いのため HIGH のままです。\n\n参考気配は Yahoo Finance の値で、実口座の約定価格ではありません。spread と slippage は確認できていません。\n\nSources:\n- [みんかぶ 東京為替概況](https://s.minkabu.jp/news/4690126)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798182000000,
+      "next_run": 1798189200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-25T05:03:22.807000+00:00",
-        "completed_at": "2026-12-25T05:03:45.149000+00:00",
-        "duration_seconds": 22,
-        "output": "A、C-GROUP、NanGan、H-Sagitarius\n\nこれらの残高は最終取得値のまま合計に含めているため、実際の残高とずれている可能性があります。MT4側のEAとDriveの同期を確認してください。レポート冒頭にも警告を入れてあります。\n\n**取りこぼし:** SagitariusMicroには、決済結果を取りこぼしたポジションが7件あります。48時間の窓を超えているため、損益には反映されていません。\n\n**frontmatter:** レポートの冒頭が `from: codex` になっています。`account_report.py` に固定で書かれている値で、今回は直していません。",
+        "started_at": "2026-12-25T07:03:22.949000+00:00",
+        "completed_at": "2026-12-25T07:03:42.045000+00:00",
+        "duration_seconds": 19,
+        "output": "い9口座**: 最終取得値を表示し、合計にも含めています。前日比は0扱いです。GWJPNstandard と RKTNstandard は 12/2、残りは 10/20〜21 が最終です。EA か Drive 同期の確認をお勧めします。\n- **CSVとDBの照合**: 取り込んだ11ファイルのうち、各口座の最新の残高(総残高・現金)をDBと突き合わせました。全口座で一致し、やり直しは不要でした。取引1件ごとの突き合わせまではしていません。\n\nレポート冒頭のメタ情報が `from: codex` になっています。`account_report.py` が書き出した値なので、そのままにしました。",
         "inferred_failure": false
       }
     },
