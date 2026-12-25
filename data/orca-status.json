@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:00:17.823748+00:00",
+  "updated_at": "2026-12-25T03:15:18.381829+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798167600000,
+      "next_run": 1798178400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-25T00:02:22.397000+00:00",
-        "completed_at": "2026-12-25T00:02:52.209000+00:00",
-        "duration_seconds": 30,
-        "output": "elqu2Ks/view?usp=drivesdk)\n- [2026-12-23 ブリーフィング.md](https://drive.google.com/file/d/1Lr-fMci28RmMYddFYBiqvrqc1BXpLqk2/view?usp=drivesdk)\n- [2026-12-23.md](https://drive.google.com/file/d/13F1ZSHFSbG511YhcbcdIk1DeFMRweK97/view?usp=drivesdk)\n\n2026-12-24付のファイルはDriveにありませんでした。Vault側は読み取りのみで、通知は送っていません。",
+        "started_at": "2026-12-25T03:02:22.644000+00:00",
+        "completed_at": "2026-12-25T03:02:40.293000+00:00",
+        "duration_seconds": 18,
+        "output": "`2026-12-23 ブリーフィング.md`\n  - `2026-12-23 マーケットウォッチ.md`\n  - `2026-12-23 Trade日記.md`\n  - `2026-12-23.md`\n- **Vaultに無く対象外:** `2026-12-25 本日のAIニュース.md` と `2026-12-25 AIメモ.md`。どちらも作成していません。\n- **同期対象外:** Vaultにある `2026-12-25 口座別実績.md` は、対象リストに無いので同期していません。\n\nVault側のファイルは読むだけで、変更していません。Discordなどへの通知も送っていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798167600000,
+      "next_run": 1798182000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T23:03:22.201000+00:00",
-        "completed_at": "2026-12-24T23:03:55.331000+00:00",
-        "duration_seconds": 33,
-        "output": "o Finance の値で、実口座の約定価格ではありません。スプレッドとスリッページは未確認です。\n\n追記した節では、以前から続く162円付近の介入警戒が上値を抑える要因として挙げています。\n\nSources:\n- [東京為替：ドル・円は161円47銭付近に上昇、日銀会合控え為替介入にも警戒](https://s.minkabu.jp/news/4683877)\n- [【為替介入】7月30日に1日で過去最大の7.9兆円（OANDA）](https://www.oanda.jp/lab-education/market_news/20261109_fx_intervention_record/)",
+        "started_at": "2026-12-25T03:03:22.648000+00:00",
+        "completed_at": "2026-12-25T03:03:51.026000+00:00",
+        "duration_seconds": 28,
+        "output": "- **日経225:** 12:00前時点で60,316円、前日比で約0.5%の下落です。\n- **米10年債利回り、DXY、Gold、Brent:** 最終取得が03〜04時台のため、08:05時点から変化は確認できませんでした。\n- **材料:** Fed・日銀・ECBの新たな政策決定や、12/25付の介入に関する新規報道は見つかりませんでした。検索で出た記事は日付不明のものだけでした。\n\n価格はYahoo Financeの参考気配で、実口座の約定価格ではありません。\n\nSources:\n- [みんかぶ 東京為替概況](https://s.minkabu.jp/news/4689232)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798167600000,
+      "next_run": 1798174800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-25T01:03:20.450000+00:00",
-        "completed_at": "2026-12-25T01:03:46.872000+00:00",
-        "duration_seconds": 26,
-        "output": "/14〜12/2 です。GWJPNstandardは 12/2 が最後です。これらの前日比は0として扱いました。EA側かGoogle Driveの同期を確認してください。\n- **CSVとDBの照合**: 11口座すべてで残高と全取引が一致しました。やり直しは不要で、1回目で通っています。\n- **保存の確認**: レポートの内容は読み込んで確認しました。更新時刻は 10:03 で、末尾に `*longcat*` の署名があります。\n\n保存先は `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/` です。",
+        "started_at": "2026-12-25T03:03:22.652000+00:00",
+        "completed_at": "2026-12-25T03:03:46.179000+00:00",
+        "duration_seconds": 24,
+        "output": "Oandaの前日比:** 前日比 -1,026円は Oanda の残高減少によるものです。\n- **突き合わせ結果:** 11口座すべてで、CSVとDBの最新残高が一致しました。取引は、CSVの内容がDBに全部入っているか個別には確認していません。件数はDBのほうが多く、過去分を蓄積しているためです。再実施はしていません。\n- **保存の確認:** ファイル更新時刻は12:03で、中身と末尾の `*longcat*` を確認しました。\n- **frontmatter:** スクリプトが `from: codex` と書いています。`from: claude` に直すかどうかは、ご指示ください。",
         "inferred_failure": false
       }
     },
