@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:00:14.514941+00:00",
+  "updated_at": "2026-12-27T07:15:15.854659+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798354800000,
+      "next_run": 1798369200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-27T03:02:44.932000+00:00",
-        "completed_at": "2026-12-27T03:03:07.631000+00:00",
-        "duration_seconds": 23,
-        "output": "の議事要旨では複数委員が政策金利を中立水準に近づけるべきとの考えを示しています。\n\nYahoo Financeの参考気配は実口座の約定価格ではありません。\n\nSources:\n- [OANDA ドル/円見通し（2026年12月24日）](https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261224/)\n- [Yahoo Finance USDJPY 5分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=5m&range=5d)",
+        "started_at": "2026-12-27T07:02:45.215000+00:00",
+        "completed_at": "2026-12-27T07:03:04.870000+00:00",
+        "duration_seconds": 20,
+        "output": "、更新はありません。5日レンジは161.36～162.03円です。短期は Bullish ですが、上値は限定的とみています。\n- **EUR/USD:** 最終バーは12/26 07:25 JSTの1.07043ドルで、更新はありません。5日レンジは1.06667～1.07216ドルです。Bearish を据え置きました。\n- **材料:** 12/26～27付の新しい報道は見つかりませんでした。検索結果は過去年の記事だけでした。\n- **運用:** 週明け月曜オープンのギャップとスプレッド拡大に注意が必要です。\n\nDiscordには「ling-fin:マーケットウオッチ完了」を送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798354800000,
+      "next_run": 1798362000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-27T05:02:44.969000+00:00",
-        "completed_at": "2026-12-27T05:03:08.072000+00:00",
-        "duration_seconds": 23,
-        "output": "KTNstandardです。\n- 10/21のまま止まっているのは、Gold-V EA、X-MGR、XTRDstandard、HeikinashiEA、C-GROUP、NanGan、H-Sagitariusです。\n- レポート内には各口座に警告を付けました。DiscordにもEAとドライブの同期確認をお願いする一言を入れてあります。\n- これらの口座は最終取得値のまま合計に含めているので、推定残高は実際の今日の値とずれている可能性があります。\n\nSagitariusMicroには、決済結果を取りこぼしたポジションが7件あります。48時間の取り込み窓を超えていたもので、損益に反映されていません。",
+        "started_at": "2026-12-27T07:02:45.221000+00:00",
+        "completed_at": "2026-12-27T07:03:06.047000+00:00",
+        "duration_seconds": 21,
+        "output": "本日更新されたのは、SagitariusMicro（1619363）とOanda（900382850）の2口座だけです。\n  - 残りの9口座の最終CSVは、10/21〜12/02のものです。\n  - これらの口座は、最終取得時の残高のまま合計に含め、前日比は0になっています。\n  - レポート冒頭にも警告を入れました。\n  - EAとDriveの同期状況は、確認をお願いします。\n- **取りこぼし**: SagitariusMicroに、決済結果を取りこぼしたポジションが7件あります。損益には反映していません。\n\n本日の確定損益が+0なのは、更新された2口座に本日の決済がなかったためです。",
         "inferred_failure": false
       }
     },
