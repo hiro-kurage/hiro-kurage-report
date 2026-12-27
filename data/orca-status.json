@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:00:16.044028+00:00",
+  "updated_at": "2026-12-27T13:15:15.086647+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798376400000,
+      "next_run": 1798383600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-27T11:02:45.554000+00:00",
-        "completed_at": "2026-12-27T11:03:06.037000+00:00",
-        "duration_seconds": 20,
-        "output": "届いていません。これらは最終取得値を表示し、合計にも含めています。レポートにはその旨の警告を入れました。\n  - 103578と81053672は12/2で止まっています。\n  - 20147605、20175184、254024311、260040745、505025、51470956は10/21〜11/14で止まっています。\n  - EAまたはDrive同期が止まっている可能性があります。\n- **保存したファイルの注意点**: 先頭のfrontmatterが `from: codex` のままです。スクリプトにこの値が固定されているようですが、原因は調べていません。\n\n*longcat*",
+        "started_at": "2026-12-27T13:02:45.641000+00:00",
+        "completed_at": "2026-12-27T13:03:04.460000+00:00",
+        "duration_seconds": 19,
+        "output": "、やり直しは不要でした。\n- **未更新口座:** 8口座は本日分の CSV が更新されておらず、最終取得値で計算しています。そのため前日比は +0 で、レポート冒頭にも警告を入れてあります。\n  - GWJPNstandard\n  - Gold-V EA\n  - X-MGR\n  - HeikinashiEA\n  - C-GROUP\n  - NanGan\n  - H-Sagitarius\n  - RKTNstandard\n- **ファイル先頭の項目:** `from:` が `codex` になっています。これは `account_report.py` が書き出した値で、今回は直していません。",
         "inferred_failure": false
       }
     },
