@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:00:14.499383+00:00",
+  "updated_at": "2026-12-27T03:15:15.534509+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -7,13 +7,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798341000000,
+      "next_run": 1798945800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-24T11:08:05.695000+00:00",
-        "completed_at": "2026-12-24T11:08:28.202000+00:00",
-        "duration_seconds": 23,
-        "output": "4、SL206.164、TP207.564）。\n  - 擬似建玉のUSDJPY買いとはJPY売りが重なります。ただ、GBPは保有中のGBPUSD売りと逆向きなので、通貨別の重なりは限定的と見ました。この点は理由に書いてあります。\n  - 共通の検査はOKでした。不利は+3pipsです。\n  - 植田日銀総裁の講演は開始時刻が未定のため、WAITは使っていません。GBP側の指標は調べられず、理由に「不明」と書きました。\n- **実取引:** 発注はありません。XM1619363は年末停止（12/23 21:00予約）中のため「発注しない」になりました。\n- **その他:** 健全性は正常でした。",
+        "started_at": "2026-12-27T03:10:44.836000+00:00",
+        "completed_at": "2026-12-27T03:10:50.168000+00:00",
+        "duration_seconds": 5,
+        "output": "週末で市場が閉まっているため、判断も記録もせず終了しました。Discordにも送っていません。",
         "inferred_failure": false
       }
     },
@@ -23,13 +23,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798340400000,
+      "next_run": 1798945200000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-24T11:03:07.245000+00:00",
-        "completed_at": "2026-12-24T11:03:43.246000+00:00",
-        "duration_seconds": 36,
-        "output": "so it is probably already over.\n  - Christmas-thin liquidity is a risk, but it is not a reason to skip under CHECK.md.\n- **Diary:** `diary.py` does not write a diary for the parallel record, so only the key points were recorded.\n- **Discord:** sent as `bridge69(haiku)` with the heading 【試運転・haiku】.",
+        "status": "skipped_precheck",
+        "started_at": "2026-12-27T03:00:44.905000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798340400000,
+      "next_run": 1798351200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-27T00:02:44.524000+00:00",
-        "completed_at": "2026-12-27T00:03:20.009000+00:00",
-        "duration_seconds": 35,
-        "output": "除:** 0件です。開始時点のフォルダには当日のマーケットウォッチしかなく、前日付のファイルはありませんでした。ゴミ箱に移したのは上記の旧版1件だけです。\n\n**Vault になく対象外だったファイル:**\n- `2026-12-27 本日のAIニュース.md`（「本日の AIニュース」表記も確認しましたが、ありませんでした）\n- `2026-12-27 A Iメモ.md`\n\nVault に `2026-12-27 口座別実績.md` はありましたが、同期対象に入っていないため送っていません。Vault 側のファイルは読むだけで、変更していません。Discord などへの通知も送っていません。",
+        "started_at": "2026-12-27T03:02:44.910000+00:00",
+        "completed_at": "2026-12-27T03:03:00.889000+00:00",
+        "duration_seconds": 16,
+        "output": "と 2026-12-27 A Iメモ.md です。\n- **対象外として扱ったファイル:** 「2026-12-27 口座別実績.md」はVaultにありますが、対象リストに無いため同期していません。\n\n使えるGoogle Driveコネクタには、既存ファイルの中身を書き換える操作がありません。同名ファイルを新規作成すると重複するため、今回のように差分が無い場合だけ安全に完了できます。次回以降にVault側の内容が変わった場合は、自動では更新できません。その場合は、ここでその旨を報告します。\n\nVault側のファイルは読み取りのみで、Discord通知とMulticaの更新も行っていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798340400000,
+      "next_run": 1798354800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-26T23:02:44.567000+00:00",
-        "completed_at": "2026-12-26T23:03:03.716000+00:00",
-        "duration_seconds": 19,
-        "output": "Tの1.0704ドルのままです。5日レンジは1.0667〜1.0722ドルで、Bearish 据え置きです。\n- **材料:** 週末のため、12/26〜27付の新しい市況、Fed・日銀・ECBの決定、介入報道は確認できませんでした。\n- **運用:** EA Risk は HIGH のままです。週明けのギャップやスプレッド拡大に注意が要ります。\n\n「2026-12-27 マーケットウォッチ.md」の先頭（frontmatterの直後）に「08:03 JST」の節を追記し、末尾に Ling-fin と署名しました。Discord にも「ling-fin:マーケットウオッチ完了」を送信済みです。",
+        "started_at": "2026-12-27T03:02:44.932000+00:00",
+        "completed_at": "2026-12-27T03:03:07.631000+00:00",
+        "duration_seconds": 23,
+        "output": "の議事要旨では複数委員が政策金利を中立水準に近づけるべきとの考えを示しています。\n\nYahoo Financeの参考気配は実口座の約定価格ではありません。\n\nSources:\n- [OANDA ドル/円見通し（2026年12月24日）](https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261224/)\n- [Yahoo Finance USDJPY 5分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=5m&range=5d)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798340400000,
+      "next_run": 1798347600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-27T01:02:44.666000+00:00",
-        "completed_at": "2026-12-27T01:03:03.642000+00:00",
-        "duration_seconds": 19,
-        "output": "o 10件、Oanda 1件)。相違はなく、やり直しは不要でした。\n- **未更新の9口座:** 今日更新されたのはSagitariusMicroとOandaだけです。9口座は最終データがそれぞれ2026-10-21(約1,614時間前)か2026-12-02(約587時間前)のままです。レポートには最終取得値の残高を載せ、前日比は0としています。EAとGoogleドライブの同期を確認してください。\n- **未反映の損益:** SagitariusMicroには、決済結果を取りこぼしたポジションが7件あります。この分の損益は未反映です。\n\nDiscordの報告にも、未更新の件を記載しています。",
+        "started_at": "2026-12-27T03:02:44.937000+00:00",
+        "completed_at": "2026-12-27T03:03:05.276000+00:00",
+        "duration_seconds": 20,
+        "output": "。残り9口座の Drive 上の CSV は古いままです。\n\n- GWJPNstandard（103578）と RKTNstandard（81053672）は 12/2 から更新がありません。\n- 他の7口座は 10/21 から更新がありません。\n\nこれら9口座は最終取得値のまま合計に含めていて、前日比は 0 です。EA か Drive 同期の確認をおすすめします。\n\nSagitariusMicro には、決済結果を取りこぼしたポジションが7件あります。損益には反映されていません。\n\nレポートの frontmatter の `from:` は、スクリプトの固定値で `codex` のままです。",
         "inferred_failure": false
       }
     },
