@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:00:14.420586+00:00",
+  "updated_at": "2026-12-28T14:15:13.937644+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798466400000,
+      "next_run": 1798516800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-28T09:00:36.106000+00:00",
-        "completed_at": "2026-12-28T09:04:03.477000+00:00",
-        "duration_seconds": 207,
-        "output": "12/22 22:00 でした。\n- **原因は断定できません。** Drive 同期遅れか EA 停止のどちらかが疑われます。\n- **保有ポジションが1件あります。** EURUSD SELL 0.02、ticket 133419130 です。建値 1.06927、SL 1.07297、TP 1.06317 で、12/27 時点の含み損益は -6.00 でした。現在の値動きは MT4 で確認してください。\n\n古いデータでは `instruction_id` の算出や検算ができないため、ヒストリー更新と trade_log の更新も見送りました。MT4 と EA の稼働状況をご確認ください。",
+        "started_at": "2026-12-28T14:00:36.227000+00:00",
+        "completed_at": "2026-12-28T14:03:58.774000+00:00",
+        "duration_seconds": 203,
+        "output": "の3ペアは保有なしです。\n- **原因:** Drive 同期遅れか EA 停止の疑いがありますが、断定はしていません。MT4 の EA の稼働状況と Drive の同期状態をご確認ください。\n- **記録:** Obsidian の `2026-12-28 Trade日記.md` に追記しました。Discord には「sonnet:EAチェック完了（要確認: Drive同期遅れまたはEA停止の疑い status中身=JST 12/27 23:01／更新日時=12/27 23:02）」と送信済みです。\n\n`trade_log.csv` は新規エントリーも決済検知もなかったので更新していません。",
         "inferred_failure": false
       }
     },
@@ -199,13 +199,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798466400000,
+      "next_run": 1798552800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-27T14:02:45.712000+00:00",
-        "completed_at": "2026-12-27T14:02:54.549000+00:00",
-        "duration_seconds": 9,
-        "output": "4,857円へ約6.8万円下がっており、減少の大半はこの日です。\n- **前日比:** 0.00%です。12/25〜12/27 は残高が同じ値で、動いていません。\n- **集計した口座:** 11口座で、うち6口座は VPS 停止中です。停止中は Gold-V EA、X-MGR、HeikinashiEA、C-GROUP、NanGan、H-Sagitarius です。\n- **注意:** VPS 以外で、GWJPNstandard と RKTNstandard の2口座は最終データが 12/02 のままです。この2口座の残高は 12/02 時点の値で合計に含まれています。画像には表示されません。",
+        "started_at": "2026-12-28T14:02:36.166000+00:00",
+        "completed_at": "2026-12-28T14:02:44.423000+00:00",
+        "duration_seconds": 8,
+        "output": "2026年12月の残高推移グラフを更新しました。\n\n- 保存先: `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12 残高推移.jpg`\n- 対象期間: 12/1〜12/28（28日分）\n- 最新残高: 1,210,493円\n- 前日比: +0.0103%\n- 月初比: -5.4451%（12/3に約6.6万円下がっています）\n- 口座数: 12口座。C-GROUP は VPS 停止中のため、最終取得値のまま合計に含めています。\n\n画像の見た目は確認していません。",
         "inferred_failure": false
       }
     },
