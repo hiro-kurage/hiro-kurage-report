@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:00:13.142656+00:00",
+  "updated_at": "2026-12-29T14:15:12.237115+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798552800000,
+      "next_run": 1798603200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T09:01:04.816000+00:00",
-        "completed_at": "2026-12-29T09:04:24.628000+00:00",
-        "duration_seconds": 200,
-        "output": "切れ扱いになるためです。\n- **ポジション:** 最後に確認できたのは EURUSD SELL 0.02（ticket 133419130、建値1.06927、SL 1.07297、TP 1.06317、12/27時点の含み損 -6.00）です。今も保有中かは分かりません。MT4での確認が必要です。\n- **原因:** Drive同期遅れかEA停止かは、このデータだけでは断定できません。\n- **記録と通知:** `2026-12-29 Trade日記.md` に追記し、Discordには「sonnet:EAチェック完了（要確認: Drive同期遅れまたはEA停止の疑い …）」と送りました。",
+        "started_at": "2026-12-29T14:01:10.075000+00:00",
+        "completed_at": "2026-12-29T14:04:28.263000+00:00",
+        "duration_seconds": 198,
+        "output": "07297 / TP 1.06317 のまま据え置きました。\n- **やらなかったこと:** 古い `server_epoch` で `instruction_id` を作ると期限切れ扱いになるため、新規エントリー・MODIFY・CLOSE は送っていません。ヒストリー追記や日記・trade_log の更新も、新しいデータがないため行っていません。\n- **Discord通知:** 「sonnet:EAチェック完了（要確認: Drive同期遅れまたはEA停止の疑い …）」の形式で送信済みです。\n\nMT4側でEAが動いているか、Google Driveの同期が止まっていないかを確認してください。",
         "inferred_failure": false
       }
     },
@@ -199,13 +199,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798552800000,
+      "next_run": 1798639200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-28T14:02:36.166000+00:00",
-        "completed_at": "2026-12-28T14:02:44.423000+00:00",
-        "duration_seconds": 8,
-        "output": "2026年12月の残高推移グラフを更新しました。\n\n- 保存先: `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12 残高推移.jpg`\n- 対象期間: 12/1〜12/28（28日分）\n- 最新残高: 1,210,493円\n- 前日比: +0.0103%\n- 月初比: -5.4451%（12/3に約6.6万円下がっています）\n- 口座数: 12口座。C-GROUP は VPS 停止中のため、最終取得値のまま合計に含めています。\n\n画像の見た目は確認していません。",
+        "started_at": "2026-12-29T14:03:10.072000+00:00",
+        "completed_at": "2026-12-29T14:03:18.773000+00:00",
+        "duration_seconds": 9,
+        "output": "残高推移グラフを生成しました。\n\n- 保存先: `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12 残高推移.jpg`\n- 集計範囲は12/1〜12/29の29日分です。\n- 前日比は +0.0481%、月初比は −5.3996% でした。\n- 全体は12口座です。そのうち C-GROUP の1口座がVPS停止中で、最終取得値のまま合計に含めています。\n- 月初比がマイナスになっているのは、12/3に残高が約1,282,595円から1,214,857円へ下がった影響です。",
         "inferred_failure": false
       }
     },
