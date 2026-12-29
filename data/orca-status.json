@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:00:12.741538+00:00",
+  "updated_at": "2026-12-29T17:15:12.280750+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798945800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T13:08:05.909000+00:00",
-        "completed_at": "2026-12-29T13:08:27.936000+00:00",
-        "duration_seconds": 22,
-        "output": "重要指標は見つかりませんでした。出てきたのはNZの短期証券入札だけで、影響は低いものです。Obsidianに当日のブリーフィングはありませんでした。\n- **発注の結果:**\n  - FXTF103578、RKTN81053672、XM252051053、XM254024311は、AUDNZDの売りがすでにあるため発注しませんでした。\n  - XM1619363は、1/4 12:00の再開予約まで停止中のため、発注しませんでした。\n  - XM20175184は、損失見込み11.19USDが残高の3.0%を超えるため、発注しませんでした。\n\nモードが on の口座はXM1619363だけです。",
+        "started_at": "2026-12-29T17:08:05.907000+00:00",
+        "completed_at": "2026-12-29T17:08:39.595000+00:00",
+        "duration_seconds": 34,
+        "output": "の米指標は、12/31 04:00 JSTのFOMC議事要旨です。\n  - 12/30 23:45 JSTのシカゴPMIは日付を確認できず、不明扱いにしました。\n- **実取引**: 約定した口座はありません。\n  - モードが on の XM1619363 は、試し後の停止中（1/4 12:00に再開予定）なので発注されません。\n  - FXTF103578 と RKTN81053672 は、このロジックが OFF です。\n  - XM20175184、XM252051053、XM254024311 は dry で、損失見込みが残高の3.0%を超えるため発注しません。\n\n健全性は正常でした。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798945200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T13:03:08.176000+00:00",
-        "completed_at": "2026-12-29T13:03:21.287000+00:00",
-        "duration_seconds": 13,
-        "output": "ック AUDNZD_7_M04-S19_ZScore）は **SKIP**。\n  - 理由: 上限の検査で「注文できない」。AUDNZDは既に4本で上限に達しているため。\n  - 同じロジックの3本目で、成績はPF 1.40（2026）と良好。上限に空きが出ればTAKE候補になります。\n- **健全性:** 正常。\n- **日記:** 並行の記録のため日記は作らない（CHECK.mdどおり）。\n- **Discord:** 差出人 `bridge69(haiku)`、見出し `【試運転・haiku】` で送信済み。\n\n重要指標などの市場調査は、上限で注文できないと決まっていたため省略しました。",
+        "started_at": "2026-12-29T17:03:08.017000+00:00",
+        "completed_at": "2026-12-29T17:03:42.883000+00:00",
+        "duration_seconds": 35,
+        "output": "-specific news for today. I recorded that as 不明 in the note rather than guessing.\n- **Diary:** `diary.py` skipped the diary file, as the parallel-record rule specifies. The market note was saved in the record.\n\nI did not edit `instructions.csv`, `logics.csv`, `limits.json` or the production records.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798634400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T13:03:08.088000+00:00",
-        "completed_at": "2026-12-29T13:03:26.242000+00:00",
-        "duration_seconds": 18,
-        "output": "6122914)でした。\n- **SKIPの理由:** 実取引が停止中(HALT)で注文できません。これは 12/23 21:00 に予約した年末停止で、hiroさんと合意済みのものです。\n- **事前確認:** `check.py` の先頭に「本番の記録」と「【実取引】」が出ていました。健全性は正常でした。\n- **AUD/NZDの指標:** Obsidianの当日のブリーフィングとマーケットウォッチに記載がなく、日記には「不明」と書きました。Web検索はしていません。\n- **再開後の扱い:** 停止が解除されたあとに同じ条件のサインが出れば TAKE の予定です。\n\n発注はしていません。",
+        "started_at": "2026-12-29T17:03:07.936000+00:00",
+        "completed_at": "2026-12-29T17:03:28.343000+00:00",
+        "duration_seconds": 20,
+        "output": "ていました。健全性は正常です。\n- **見送りの理由:** 実取引が HALT（12/23 21:00 の年末停止）で、上限の検査が「注文できない」でした。H4 SMA10/30 は下、日足は20・50・200日線の下で、売り方向とは整合していました。\n- **SKIP に書いた条件:** HALT が解除されたあともサインが残っていれば TAKE していた、と理由に書いています。\n- **調べなかったこと:** 重要指標とニュースは調べておらず、記録には「不明」と書きました。\n- **日記と通知:** サイン日記（12/29分と12/30分）は更新しました。Discord にも送信しました。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798563600000,
+      "next_run": 1798570800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T15:03:08.241000+00:00",
-        "completed_at": "2026-12-29T15:03:56.918000+00:00",
-        "duration_seconds": 49,
-        "output": "a（900382850）だけです。\n- **C-GROUP（260040745）**: 最終データが2026-10-21のままで、残高は0です。EAかDriveの同期を確認してください。\n- **frontmatter**: スクリプトが `from: codex` と書いていたので、`from: claude` に直しました。ファイル末尾の `*longcat*` と保存の実体も確認済みです。\n- **取りこぼしポジション**: SagitariusMicroの7件は、48時間の窓を超えて決済結果が取れておらず、損益に反映されていません。\n\n保存先は Obsidian Vault 直下です。",
+        "started_at": "2026-12-29T17:03:08.227000+00:00",
+        "completed_at": "2026-12-29T17:03:53.597000+00:00",
+        "duration_seconds": 45,
+        "output": "iver/2026-12-30 口座別実績.md`。mtimeは 02:03 で、内容を確認しました。\n- **C-GROUP（260040745）が古いままです**: Drive上のCSVの更新日が11/14で、最終データは10/21 03:09です。残高は0円で、前回値のまま合計に含めています。EAかDriveの同期を確認してください。レポートにも警告を入れてあり、Discordにも書きました。\n- **ヘッダーの `from: codex`**: レポートのfrontmatterはスクリプトが書いていて、`from: codex` のままです。今回は直していません。\n\n*longcat*",
         "inferred_failure": false
       }
     },
