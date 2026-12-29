@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:45:12.241616+00:00",
+  "updated_at": "2026-12-29T15:00:13.012217+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -55,13 +55,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798555800000,
+      "next_run": 1798642200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-28T14:53:36.344000+00:00",
-        "completed_at": "2026-12-28T14:54:06+00:00",
-        "duration_seconds": 30,
-        "output": "に名前が入りました。\n- **名前が空のまま**: 残り43件は、直前に公開していたJSONでも空でした。内訳は `1619363` のSagitariusMicroが33件、`900382850` が9件、`72460815` が1件です。EA一覧.mdにも該当するマジックNoがなく、名前は付けていません。BestEA系は番号と名前の形式が違うので、今回は対応づけていません。\n- **確認URL**: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html\n\nEA一覧.mdにこの口座の名前を足してもらえれば、次回から補完します。",
+        "started_at": "2026-12-29T14:53:08.134000+00:00",
+        "completed_at": "2026-12-29T14:53:32.046000+00:00",
+        "duration_seconds": 24,
+        "output": "ました。\n- **EA名の補完:** 書き出し直後は全EAの `ea_name` が空だったので、直前に公開したJSONの名前で埋め直しました。\n- **名前が空のまま:** 74EAのうち54EAは名前が入っていません。前回公開分でも空だったOANDA BestEA系のマジックNo（71001、77001など）と、375003などEA一覧にないマジックNoです。名前が必要なら、`2026-11-06 EA一覧.md` に追記してもらえれば次回から反映します。\n\n確認URL: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html",
         "inferred_failure": false
       }
     },
