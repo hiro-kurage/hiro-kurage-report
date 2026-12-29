@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:00:13.012217+00:00",
+  "updated_at": "2026-12-29T15:15:13.529478+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798556400000,
+      "next_run": 1798567200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T12:03:09.959000+00:00",
-        "completed_at": "2026-12-29T12:03:36.478000+00:00",
-        "duration_seconds": 27,
-        "output": "とみなしています。\n\n**新規作成:** 0件\n\n**前日付ファイルの削除:** 0件。Drive の DailyNotes フォルダに前日以前のファイルは残っていませんでした。\n\n**Vault に無く対象外だったファイル**\n- `本日のAIニュース`\n- `A Iメモ`\n\n**その他**\n- Vault に当日分の `サイン日記`、`口座別実績`、`依頼文 EURUSD 第2回`、`MQL5 人気EA 探索・検証リスト` もありますが、指定の対象外なので同期していません。\n- Vault 側のファイルは読み取りだけで、変更していません。\n- Discord などへの通知は送っていません。",
+        "started_at": "2026-12-29T15:03:08.192000+00:00",
+        "completed_at": "2026-12-29T15:03:27.218000+00:00",
+        "duration_seconds": 19,
+        "output": "yNotes フォルダに残っていた前日付（12-29 付）のファイル 4 件をゴミ箱に移しました。\n  - `2026-12-29.md`\n  - `2026-12-29 マーケットウォッチ.md`\n  - `2026-12-29 ブリーフィング.md`\n  - `2026-12-29 Trade日記.md`\n- **今回の状態:** Drive の DailyNotes フォルダは空です。次回以降の実行で当日分のファイルがそろえば同期されます。\n- **その他:** Vault 側のファイルは読むだけで、変更していません。Discord などへの通知や Multica の更新もしていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798556400000,
+      "next_run": 1798570800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T11:03:09.766000+00:00",
-        "completed_at": "2026-12-29T11:03:32.587000+00:00",
-        "duration_seconds": 23,
-        "output": "。安値圏のままなので Bearish は据え置きました。\n- **材料:** 12/29夕方の新規報道は、検索では見つかりませんでした。ヒットしたのは過去年のレポートだけなので採用していません。\n\n価格はYahoo Financeの5分足による参考気配で、実口座の約定価格ではありません。\n\nSources:\n- [OANDA lab education](https://www.oanda.jp/lab-education/?p=123702)\n- [三菱UFJ銀行 FX Daily](https://www.bk.mufg.jp/report/dmr2020/FXDaily1229.pdf)",
+        "started_at": "2026-12-29T15:03:08.219000+00:00",
+        "completed_at": "2026-12-29T15:03:38.769000+00:00",
+        "duration_seconds": 31,
+        "output": "74円 | 短期 Bullish 継続。介入（急落）リスクは高水準のまま |\n| EUR/USD | 1.0675ドル | 1.0681ドル | Bearish 据え置き |\n\n- **市場ムード:** Mixed（年末の薄商い）。\n- **重要度:** ★☆☆☆☆。\n- **EA Risk:** HIGH を維持しました。\n- **材料:** 12/29 夜〜12/30 未明の新規の市況・決定・介入報道は検索で見つかりませんでした。ヒットしたのは夏の協調介入など過去の記事だけで、採用していません。\n\n価格は Yahoo Finance の5分足から取りました。実口座の約定価格ではありません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798556400000,
+      "next_run": 1798563600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T13:03:09.838000+00:00",
-        "completed_at": "2026-12-29T13:03:44.127000+00:00",
-        "duration_seconds": 34,
-        "output": "*照合**: CSVの取引ticketはすべてSQLite側にあり、相違はありませんでした。\n- **保存先**: `2026-12-29 口座別実績.md` を更新しました。更新時刻は22:03で、末尾の署名も確認しました。\n- **本日推定残高**: 1,211,075円です。内訳は、JPY 1,172,371円とUSD 241.90ドル×160円です。\n- **注意**: C-GROUP（260040745）のCSVは、Drive上で2026-11-14から更新されていません。レポートでは最終取得値を使い、前日比は0としています。この口座のEA側の書き出しが止まっている可能性があります。",
+        "started_at": "2026-12-29T15:03:08.241000+00:00",
+        "completed_at": "2026-12-29T15:03:56.918000+00:00",
+        "duration_seconds": 49,
+        "output": "a（900382850）だけです。\n- **C-GROUP（260040745）**: 最終データが2026-10-21のままで、残高は0です。EAかDriveの同期を確認してください。\n- **frontmatter**: スクリプトが `from: codex` と書いていたので、`from: claude` に直しました。ファイル末尾の `*longcat*` と保存の実体も確認済みです。\n- **取りこぼしポジション**: SagitariusMicroの7件は、48時間の窓を超えて決済結果が取れておらず、損益に反映されていません。\n\n保存先は Obsidian Vault 直下です。",
         "inferred_failure": false
       }
     },
