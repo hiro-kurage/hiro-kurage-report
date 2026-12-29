@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:00:11.579834+00:00",
+  "updated_at": "2026-12-29T08:15:12.737829+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798945800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-28T19:08:05.906000+00:00",
-        "completed_at": "2026-12-28T19:09:41.295000+00:00",
-        "duration_seconds": 95,
-        "output": "XM254024311。\n- **判断の根拠:** 健全性は正常で、共通の検査は OK でした。サイン確定から0.1時間で、不利は+1pips（SL幅の1%）です。H4 の SMA10/30 は上、RSI14 は56でした。\n- **指標の確認:** AUD・NZD の重要指標を2時間以内には確認できませんでした。12/28 のブリーフィングと12/29 のマーケットウォッチにも該当はありません。豪州とNZは12/28が休場でした。AUDNZD 固有の指標時刻は不明のため、理由にもそう書いています。見送りの理由には当たらないので、既定どおり TAKE にしました。\n\n候補はこの1件だけでした。",
+        "started_at": "2026-12-29T08:08:05.341000+00:00",
+        "completed_at": "2026-12-29T08:08:24.547000+00:00",
+        "duration_seconds": 19,
+        "output": "座です。どれも「EAの更新が10分以上止まっている」ためです。\n  - FXTF103578\n  - RKTN81053672\n  - XM1619363（モードon）\n  - XM20175184\n  - XM252051053\n  - XM254024311\n- **口座ごとの追加理由:**\n  - XM1619363は、1/4 12:00に再開予約のあるHALT中でもあります。\n  - XM20175184は、損失見込み11.71USDが残高の3.0%を超えます。\n- **健全性:** `check3.py` の「健全性」は正常でしたが、「口座」欄ではEAの更新停止が全口座に出ています。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798945200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-28T19:03:10.048000+00:00",
-        "completed_at": "2026-12-28T19:03:27.392000+00:00",
-        "duration_seconds": 17,
-        "output": "- **判断**: **SKIP**。上限の検査で「注文できない」（AUDNZDは既に4本で上限）。CHECK.mdの手順では上限検査で注文できない候補はSKIPにするため、指標の確認は行わず判断の材料にしませんでした。理由欄には相場の事実（H4 SMA10/30=上、日足は20日・50日・200日線の下、24h+9pips）を書き、上限に空きができれば再判断すると添えています。\n- **日記**: 並行の記録では日記ファイルは作られない仕様なので、要点だけ記録しました。\n- **Discord**: 差出人 `bridge69(haiku)`、見出し「【試運転・haiku】」で送信しました。",
+        "started_at": "2026-12-29T08:03:04.670000+00:00",
+        "completed_at": "2026-12-29T08:03:18.626000+00:00",
+        "duration_seconds": 14,
+        "output": "- **Research:** I did not look up economic calendar or news for AUDNZD. The decision doesn't depend on it, so the diary note marks those as 不明.\n- **Diary:** `diary.py` recorded the key points only, since this is the parallel run.\n- **Discord:** sent as `bridge69(haiku)` with the header 【試運転・haiku】.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798548000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-28T19:03:09.937000+00:00",
-        "completed_at": "2026-12-28T19:03:24.911000+00:00",
-        "duration_seconds": 15,
-        "output": "のため、注文できません。\n\n- **事前確認**: `check.py` の先頭に「本番の記録」と「【実取引】」が出ており、健全性は正常でした。\n- **SKIPの理由**: 12/23 21:00に予約した年末停止（hiro合意）が効いています。停止が解除された後もサインが有効なら、TAKEしていた案件です。\n- **未調査の点**: 指標とニュースは調べていません。記録にも「不明」と書きました。\n- **記録と通知**: `decide.py` で記録し、`diary.py` でサイン日記を更新しました。Discordにも送信済みです。\n- **擬似建玉**: GBPUSD売りの2本です。",
+        "started_at": "2026-12-29T08:03:04.596000+00:00",
+        "completed_at": "2026-12-29T08:03:18.952000+00:00",
+        "duration_seconds": 14,
+        "output": "今回の未判断サインは AUDNZD 売り（75007）の1件だけで、SKIPで記録しました。実取引が年末停止（HALT）中で、注文できないためです。停止は 12/23 21:00 に予約したもので、hiro さんと合意済みの内容です。\n\n`check.py` の先頭は「本番の記録」と「【実取引】」で、健全性も正常でした。\n\n停止が解除されていればTAKEの想定でした。AUDNZD まわりの指標やニュースは今回調べていないので、日記には「不明」と書いています。\n\n日記は更新済みで、Discord にも送信しました。",
         "inferred_failure": false
       }
     },
