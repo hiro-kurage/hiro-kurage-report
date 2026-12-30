@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:45:12.594865+00:00",
+  "updated_at": "2026-12-30T15:00:12.255791+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -55,13 +55,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798642200000,
+      "next_run": 1798728600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T14:53:08.134000+00:00",
-        "completed_at": "2026-12-29T14:53:32.046000+00:00",
-        "duration_seconds": 24,
-        "output": "ました。\n- **EA名の補完:** 書き出し直後は全EAの `ea_name` が空だったので、直前に公開したJSONの名前で埋め直しました。\n- **名前が空のまま:** 74EAのうち54EAは名前が入っていません。前回公開分でも空だったOANDA BestEA系のマジックNo（71001、77001など）と、375003などEA一覧にないマジックNoです。名前が必要なら、`2026-11-06 EA一覧.md` に追記してもらえれば次回から反映します。\n\n確認URL: https://hiro-kurage.github.io/hiro-kurage-report/ea-po.html",
+        "started_at": "2026-12-30T14:53:12.031000+00:00",
+        "completed_at": "2026-12-30T14:53:44.204000+00:00",
+        "duration_seconds": 32,
+        "output": "ているのは前回公開分と同じEAです。\n- **名前が空のまま:** 次のEAは前回公開時点でも名前が空だったので、空のままプッシュしています。\n  - 1619363のSagitariusMicro側の多数のマジックNo（271001など）\n  - 900382850の71001〜78001\n  - `*_375003` の各口座\n  - 72460815_0\n\nこれらに名前を付けるなら、`2026-11-06 EA一覧.md` にマジックNoと名前を追記してください。\n\nコミットしたのは `data/ea-po-data.json` だけです。`.DS_Store` はコミットしていません。",
         "inferred_failure": false
       }
     },
