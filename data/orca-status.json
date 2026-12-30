@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:00:12.009505+00:00",
+  "updated_at": "2026-12-30T14:15:12.528159+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -119,13 +119,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798639200000,
+      "next_run": 1798689600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T09:01:11.639000+00:00",
-        "completed_at": "2026-12-30T09:04:29.154000+00:00",
-        "duration_seconds": 198,
-        "output": "定できません。\n- **見送ったこと:** 新規エントリー、MODIFY、CLOSEは送っていません。Step2のヒストリー追記、Trade日記、`trade_log.csv` の更新も行っていません。古いデータでは検算できないためです。\n- **未確認のポジション:** EURUSD SELL 0.02lot（ticket 133419130、SL 1.07297、TP 1.06317）は、12/27時点の記録のままで現状を確認できていません。\n- **ユーザーに確認してほしいこと:** MT4とEAが稼働中か、Google Driveのデスクトップ同期が止まっていないかを確認してください。",
+        "started_at": "2026-12-30T14:01:11.912000+00:00",
+        "completed_at": "2026-12-30T14:04:39.121000+00:00",
+        "duration_seconds": 207,
+        "output": "133419130、建値1.06927、SL 1.07297、TP 1.06317、含み損-6.00）で、その後の状態は分かりません。\n- **日記とDiscord。** `2026-12-30 Trade日記.md`に追記しました。Discordにも「sonnet:EAチェック完了（要確認: Drive同期遅れまたはEA停止の疑い status中身=JST 12/27 23:01／更新日時=12/27 23:02）」と送っています。\n\nMT4が動いているか、Google Driveの同期が止まっていないかを確認してください。次回の08:30のチェックでも古いままなら、手動での対応が必要です。",
         "inferred_failure": false
       }
     },
@@ -199,13 +199,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798639200000,
+      "next_run": 1798725600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T14:03:10.072000+00:00",
-        "completed_at": "2026-12-29T14:03:18.773000+00:00",
-        "duration_seconds": 9,
-        "output": "残高推移グラフを生成しました。\n\n- 保存先: `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12 残高推移.jpg`\n- 集計範囲は12/1〜12/29の29日分です。\n- 前日比は +0.0481%、月初比は −5.3996% でした。\n- 全体は12口座です。そのうち C-GROUP の1口座がVPS停止中で、最終取得値のまま合計に含めています。\n- 月初比がマイナスになっているのは、12/3に残高が約1,282,595円から1,214,857円へ下がった影響です。",
+        "started_at": "2026-12-30T14:03:11.930000+00:00",
+        "completed_at": "2026-12-30T14:03:22.041000+00:00",
+        "duration_seconds": 10,
+        "output": "`/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12 残高推移.jpg`\n- **最終日（12/30）の残高:** 1,211,675円\n- **前日比:** +0.0495%\n- **単月比:** -5.3528%\n- **対象口座:** 12口座。VPSで止まっている口座はありませんでした。\n\n12/3に残高が1,282,595円から1,214,857円へ約6.8万円下がっています。単月比のマイナスはほぼこの段差によるものです。グラフの画像自体は開いて確認していません。",
         "inferred_failure": false
       }
     },
