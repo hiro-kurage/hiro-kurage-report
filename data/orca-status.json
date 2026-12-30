@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:00:12.255791+00:00",
+  "updated_at": "2026-12-30T15:15:13.535212+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798642800000,
+      "next_run": 1798653600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T12:03:11.912000+00:00",
-        "completed_at": "2026-12-30T12:03:29.394000+00:00",
-        "duration_seconds": 17,
-        "output": "変更なし（Driveの内容と同一）:** 3件。`2026-12-30.md`（Vault側は `Daily Notes/`）、`2026-12-30 ブリーフィング.md`、`2026-12-30 Trade日記.md` です。\n- **前日付ファイルの削除:** 0件。DailyNotesに残っていたのは当日分だけでした。\n- **Vaultに無く対象外だったもの:** `マーケットウオッチ`、`本日のAIニュース`（「本日の AIニュース」表記も確認）、`A Iメモ` の各ファイルです。\n\nVault側のファイルは読むだけで、変更していません。Discordなどへの通知も送っていません。",
+        "started_at": "2026-12-30T15:03:12.181000+00:00",
+        "completed_at": "2026-12-30T15:03:34.880000+00:00",
+        "duration_seconds": 23,
+        "output": "2026-12-30 付の4件をゴミ箱に移しました（削除4件）。\n- 2026-12-30.md\n- 2026-12-30 マーケットウォッチ.md\n- 2026-12-30 ブリーフィング.md\n- 2026-12-30 Trade日記.md\n\nゴミ箱に移しただけなので、Driveのゴミ箱から復元できます。\n\n**注意点:**\n- 当日分をまだ作っていない時間帯だったため、DailyNotesフォルダは空になりました。次回以降の実行で当日分がVaultにできていれば同期されます。\n- Vaultのファイルは読み取りだけで、変更していません。\n- Discordなどへの通知は送っていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798642800000,
+      "next_run": 1798657200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T11:03:11.816000+00:00",
-        "completed_at": "2026-12-30T11:03:39.667000+00:00",
-        "duration_seconds": 28,
-        "output": "HIGH）まま据え置きです。\n\nノートには、グリッド・マーチン系EAの新規発注縮小の継続と、EUR/USD買い方向のマーチン系は追加段に注意する旨も書きました。\n\n為替レートはYahoo Financeの5分足による参考気配で、実口座の約定価格ではありません。\n\nSources:\n- [東京為替:ドル・円は小じっかり、夕方は堅調](https://www.zaikei.co.jp/article/20261223/884039.html)\n- [東京為替:ドル・円は堅調、午後は一段高](https://www.zaikei.co.jp/article/20261228/884736.html)",
+        "started_at": "2026-12-30T15:03:12.213000+00:00",
+        "completed_at": "2026-12-30T15:03:41.519000+00:00",
+        "duration_seconds": 29,
+        "output": "います。介入の観測は出ていません。\n- **次の注目:** 日本時間12/31 04:00公表の米FOMC議事録です。\n\n1ドルの価格はYahoo Financeの5分足から取りました。材料はニュース検索の結果で、記事本文までは読んでいません。\n\nSources:\n- [みんかぶ NY為替序盤](https://fx.minkabu.jp/news/388447)\n- [みんかぶ ロンドン為替概況](https://fx.minkabu.jp/news/388439)\n- [NHK 円相場](https://news.web.nhk/newsweb/na/nd-20261230de99523)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798642800000,
+      "next_run": 1798650000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T13:03:12.007000+00:00",
-        "completed_at": "2026-12-30T13:03:56.218000+00:00",
-        "duration_seconds": 44,
-        "output": "md`（22:03更新、末尾に `*longcat*` の署名あり）。\n- **本日推定残高**: 1,211,675円（JPY 1,172,971円 + USD 241.90ドル×160円）。前日比は、JPY総資産が+600円、USDは±0です。\n- **要確認**: SagitariusMicro（1619363）で、決済結果を取りこぼしたポジションが7件あります。48時間窓を超えて未取得のため、損益に反映されていません。\n- **frontmatter**: スクリプトが書き出した frontmatter が `from: codex` のままです。`claude` には直していません。",
+        "started_at": "2026-12-30T15:03:12.230000+00:00",
+        "completed_at": "2026-12-30T15:04:04.810000+00:00",
+        "duration_seconds": 53,
+        "output": "*本日分の損益と前日比は0です**: 実行時刻が 12/31 00:03（JST）で、CSVの最終更新はすべて 12/30 の 23:00〜24:00（JST）頃でした。そのため、本日分の確定損益と前日比は+0になっています。このうち10口座はレポートに「本日のCSV未取得」と出ています。\n- **frontmatter**: スクリプトが `from: codex` と書いていたので、`from: claude` に直しました。\n\n警告が1件残っています。SagitariusMicro は、決済結果を取りこぼした7件が 48時間窓を超えており、損益に反映されていません。\n\n*longcat*",
         "inferred_failure": false
       }
     },
