@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:00:12.712871+00:00",
+  "updated_at": "2026-12-30T21:15:12.956435+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798664400000,
+      "next_run": 1798675200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T18:03:12.443000+00:00",
-        "completed_at": "2026-12-30T18:03:37.462000+00:00",
-        "duration_seconds": 25,
-        "output": "0件。同期前の Drive フォルダは空で、同名ファイルはありませんでした。\n- **前日付ファイルの削除:** 0件。フォルダが空だったので、削除対象がありませんでした。\n- **Vaultに無く対象外:** `Daily Notes/2026-12-31.md`、ブリーフィング、本日のAIニュース、Trade日記、AIメモはありませんでした。\n- **対象外:** `2026-12-31 口座別実績.md` はVaultにありましたが、同期対象に入っていないため送っていません。\n\nVault側のファイルは読むだけで、変更していません。Discord通知とMulticaの更新もしていません。",
+        "started_at": "2026-12-30T21:03:12.677000+00:00",
+        "completed_at": "2026-12-30T21:03:34.079000+00:00",
+        "duration_seconds": 21,
+        "output": "替え分のみで、純粋な新規作成はありません。\n- **前日付ファイルの削除:** 0件。DailyNotesフォルダには前日付のファイルがありませんでした。\n- **Vaultに無く対象外だったファイル:**\n  - `Daily Notes/2026-12-31.md`\n  - ブリーフィング\n  - 本日のAIニュース\n  - Trade日記\n  - AIメモ\n- **対象外のファイル:** `2026-12-31 口座別実績.md` は同期対象に含まれていないため、触っていません。\n- Vault側は読み取りだけで、変更していません。Discord通知とMulticaの更新もしていません。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798664400000,
+      "next_run": 1798671600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T19:03:12.544000+00:00",
-        "completed_at": "2026-12-30T19:03:54.947000+00:00",
-        "duration_seconds": 42,
-        "output": "026-12-31 口座別実績.md`（Obsidian Vault）。更新時刻 04:03 を確認し、末尾の署名 `*longcat*` も確認済みです。\n- **本日推定残高**: 1,211,711円（JPY 1,173,007円 + USD 241.90ドル × 160円）。\n- **前日比**: 全口座で +0 でした。\n\nSagitariusMicro（1619363）には、決済結果を取りこぼしたポジションが7件あります。48時間窓を超えて未取得のため、損益は未反映です。\n\nレポート冒頭の `from:` が `codex` になっています。スクリプトが書いた値で、直していません。",
+        "started_at": "2026-12-30T21:03:12.682000+00:00",
+        "completed_at": "2026-12-30T21:04:03.121000+00:00",
+        "duration_seconds": 50,
+        "output": "- **保存先**: `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-31 口座別実績.md`(更新 06:03)です。中身はファイルを開いて確認済みです。\n\n次の2点は、原因を調べていません。\n\n- レポートには「決済結果を取りこぼしたポジション 7件」(SagitariusMicro、48時間窓を超えて未取得、損益は未反映)と出ています。\n- 先頭のfrontmatterは、スクリプトが `from: codex` と書きます。実際に実行したのはClaudeなので、必要なら直します。",
         "inferred_failure": false
       }
     },
