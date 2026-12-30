@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:30:12.568731+00:00",
+  "updated_at": "2026-12-30T23:45:12.757473+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -103,13 +103,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798673400000,
+      "next_run": 1798759800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-29T23:33:10.851000+00:00",
-        "completed_at": "2026-12-29T23:36:31.983000+00:00",
-        "duration_seconds": 201,
-        "output": "保有中かは確認できていません。MT4で確認してください。\n- **見送ったこと:** 新規エントリー、MODIFY、CLOSE、ヒストリー更新、分析はすべて見送りました。古い値で `instruction_id` を作ると、EA側で期限切れ扱いになる恐れがあるためです。\n- **記録:** 今日の Trade日記 を新規作成して、この内容を書きました。\n- **Discord通知:** 「sonnet:EAチェック完了（要確認: Drive同期遅れまたはEA停止の疑い …）」の形式で送信済みです。\n\ntrade_log.csv は更新していません。新規エントリーも決済の検知もなかったためです。",
+        "started_at": "2026-12-30T23:33:12.860000+00:00",
+        "completed_at": "2026-12-30T23:36:33.104000+00:00",
+        "duration_seconds": 200,
+        "output": "有中の建玉:** 12/27 時点の EURUSD SELL 0.02（ticket 133419130、建値 1.06927）は保有継続扱いです。現在の状態は確認できていません。\n- **記録:** Trade日記に今回の内容を追記しました。`trade_log.csv` は変更していません。\n- **Discord:** 「sonnet:EAチェック完了（要確認: Drive同期遅れまたはEA停止の疑い status中身=JST 12/27 23:01／更新日時=12/27 23:02）」と送りました。\n\nMT4側でEAが動いているか、Drive の同期が進んでいるかの確認をお願いします。",
         "inferred_failure": false
       }
     },
