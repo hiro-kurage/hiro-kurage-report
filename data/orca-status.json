@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:30:12.275758+00:00",
+  "updated_at": "2026-12-30T22:45:12.852170+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -183,13 +183,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798670400000,
+      "next_run": 1798756800000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-29T22:41:10.856000+00:00",
-        "completed_at": "2026-12-29T22:45:38.082000+00:00",
-        "duration_seconds": 267,
-        "output": "ブリーフィング.md)\n● Ran (node /Users/hiro/.claude/skills/discord-notify/scripts/send_discord.js \"ブリーフィング...) (ctrl+o to expand)\n\n  朝ブリーフィングを作成し、Obsidian Vault への保存・実体確認および Discord 通知を完了しました。\n\n• 保存先: ~/L~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-30 ブリーフィング.md\n\n\n\n\n\n\n\n\n\n\n。\n⡿",
+        "status": "dispatched",
+        "started_at": "2026-12-30T22:41:12.835000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
