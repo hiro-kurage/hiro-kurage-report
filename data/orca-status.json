@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:00:12.430315+00:00",
+  "updated_at": "2026-12-30T23:15:11.837352+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798671600000,
+      "next_run": 1798686000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T19:03:12.537000+00:00",
-        "completed_at": "2026-12-30T19:03:49.758000+00:00",
-        "duration_seconds": 37,
-        "output": "の 162.30円からほぼ横ばいです。介入観測は出ておらず、介入リスクは高いままです。\n- **EUR/USD:** 1.0606ドルで、00:05 の 1.0619ドルから下げ、当日安値 1.0599ドルに近づいています。1.0600を割ると下げが加速する可能性があります。\n- **AUD/JPY:** 105.08円で、円クロスは軟調です。\n- **EA リスク:** HIGH のままにしました。\n\n04:00 公表の米FOMC議事録への市場の反応は、報道が見つからず未確認です。GOLD は Yahoo から価格を取得できず、未確認です。数値は参考気配で、実口座の約定価格ではありません。",
+        "started_at": "2026-12-30T23:03:12.844000+00:00",
+        "completed_at": "2026-12-30T23:03:34.149000+00:00",
+        "duration_seconds": 21,
+        "output": "ドルで小幅安 | 当日安値1.0599ドルの近辺で、1.0600割れなら下げ加速の可能性があります。 |\n| AUD/JPY | 105.08円 | 04時から横ばい | 当日安値105.04円の近辺です。 |\n\nGOLDは今回確認できていないため、未確認と明記しました。\n\n価格は Yahoo Finance の参考気配です。実口座の約定価格ではありません。\n\nSources:\n- [Yahoo Finance USDJPY 5分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=5m&range=1d)",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798671600000,
+      "next_run": 1798678800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T21:03:12.682000+00:00",
-        "completed_at": "2026-12-30T21:04:03.121000+00:00",
-        "duration_seconds": 50,
-        "output": "- **保存先**: `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-31 口座別実績.md`(更新 06:03)です。中身はファイルを開いて確認済みです。\n\n次の2点は、原因を調べていません。\n\n- レポートには「決済結果を取りこぼしたポジション 7件」(SagitariusMicro、48時間窓を超えて未取得、損益は未反映)と出ています。\n- 先頭のfrontmatterは、スクリプトが `from: codex` と書きます。実際に実行したのはClaudeなので、必要なら直します。",
+        "started_at": "2026-12-30T23:03:12.847000+00:00",
+        "completed_at": "2026-12-30T23:05:52.356000+00:00",
+        "duration_seconds": 160,
+        "output": ".md` は mtime 08:05 で、中身を読んで確認しました。\n- **本日推定残高**: 1,211,711円。内訳は JPY 1,173,007円と、USD 241.90ドルを 160円/$ で換算した分です。\n- **前日比**: 全口座で +0 です。取り込み前の前日比は確認していません。\n- **未反映の決済**: SagitariusMicro に、48時間の窓を超えて決済結果を取得できなかったポジションが 7件あります。この損益はレポートに反映されていません。\n\nレポート冒頭の `from:` が `codex` になっています。これはスクリプトが書く値で、直していません。",
         "inferred_failure": false
       }
     },
