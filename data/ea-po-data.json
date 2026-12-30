@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:53:14.715781+09:00",
+ "updated_at": "2026-12-30T23:53:21.390141+09:00",
  "base_date": "2026-10-25",
  "dates": [
   "2026-10-25",
@@ -67,7 +67,8 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "eas": [
   {
@@ -408,6 +409,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 5.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 5.0
     }
@@ -753,6 +759,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -646.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -646.0
     }
    ]
   },
@@ -1094,6 +1105,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -145.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -145.0
     }
@@ -1439,6 +1455,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 1896.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 1896.0
     }
    ]
   },
@@ -1780,6 +1801,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 816.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 816.0
     }
@@ -2125,6 +2151,11 @@
      "date": "2026-12-29",
      "daily_jpy": 61.0,
      "cumulative_jpy": 61.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 61.0
     }
    ]
   },
@@ -2467,6 +2498,11 @@
     {
      "date": "2026-12-29",
      "daily_jpy": 23.0,
+     "cumulative_jpy": 43.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
      "cumulative_jpy": 43.0
     }
    ]
@@ -2811,6 +2847,11 @@
      "date": "2026-12-29",
      "daily_jpy": 23.0,
      "cumulative_jpy": -6.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -6.0
     }
    ]
   },
@@ -3152,6 +3193,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -120257.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -120257.0
     }
@@ -3497,6 +3543,11 @@
      "date": "2026-12-29",
      "daily_jpy": 50.0,
      "cumulative_jpy": 174.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 174.0
     }
    ]
   },
@@ -3840,6 +3891,11 @@
      "date": "2026-12-29",
      "daily_jpy": 8.0,
      "cumulative_jpy": 87.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 87.0
     }
    ]
   },
@@ -4181,6 +4237,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 6.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 6.0
     }
@@ -4526,6 +4587,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 238.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 238.0
     }
    ]
   },
@@ -4867,6 +4933,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 22.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 22.0
     }
@@ -5212,6 +5283,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -14.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -14.0
     }
    ]
   },
@@ -5553,6 +5629,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -10.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -10.0
     }
@@ -5898,6 +5979,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 15.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 15.0
     }
    ]
   },
@@ -6239,6 +6325,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 11.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 11.0
     }
@@ -6584,6 +6675,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 157.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 157.0
     }
    ]
   },
@@ -6927,6 +7023,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -45.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -45.0
     }
    ]
   },
@@ -6937,9 +7038,9 @@
    "currency": "JPY",
    "magic": "2612011",
    "ea_name": null,
-   "win_rate": 54.5,
-   "pf": 2.49,
-   "total_trades": 11,
+   "win_rate": 45.8,
+   "pf": 1.51,
+   "total_trades": 24,
    "series": [
     {
      "date": "2026-10-25",
@@ -7270,6 +7371,11 @@
      "date": "2026-12-29",
      "daily_jpy": -20.0,
      "cumulative_jpy": 109.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": 192.0,
+     "cumulative_jpy": 301.0
     }
    ]
   },
@@ -7611,6 +7717,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 61.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 61.0
     }
@@ -7956,6 +8067,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -18.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -18.0
     }
    ]
   },
@@ -8297,6 +8413,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -9.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -9.0
     }
@@ -8642,6 +8763,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 22.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 22.0
     }
    ]
   },
@@ -8983,6 +9109,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 22.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 22.0
     }
@@ -9328,6 +9459,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 37.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 37.0
     }
    ]
   },
@@ -9669,6 +9805,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 24.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 24.0
     }
@@ -10014,6 +10155,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 337.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 337.0
     }
    ]
   },
@@ -10355,6 +10501,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -232.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -232.0
     }
@@ -10700,6 +10851,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -28.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -28.0
     }
    ]
   },
@@ -11041,6 +11197,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -19.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -19.0
     }
@@ -11386,6 +11547,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -1.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -1.0
     }
    ]
   },
@@ -11727,6 +11893,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -26.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -26.0
     }
@@ -12072,6 +12243,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -9.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -9.0
     }
    ]
   },
@@ -12413,6 +12589,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -23.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -23.0
     }
@@ -12758,6 +12939,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -40.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -40.0
     }
    ]
   },
@@ -13099,6 +13285,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 3.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 3.0
     }
@@ -13444,6 +13635,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -17.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -17.0
     }
    ]
   },
@@ -13785,6 +13981,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -50.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -50.0
     }
@@ -14130,6 +14331,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -38.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -38.0
     }
    ]
   },
@@ -14472,6 +14678,11 @@
     {
      "date": "2026-12-29",
      "daily_jpy": -10.0,
+     "cumulative_jpy": 37.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
      "cumulative_jpy": 37.0
     }
    ]
@@ -14816,6 +15027,11 @@
      "date": "2026-12-29",
      "daily_jpy": 3.0,
      "cumulative_jpy": 3.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 3.0
     }
    ]
   },
@@ -15157,6 +15373,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 28.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 28.0
     }
@@ -15502,6 +15723,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -81.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -81.0
     }
    ]
   },
@@ -15843,6 +16069,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 30.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 30.0
     }
@@ -16188,6 +16419,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 24.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 24.0
     }
    ]
   },
@@ -16529,6 +16765,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 43.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 43.0
     }
@@ -16874,6 +17115,11 @@
      "date": "2026-12-29",
      "daily_jpy": 3.0,
      "cumulative_jpy": 3.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 3.0
     }
    ]
   },
@@ -17215,6 +17461,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 1.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 1.0
     }
@@ -17560,6 +17811,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -22.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -22.0
     }
    ]
   },
@@ -17901,6 +18157,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 10.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 10.0
     }
@@ -18246,6 +18507,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -19.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -19.0
     }
    ]
   },
@@ -18589,6 +18855,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -44.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -44.0
     }
    ]
   },
@@ -18599,9 +18870,9 @@
    "currency": "JPY",
    "magic": "20260522",
    "ea_name": "PO10Pgold1M",
-   "win_rate": 100.0,
-   "pf": null,
-   "total_trades": 2,
+   "win_rate": 75.0,
+   "pf": 7.5,
+   "total_trades": 4,
    "series": [
     {
      "date": "2026-10-25",
@@ -18932,6 +19203,11 @@
      "date": "2026-12-29",
      "daily_jpy": 9.0,
      "cumulative_jpy": 9.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": 4.0,
+     "cumulative_jpy": 13.0
     }
    ]
   },
@@ -19274,6 +19550,11 @@
     {
      "date": "2026-12-29",
      "daily_jpy": 1.0,
+     "cumulative_jpy": 1.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
      "cumulative_jpy": 1.0
     }
    ]
@@ -19618,6 +19899,11 @@
      "date": "2026-12-29",
      "daily_jpy": 108.0,
      "cumulative_jpy": 108.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 108.0
     }
    ]
   },
@@ -19961,6 +20247,11 @@
      "date": "2026-12-29",
      "daily_jpy": 107.0,
      "cumulative_jpy": 107.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 107.0
     }
    ]
   },
@@ -20302,6 +20593,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 48.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 48.0
     }
@@ -20647,6 +20943,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 1998.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 1998.0
     }
    ]
   },
@@ -20988,6 +21289,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -602.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -602.0
     }
@@ -21333,6 +21639,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 1288.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 1288.0
     }
    ]
   },
@@ -21676,6 +21987,11 @@
      "date": "2026-12-29",
      "daily_jpy": 117.0,
      "cumulative_jpy": 117.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 117.0
     }
    ]
   },
@@ -21688,7 +22004,7 @@
    "ea_name": null,
    "win_rate": 100.0,
    "pf": null,
-   "total_trades": 1,
+   "total_trades": 2,
    "series": [
     {
      "date": "2026-10-25",
@@ -22019,6 +22335,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 207.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": 440.0,
+     "cumulative_jpy": 647.0
     }
    ]
   },
@@ -22360,6 +22681,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 108.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 108.0
     }
@@ -22705,6 +23031,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -757.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -757.0
     }
    ]
   },
@@ -23046,6 +23377,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -505.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -505.0
     }
@@ -23391,6 +23727,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -51.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -51.0
     }
    ]
   },
@@ -23732,6 +24073,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": 1603.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": 1603.0
     }
@@ -24077,6 +24423,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": 855.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": 855.0
     }
    ]
   },
@@ -24418,6 +24769,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -661.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -661.0
     }
@@ -24763,6 +25119,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -449.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -449.0
     }
    ]
   },
@@ -25106,6 +25467,11 @@
      "date": "2026-12-29",
      "daily_jpy": null,
      "cumulative_jpy": -1627.0
+    },
+    {
+     "date": "2026-12-30",
+     "daily_jpy": null,
+     "cumulative_jpy": -1627.0
     }
    ]
   },
@@ -25447,6 +25813,11 @@
     },
     {
      "date": "2026-12-29",
+     "daily_jpy": null,
+     "cumulative_jpy": -1626.0
+    },
+    {
+     "date": "2026-12-30",
      "daily_jpy": null,
      "cumulative_jpy": -1626.0
     }
