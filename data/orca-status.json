@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:00:12.827070+00:00",
+  "updated_at": "2026-12-31T03:15:11.991458+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798686000000,
+      "next_run": 1798696800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T00:03:12.862000+00:00",
-        "completed_at": "2026-12-31T00:03:43.253000+00:00",
-        "duration_seconds": 30,
-        "output": "ブリーフィング.md`\n- `2026-12-31 Trade日記.md`\n\nアップロードしたファイルは、サイズがVault側のファイルと一致しています。\n\n**前日付ファイルの削除: 0件**\n同期前のフォルダには、今日付のマーケットウォッチ1件しかありませんでした。\n\n**Vaultに無く対象外だったファイル**\n- `2026-12-31 本日の AIニュース.md`（最新は 2026-12-23 分）\n- `2026-12-31 AIメモ.md`（最新は 2026-12-18 分）\n\nVault側のファイルは読み取りのみで、変更していません。Discordなどへの通知も送っていません。",
+        "started_at": "2026-12-31T03:03:13.141000+00:00",
+        "completed_at": "2026-12-31T03:03:27.381000+00:00",
+        "duration_seconds": 14,
+        "output": "* 0件\n- **前日付ファイルの削除:** 0件(DailyNotesフォルダに前日付のファイルはありませんでした)\n- **Vaultに無く対象外:** 本日のAIニュース、AIメモ\n- **対象外のVaultファイル:** サイン日記、口座別実績、金のトレンド手法の文字起こしは、同期対象の種類ではないため扱っていません。\n\n使えるGoogle Driveのツールには、既存ファイルの内容を上書きするものがありません。そのため、内容が変わっていた場合は、ゴミ箱に移してから作り直すしかありません。今回は不要でした。\n\nDiscord通知はしていません。Vault側のファイルは読み取りのみです。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798686000000,
+      "next_run": 1798700400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T23:03:12.844000+00:00",
-        "completed_at": "2026-12-30T23:03:34.149000+00:00",
-        "duration_seconds": 21,
-        "output": "ドルで小幅安 | 当日安値1.0599ドルの近辺で、1.0600割れなら下げ加速の可能性があります。 |\n| AUD/JPY | 105.08円 | 04時から横ばい | 当日安値105.04円の近辺です。 |\n\nGOLDは今回確認できていないため、未確認と明記しました。\n\n価格は Yahoo Finance の参考気配です。実口座の約定価格ではありません。\n\nSources:\n- [Yahoo Finance USDJPY 5分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=5m&range=1d)",
+        "started_at": "2026-12-31T03:03:13.177000+00:00",
+        "completed_at": "2026-12-31T03:03:37.757000+00:00",
+        "duration_seconds": 25,
+        "output": "OR CHANGE）**で、EA Riskは**HIGH維持**（介入警戒水準）です。\n\n| 通貨ペア | 現在値（12:03 JST頃） | 08時台との比較 |\n|---|---|---|\n| USD/JPY | 162.39円 | 横ばい。当日レンジは約162.21〜162.43円 |\n| EUR/USD | 1.0600ドル | 横ばい。当日レンジは約1.0589〜1.0604ドル |\n| AUD/JPY | 105.40円 | 105.08円から約0.3円の小幅反発 |\n\n大納会当日の東京市場の記事は検索で見つからず、材料面は確認できていません。値は参考気配で、GOLDは未確認です。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798686000000,
+      "next_run": 1798693200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T01:03:12.747000+00:00",
-        "completed_at": "2026-12-31T01:03:52.115000+00:00",
-        "duration_seconds": 39,
-        "output": "Y 1,173,007 円と USD 241.90 ドル×160 円です。\n- **前日比:** 全口座で ±0 でした。CSV は新しい更新時刻のものを取れていて、残高が動いていないだけだと見ています。\n- **取りこぼし:** SagitariusMicro（1619363）に、決済結果を 48 時間以内に取得できなかったポジションが 7 件あります。損益には反映されていません。この件はレポートの注記にも出ています。\n- **フロントマター:** 先頭が `from: codex` になっていました。`account_report.py` が固定で出している値のようなので、直していません。",
+        "started_at": "2026-12-31T03:03:13.203000+00:00",
+        "completed_at": "2026-12-31T03:03:58.725000+00:00",
+        "duration_seconds": 46,
+        "output": "*: 全口座で前日比±0、本日の確定損益も0でした。CSV自体が12/30から残高の変化がなく、取り込みの失敗ではありません。\n- **取りこぼし**: SagitariusMicroで、決済結果を取りこぼしたポジションが7件あります（48時間窓を超えて未取得で、損益は未反映です）。\n- **frontmatter**: スクリプトが `from: codex` と書いています。そのままにしてあります。\n\n保存先: `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-31 口座別実績.md`",
         "inferred_failure": false
       }
     },
