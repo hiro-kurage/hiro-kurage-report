@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:00:12.284122+00:00",
+  "updated_at": "2026-12-31T02:15:12.634429+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -10,10 +10,10 @@
       "next_run": 1798945800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T04:08:05.629000+00:00",
-        "completed_at": "2026-12-30T04:08:23.380000+00:00",
-        "duration_seconds": 18,
-        "output": "ますが、サインの前提は崩れていないと判断しました。\n- **口座ごとの実取引:** XM1619363 は on ですが、停止中（HALT）で発注されていません。dry の口座はすべて、発注するはずの 0.01 ロットとして記録されただけです。\n  - FXTF103578、RKTN81053672、XM252051053、XM254024311 は dry で、0.01 ロット。\n  - XM1619363 は、停止中（HALT）のため発注しない。\n  - XM20175184 は、損失見込み 7.74 USD が残高の 3.0% を超えるため発注しない。\n\nその他の候補はありませんでした。",
+        "started_at": "2026-12-31T02:08:05.455000+00:00",
+        "completed_at": "2026-12-31T02:08:24.575000+00:00",
+        "duration_seconds": 19,
+        "output": "は当たりません。\n- **口座ごとの結果:**\n  - FXTF103578、RKTN81053672、XM252051053、XM254024311: 同じAUDNZDの売りがすでにあるため、発注しません（重なり）。\n  - XM20175184: 損失見込みが10.82USDで、残高の3.0%を超えるため、発注しません。\n  - XM1619363（モードon）: 停止中（HALT）のため、発注しません。\n  - 残る口座（HFM51470956、TT505025、XM20147605）はモードoffです。\n\n健全性は正常で、口座のEAも正常でした。待っている候補（WAIT）はありません。",
         "inferred_failure": false
       }
     },
@@ -26,10 +26,10 @@
       "next_run": 1798945200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T04:03:08.039000+00:00",
-        "completed_at": "2026-12-30T04:03:45.268000+00:00",
-        "duration_seconds": 37,
-        "output": "提内と判断しました。\n- **指標**: 次の米重要指標はFOMC議事要旨（12/31 04:00 JST）で、判断時点から2時間以上先のためWAITは不要としました。\n- **介入警戒**: 163円台の本邦介入警戒は下落方向、つまりSLに当たる側です。\n- **重なり**: USD買いはGBPUSD売り2件とGOLD売りと重なります。ただ擬似建玉は上限16本に対して8本で、損失見込みも上限内のため、見送りの理由にはしませんでした。\n\n確認した結果、未判断の候補は残っていません。日記は並行の記録のため作らず、要点は記録済みです。Obsidianの本番側の記録や「サイン日記」は読んでいません。",
+        "started_at": "2026-12-31T02:03:08.145000+00:00",
+        "completed_at": "2026-12-31T02:03:30.314000+00:00",
+        "duration_seconds": 22,
+        "output": "watch lists an AUD or NZD event or central-bank remark, so I wrote that as 不明 rather than filling it in.\n- **Diary:** `diary.py` created no diary entry for the haiku record, as CHECK.md specifies. It only recorded the summary.\n- **Discord:** sent from `bridge69(haiku)` with the heading 【試運転・haiku】.",
         "inferred_failure": false
       }
     },
@@ -42,10 +42,10 @@
       "next_run": 1798720800000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-30T12:42:11.961000+00:00",
-        "completed_at": "2026-12-30T12:42:19.441000+00:00",
-        "duration_seconds": 7,
-        "output": "今回の `check.py` は、先頭に「本番の記録」と「【実取引】」が出ました。健全性は正常で、未判断の候補はなかったため、新たな判断は記録していません。日記だけを `--note` なしで更新しました。\n\n実取引はONで、v2 EAも正常です。ただし、`check.py` の「3. 実取引」に「停止中(HALT)」と出ています。実建玉は0本、今日の確定損失は0円です。Discordには、CLOSEを記録したときだけ送る決まりなので、今回は送っていません。",
+        "started_at": "2026-12-31T02:03:08.050000+00:00",
+        "completed_at": "2026-12-31T02:03:21.772000+00:00",
+        "duration_seconds": 14,
+        "output": "007-S-2026123103）の1件でした。ロジックの建値は 1.21304、現在値は 1.21258 で、不利な動きは 5pips です。H4 の SMA10/30 は上向きで、RSI14 は 60 です。日足は終値が 20・50・200 日線の下でした。\n\n実取引が 12/23 の年末停止（HALT）で止まっているため、TAKE は注文できません。このため SKIP で記録しました。理由には HALT が解除されていれば TAKE 相当だったことを添えています。\n\n今回は重要指標やニュースを調べていないので、日記と Discord には「不明」と書きました。日記の更新は完了しています。",
         "inferred_failure": false
       }
     },
