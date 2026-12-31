@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:00:13.180297+00:00",
+  "updated_at": "2026-12-31T15:15:13.173846+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798729200000,
+      "next_run": 1798740000000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T12:03:13.575000+00:00",
-        "completed_at": "2026-12-31T12:03:44.689000+00:00",
-        "duration_seconds": 31,
-        "output": "：162バイト、中身も同じ\n- 2026-12-31 ブリーフィング.md：26,163バイト、サイズ一致\n- 2026-12-31 Trade日記.md：2,542バイト、サイズ一致\n\nブリーフィングと Trade日記はサイズだけで同一と判断しました。中身の突き合わせはしていません。\n\n**前日付ファイルの削除**\n- DailyNotes フォルダに前日付のファイルはなく、削除は 0件でした。\n\n**Vault になく対象外だったファイル**\n- 本日のAIニュース（表記ゆれを含む）\n- A Iメモ\n\nVault 側のファイルは読み取りだけで、Discord などへの通知も送っていません。",
+        "started_at": "2026-12-31T15:03:13.679000+00:00",
+        "completed_at": "2026-12-31T15:03:37.429000+00:00",
+        "duration_seconds": 24,
+        "output": "1-26.md` がありました。当日分ではないので同期していません。\n\n**前日付ファイルの削除（Drive の DailyNotes フォルダ）**\n- 2026-12-31 付の4件を Drive のゴミ箱へ移しました。\n  - `2026-12-31.md`\n  - `2026-12-31 マーケットウォッチ.md`\n  - `2026-12-31 ブリーフィング.md`\n  - `2026-12-31 Trade日記.md`\n- これでフォルダは空になりました。Vault 側は読み取りだけで、変更していません。\n- Discord などへの通知と Multica の更新はしていません。",
         "inferred_failure": false
       }
     },
@@ -135,13 +135,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798729200000,
+      "next_run": 1798743600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T11:03:13.163000+00:00",
-        "completed_at": "2026-12-31T11:03:37.024000+00:00",
-        "duration_seconds": 24,
-        "output": "105.48円 | 105.33円 | 小幅安 |\n\n- **EUR/USD の安値:** Yahoo の日中データでは当日安値が 1.0562 ドルでした。一時的なティックの可能性があるので、ファイルには「要確認」と書いています。\n- **材料:** 大納会当日の東京終値の確定記事は、検索では見つかりませんでした。\n- **GOLD:** 今回も未確認です。\n\nSources: [Yahoo Finance USDJPY 5分足](https://query1.finance.yahoo.com/v8/finance/chart/USDJPY=X?interval=5m&range=1d)",
+        "started_at": "2026-12-31T15:03:13.736000+00:00",
+        "completed_at": "2026-12-31T15:03:57.168000+00:00",
+        "duration_seconds": 43,
+        "output": "は7,301で前日終値から約0.4%下げました。\n- **取得できなかったもの:** Gold・原油はYahoo先物データが取れず、未確認です。日経225は大納会後の休場のため参考値がありません。12/31のNY終値の確定記事も見つかりませんでした。\n\n今日付けのファイルはまだなかったので、frontmatter付きで新規に作成しました。署名はLing-finです。\n\nファイルは `/Users/hiro/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2027-01-01 マーケットウォッチ.md` です。",
         "inferred_failure": false
       }
     },
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798729200000,
+      "next_run": 1798736400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T13:03:13.516000+00:00",
-        "completed_at": "2026-12-31T13:04:00.263000+00:00",
-        "duration_seconds": 47,
-        "output": "al Trade 成績 生成完了」、推定残高、保存先を送信しました。\n\n- **前日比:** 全口座で +0 になっています。取得済みCSVの更新は今日の昼から夜（JST）にかけてで、残高は前日と同じ値でした。前日スナップショットとの突き合わせはしていません。\n- **未反映のポジション:** SagitariusMicro（1619363）で、決済結果を取りこぼしたポジションが7件あります。48時間窓を超えて未取得のため、損益に反映されていません。\n- **frontmatter:** スクリプトが `from: codex` と書いています。実際の作成者に合わせる場合は直す必要があります。",
+        "started_at": "2026-12-31T15:03:13.743000+00:00",
+        "completed_at": "2026-12-31T15:04:02.104000+00:00",
+        "duration_seconds": 48,
+        "output": "前日比は0扱いです。この点はレポートの警告欄とDiscordにも書きました。\n- **frontmatter**: スクリプトが出力する frontmatter が `from: codex` のままです。直す場合は `account_report.py` を修正します。\n\nSagitariusMicro（1619363）には、決済結果を取りこぼしたポジションが7件あります。損益には未反映です。\n\n保存先は `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2027-01-01 口座別実績.md` です。",
         "inferred_failure": false
       }
     },
