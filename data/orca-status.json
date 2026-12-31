@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:00:12.668542+00:00",
+  "updated_at": "2026-12-31T17:15:12.614983+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798736400000,
+      "next_run": 1798743600000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T15:03:13.743000+00:00",
-        "completed_at": "2026-12-31T15:04:02.104000+00:00",
-        "duration_seconds": 48,
-        "output": "前日比は0扱いです。この点はレポートの警告欄とDiscordにも書きました。\n- **frontmatter**: スクリプトが出力する frontmatter が `from: codex` のままです。直す場合は `account_report.py` を修正します。\n\nSagitariusMicro（1619363）には、決済結果を取りこぼしたポジションが7件あります。損益には未反映です。\n\n保存先は `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2027-01-01 口座別実績.md` です。",
+        "started_at": "2026-12-31T17:03:11.916000+00:00",
+        "completed_at": "2026-12-31T17:03:51.628000+00:00",
+        "duration_seconds": 40,
+        "output": "JPY 1,173,019 円 + USD 241.90 ドル × 160 円）。\n- **本日の動き**: 全口座の前日比は +0 で、本日の確定損益もありません。\n- **未反映の損益**: SagitariusMicro（1619363）に、決済結果を取りこぼしたポジションが 7 件あります（48 時間窓を超えて未取得）。この分の損益は反映されていません。\n- **frontmatter の `from`**: スクリプトが `from: codex` と出力しています。今回は直していません。\n\n古い `drive_csv` は `backup_20270101/` に退避してあります。",
         "inferred_failure": false
       }
     },
