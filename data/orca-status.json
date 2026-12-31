@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:00:11.930761+00:00",
+  "updated_at": "2026-12-31T05:15:12.533695+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -167,13 +167,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798693200000,
+      "next_run": 1798700400000,
       "last_run": {
         "status": "completed",
-        "started_at": "2026-12-31T03:03:13.203000+00:00",
-        "completed_at": "2026-12-31T03:03:58.725000+00:00",
-        "duration_seconds": 46,
-        "output": "*: 全口座で前日比±0、本日の確定損益も0でした。CSV自体が12/30から残高の変化がなく、取り込みの失敗ではありません。\n- **取りこぼし**: SagitariusMicroで、決済結果を取りこぼしたポジションが7件あります（48時間窓を超えて未取得で、損益は未反映です）。\n- **frontmatter**: スクリプトが `from: codex` と書いています。そのままにしてあります。\n\n保存先: `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2026-12-31 口座別実績.md`",
+        "started_at": "2026-12-31T05:03:13.154000+00:00",
+        "completed_at": "2026-12-31T05:03:52.695000+00:00",
+        "duration_seconds": 40,
+        "output": "Y 1,173,007円と USD 241.90ドル×160円です。\n- **照合**: CSVとsqliteを照合し、相違はありませんでした。\n- **前日比と本日損益**: 前日比は全口座で +0 で、マジックNo別の本日確定損益も全て +0 です。CSVの残高が前日と同じためです。\n- **取りこぼし**: SagitariusMicro（1619363）に、決済結果を48時間窓内で取得できなかったポジションが7件あります。その損益はレポートに反映されていません。\n- **frontmatter**: レポート先頭の `from:` は、スクリプトが出力する `codex` のままです。",
         "inferred_failure": false
       }
     },
