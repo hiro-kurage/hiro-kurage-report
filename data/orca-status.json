@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:30:13.213120+00:00",
+  "updated_at": "2027-01-01T22:45:13.419679+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -183,13 +183,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798843200000,
+      "next_run": 1798929600000,
       "last_run": {
-        "status": "completed",
-        "started_at": "2026-12-31T22:41:03.443000+00:00",
-        "completed_at": "2026-12-31T22:44:56.134000+00:00",
-        "duration_seconds": 233,
-        "output": "ills/discord-notify/scripts/send_discord.js \"ブリーフィング...) (ctrl+o to expand)\n\n  2027年1月1日（金・元日）の「AI・FX 朝ブリーフィング」（FX・市場特化版）を作成し、Obsidian Vault\nへの保存・ファイル確認および Discord への完了報告まで完了しました。\n\n• 保存先パス: ~/Lib~/Library/Mobile Documents/iCloud~md~obsidian/Documents/iclouddriver/2027-01-01 ブリーフィング.md\n\n\n\n\n\n\n\n\n\n\n試金石。",
+        "status": "dispatched",
+        "started_at": "2027-01-01T22:41:05.437000+00:00",
+        "completed_at": null,
+        "duration_seconds": null,
+        "output": "",
         "inferred_failure": false
       }
     },
