@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:00:12.864708+00:00",
+  "updated_at": "2027-01-01T18:15:12.543299+00:00",
   "automations": [
     {
       "id": "c48b5661-ed7d-4ff7-82cd-15138c25e3b0",
@@ -87,13 +87,13 @@
       "provider": "",
       "enabled": true,
       "schedule": "",
-      "next_run": 1798826400000,
+      "next_run": 1798837200000,
       "last_run": {
         "status": "completed",
-        "started_at": "2027-01-01T15:03:04.829000+00:00",
-        "completed_at": "2027-01-01T15:03:23.147000+00:00",
-        "duration_seconds": 18,
-        "output": "イルの削除:** 5件。DriveのDailyNotesフォルダに残っていた2027-01-01付のファイルをゴミ箱に移動しました（完全削除ではありません）。\n  - 2027-01-01.md\n  - 2027-01-01 マーケットウォッチ.md\n  - 2027-01-01 ブリーフィング.md\n  - 2027-01-01 本日の AIニュース.md\n  - 2027-01-01 Trade日記.md\n- **補足:** 今回の実行後、DriveのDailyNotesフォルダは空です。Discordなどへの通知は送っていません。Vault側のファイルは読み取りのみで、変更していません。",
+        "started_at": "2027-01-01T18:03:05.097000+00:00",
+        "completed_at": "2027-01-01T18:03:20.976000+00:00",
+        "duration_seconds": 16,
+        "output": "に `2027-01-02 口座別実績.md` がありましたが、同期対象に入っていないので同期していません。\n\nDriveへは、ローカルにマウントされた `~/Library/CloudStorage/GoogleDrive-…/マイドライブ/DailyNotes` に書き込みました。このフォルダがID `1XH-T-l9iryzlsqupIeJ9cP3uuO_Yu51t` のフォルダと同一かは、ID照合できていません。ただし、Driveコネクタでそのフォルダを検索した結果も空でした。\n\nVault側は読み取りだけで、変更していません。Discord通知とMulticaの更新も行っていません。",
         "inferred_failure": false
       }
     },
